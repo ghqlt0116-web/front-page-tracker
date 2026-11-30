@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "collectedAt": "2026-11-30T01:34:20",
+ "collectedAt": "2026-11-30T01:53:11",
  "articles": [
   {
    "press": "009",
@@ -34,8 +34,8 @@
    "articleId": "0005770584",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -52,8 +52,8 @@
    "articleId": "0005770624",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -70,8 +70,8 @@
    "articleId": "0005770583",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2056,7 +2056,6 @@
    "articleId": "0005359562",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005359559",
@@ -2070,7 +2069,8 @@
      "title": "[사설] 증안펀드 20조 추진…증시 떠받치기보다 체질개선 필요",
      "url": "https://n.news.naver.com/article/015/0005359661"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2087,8 +2087,8 @@
    "articleId": "0005359567",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2105,8 +2105,8 @@
    "articleId": "0005359565",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2123,8 +2123,8 @@
    "articleId": "0005359563",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4486,8 +4486,8 @@
    "articleId": "0003766083",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4504,8 +4504,8 @@
    "articleId": "0003766109",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -5493,7 +5493,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘증시 구원투수’ 증안펀드[횡설수설/박희창]",
+   "title": "[횡설수설/박희창]‘증시 구원투수’ 증안펀드",
    "url": "https://n.news.naver.com/article/020/0003766017",
    "articleId": "0003766017",
    "seriesKey": null,
@@ -6361,7 +6361,21 @@
    "url": "https://n.news.naver.com/article/023/0004012443",
    "articleId": "0004012443",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0004012436",
+     "page": "A5",
+     "title": "트럼프 “한국 투자 덕에 알래스카 사업 승인” 기정사실화",
+     "url": "https://n.news.naver.com/article/023/0004012436"
+    },
+    {
+     "articleId": "0004012437",
+     "page": "A4",
+     "title": "“48년간 일본에 LNG 공급, 수차례 지진에도 운송 멈춘적 없어”",
+     "url": "https://n.news.naver.com/article/023/0004012437"
+    }
+   ]
   },
   {
    "press": "023",
@@ -6378,8 +6392,8 @@
    "articleId": "0004012442",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6396,8 +6410,8 @@
    "articleId": "0004012444",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6414,7 +6428,6 @@
    "articleId": "0004012441",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004012380",
@@ -6422,7 +6435,8 @@
      "title": "[사설] 金 방중 임박, ‘韓은 북핵 인질’ 최종 목표 향해 가는 北",
      "url": "https://n.news.naver.com/article/023/0004012380"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -7559,7 +7573,6 @@
    "articleId": "0003568809",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003568771",
@@ -7567,7 +7580,8 @@
      "title": "시험 일주일 앞두고…미 SAT 주관사, 해커에 털렸다",
      "url": "https://n.news.naver.com/article/025/0003568771"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7584,8 +7598,8 @@
    "articleId": "0003568786",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7602,7 +7616,8 @@
    "articleId": "0003568794",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8803,7 +8818,6 @@
    "articleId": "0002834510",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002834483",
@@ -8811,7 +8825,8 @@
      "title": "이 대통령 “폭탄 터졌을 때” 부동산 하락장 대비…고공행진 전월세 문제엔 ’낙관’",
      "url": "https://n.news.naver.com/article/028/0002834483"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8828,7 +8843,8 @@
    "articleId": "0002834503",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8845,8 +8861,8 @@
    "articleId": "0002834445",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9743,7 +9759,6 @@
    "articleId": "0003485818",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003485814",
@@ -9751,7 +9766,8 @@
      "title": "종식되지 않는 ‘부정선거 음모론’…내란이 띄우고 올공이 키웠다[12·3 내란 2년]",
      "url": "https://n.news.naver.com/article/032/0003485814"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9768,8 +9784,8 @@
    "articleId": "0003485809",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9786,8 +9802,8 @@
    "articleId": "0003485808",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9804,8 +9820,8 @@
    "articleId": "0003485810",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
