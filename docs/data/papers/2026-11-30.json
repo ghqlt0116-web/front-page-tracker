@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "collectedAt": "2026-11-30T02:14:42",
+ "collectedAt": "2026-11-30T02:55:37",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,8 @@
    "articleId": "0005770610",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -4445,7 +4446,8 @@
    "articleId": "0003766082",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4469,7 +4471,8 @@
      "title": "단둥 호텔 “4일까지 예약 불가”… 김정은 열차 방중에 무게",
      "url": "https://n.news.naver.com/article/020/0003766096"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4533,7 +4536,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/11/30/3766092.jpg?type=nf264_176",
    "column": null,
-   "title": "李 “북핵은 최후 방어용…국경화 작업, 南공격 목적 아닐 것”",
+   "title": "李, 전작권 조기 전환 재강조… 北 핵3종 세트엔 “최후 방어용”",
    "url": "https://n.news.naver.com/article/020/0003766092",
    "articleId": "0003766092",
    "seriesKey": null,
@@ -7567,7 +7570,7 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/025/2026/11/30/3568809.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/025/2026/11/30/3568809.jpg?type=nf600_340",
    "column": null,
    "title": "“고시 3관왕 천재 시대 끝났다”…AI에 무너진 한국형 시험",
    "url": "https://n.news.naver.com/article/025/0003568809",
@@ -9211,7 +9214,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/11/29/2834460.jpg?type=nf264_176",
    "column": null,
-   "title": "“이 추운 데서…” 경기 포천에 귤 주렁주렁, 영하 19도에도 어떻게 컸냐면",
+   "title": "‘38선’에서 단 2㎞, 포천에 귤 주렁주렁…영하 19도에도 어떻게 컸냐면",
    "url": "https://n.news.naver.com/article/028/0002834460",
    "articleId": "0002834460",
    "seriesKey": null,
