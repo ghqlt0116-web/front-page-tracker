@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "collectedAt": "2026-11-30T01:53:11",
+ "collectedAt": "2026-11-30T02:14:42",
  "articles": [
   {
    "press": "009",
@@ -6375,7 +6375,8 @@
      "title": "“48년간 일본에 LNG 공급, 수차례 지진에도 운송 멈춘적 없어”",
      "url": "https://n.news.naver.com/article/023/0004012437"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6765,12 +6766,12 @@
    "page": "A16",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": false,
-   "thumb": null,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/11/30/4012417.jpg?type=nf264_176",
    "column": null,
-   "title": "[일사일언] 먹는 것, 만나는 사람… 모두 ‘음악’인 한대수",
-   "url": "https://n.news.naver.com/article/023/0004012422",
-   "articleId": "0004012422",
+   "title": "데뷔 초기 곡들 소환... 주말 3만명 홀린 가왕",
+   "url": "https://n.news.naver.com/article/023/0004012417",
+   "articleId": "0004012417",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6784,9 +6785,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘사랑하기 때문에’ 등 초기 곡 열창… 3만 홀린 가왕",
-   "url": "https://n.news.naver.com/article/023/0004012417",
-   "articleId": "0004012417",
+   "title": "[일사일언] 먹는 것, 만나는 사람… 모두 ‘음악’인 한대수",
+   "url": "https://n.news.naver.com/article/023/0004012422",
+   "articleId": "0004012422",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7566,7 +7567,7 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/025/2026/11/30/3568809.jpg?type=nf600_340",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/025/2026/11/30/3568809.jpg?type=nf264_176",
    "column": null,
    "title": "“고시 3관왕 천재 시대 끝났다”…AI에 무너진 한국형 시험",
    "url": "https://n.news.naver.com/article/025/0003568809",
