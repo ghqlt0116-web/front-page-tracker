@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "collectedAt": "2026-12-01T09:37:04",
+ "collectedAt": "2026-12-01T10:10:24",
  "articles": [
   {
    "press": "009",
@@ -2287,8 +2287,8 @@
    "articleId": "0005360103",
    "seriesKey": null,
    "seriesType": null,
-   "related": null,
-   "searchDone": true
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "015",
@@ -2305,8 +2305,15 @@
    "articleId": "0005360088",
    "seriesKey": null,
    "seriesType": null,
-   "related": null,
-   "searchDone": true
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0005360124",
+     "page": "A4",
+     "title": "低PBR 기업 상속세 가중…기업가치 제고 노력땐 예외",
+     "url": "https://n.news.naver.com/article/015/0005360124"
+    }
+   ]
   },
   {
    "press": "015",
@@ -2323,7 +2330,6 @@
    "articleId": "0005360111",
    "seriesKey": null,
    "seriesType": null,
-   "related": null,
    "searchDone": true
   },
   {
@@ -2397,8 +2403,22 @@
    "articleId": "0005360597",
    "seriesKey": null,
    "seriesType": null,
-   "related": null,
-   "source": "search"
+   "related": [
+    {
+     "articleId": "0005360198",
+     "page": "A31",
+     "title": "[사설] 김정은, 中 '국빈 방문'…한반도 둘러싼 정세 변화 심상찮다",
+     "url": "https://n.news.naver.com/article/015/0005360198"
+    },
+    {
+     "articleId": "0005359950",
+     "page": "B5",
+     "title": "달라진 중국 소비 지형…한한령 완화 대비해 전략 세워야",
+     "url": "https://n.news.naver.com/article/015/0005359950"
+    }
+   ],
+   "source": "search",
+   "searchDone": true
   },
   {
    "press": "015",
