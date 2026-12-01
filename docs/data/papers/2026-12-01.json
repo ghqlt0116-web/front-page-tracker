@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "collectedAt": "2026-12-01T09:21:12",
+ "collectedAt": "2026-12-01T09:37:04",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,8 @@
    "articleId": "0005771163",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -108,7 +109,8 @@
      "title": "중국 파고든 현대차 수소기술 … 연료전지 판매 '외자기업 1위'",
      "url": "https://n.news.naver.com/article/009/0005771068"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2285,7 +2287,7 @@
    "articleId": "0005360103",
    "seriesKey": null,
    "seriesType": null,
-   "related": [],
+   "related": null,
    "searchDone": true
   },
   {
@@ -2303,14 +2305,7 @@
    "articleId": "0005360088",
    "seriesKey": null,
    "seriesType": null,
-   "related": [
-    {
-     "articleId": "0005360124",
-     "page": "A4",
-     "title": "低PBR 기업 상속세 가중…기업가치 제고 노력땐 예외",
-     "url": "https://n.news.naver.com/article/015/0005360124"
-    }
-   ],
+   "related": null,
    "searchDone": true
   },
   {
@@ -2328,26 +2323,7 @@
    "articleId": "0005360111",
    "seriesKey": null,
    "seriesType": null,
-   "related": [
-    {
-     "articleId": "0005360573",
-     "page": "A17",
-     "title": "서기원 차기 국민은행장 &quot;젊은 생각이 세대교체 기준&quot;",
-     "url": "https://n.news.naver.com/article/015/0005360573"
-    },
-    {
-     "articleId": "0005360113",
-     "page": "A19",
-     "title": "70년대생 은행장 시대…세대교체 신호탄",
-     "url": "https://n.news.naver.com/article/015/0005360113"
-    },
-    {
-     "articleId": "0005360115",
-     "page": "A19",
-     "title": "VIG·글랜우드 '차기 리더' 줄줄이 독립",
-     "url": "https://n.news.naver.com/article/015/0005360115"
-    }
-   ],
+   "related": null,
    "searchDone": true
   },
   {
@@ -2378,7 +2354,8 @@
      "title": "트럼프 회동前 늘 시진핑 찾은 金…\"G20 앞두고 미북대화 조율\"",
      "url": "https://n.news.naver.com/article/015/0005360139"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2404,6 +2381,24 @@
     }
    ],
    "searchDone": true
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-01",
+   "page": "A1",
+   "pageOrder": 6,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": 1,
+   "title": "위상 달라진 김정은 '국빈 방중'…베이징 곳곳 인공기 내걸려",
+   "url": "https://n.news.naver.com/article/015/0005360597",
+   "articleId": "0005360597",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": null,
+   "source": "search"
   },
   {
    "press": "015",
@@ -9484,7 +9479,8 @@
      "title": "‘조희대 탄핵 5당 연대’ 공식화…“사법정의 바로 세우고자 뜻 모아”",
      "url": "https://n.news.naver.com/article/028/0002834644"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9501,7 +9497,6 @@
    "articleId": "0002834666",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002834663",
@@ -9509,7 +9504,8 @@
      "title": "김정은, 첫 중국 국빈 방문 어떻게?…전용열차 ‘태양호’ 이용할 듯",
      "url": "https://n.news.naver.com/article/028/0002834663"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
