@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "collectedAt": "2026-12-01T09:03:09",
+ "collectedAt": "2026-12-01T09:21:12",
  "articles": [
   {
    "press": "009",
@@ -33,7 +33,15 @@
    "url": "https://n.news.naver.com/article/009/0005771159",
    "articleId": "0005771159",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0005771123",
+     "page": "A5",
+     "title": "\"탄핵이 삼권분립 위협 도구 될수도 … 대법원장 탄핵 땐 집단행동 나서야\"",
+     "url": "https://n.news.naver.com/article/009/0005771123"
+    }
+   ]
   },
   {
    "press": "009",
@@ -50,7 +58,8 @@
    "articleId": "0005771198",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -67,7 +76,6 @@
    "articleId": "0005771162",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005771150",
@@ -75,7 +83,8 @@
      "title": "'증안펀드 날개' 달고 모처럼 반등한 증권株",
      "url": "https://n.news.naver.com/article/009/0005771150"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2276,7 +2285,8 @@
    "articleId": "0005360103",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2293,7 +2303,6 @@
    "articleId": "0005360088",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005360124",
@@ -2301,7 +2310,8 @@
      "title": "低PBR 기업 상속세 가중…기업가치 제고 노력땐 예외",
      "url": "https://n.news.naver.com/article/015/0005360124"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2318,7 +2328,6 @@
    "articleId": "0005360111",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005360573",
@@ -2338,7 +2347,8 @@
      "title": "VIG·글랜우드 '차기 리더' 줄줄이 독립",
      "url": "https://n.news.naver.com/article/015/0005360115"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2385,7 +2395,6 @@
    "articleId": "0005360093",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005360084",
@@ -2393,7 +2402,8 @@
      "title": "증권사들 \"삼성전자 다시 담아라\" [한경 프리미엄9 TODAY]",
      "url": "https://n.news.naver.com/article/015/0005360084"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4638,7 +4648,6 @@
    "articleId": "0003766437",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003766433",
@@ -4658,7 +4667,8 @@
      "title": "靑 “中과 긴밀 소통” 김정은 방중 예의주시",
      "url": "https://n.news.naver.com/article/020/0003766435"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4675,7 +4685,6 @@
    "articleId": "0003766401",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003766367",
@@ -4689,7 +4698,8 @@
      "title": "“내년 국가간 분쟁 2차대전후 최고수준 예상… 변동성 충격 최대한 흡수할 투자전략 필요”",
      "url": "https://n.news.naver.com/article/020/0003766333"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4706,8 +4716,8 @@
    "articleId": "0003766402",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4724,8 +4734,8 @@
    "articleId": "0003766403",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4742,7 +4752,6 @@
    "articleId": "0003766436",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003766320",
@@ -4756,7 +4765,8 @@
      "title": "“한덕수, 尹탄핵 막으려 헌법재판관 임명 안해” 1심 징역 3년",
      "url": "https://n.news.naver.com/article/020/0003766398"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6917,7 +6927,6 @@
    "articleId": "0004012683",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004012613",
@@ -6925,7 +6934,8 @@
      "title": "[사설] 법관대표들 “부당한 탄핵 시도 반대”, 반민주 폭거 멈추란 경고",
      "url": "https://n.news.naver.com/article/023/0004012613"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6942,7 +6952,6 @@
    "articleId": "0004012680",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004012675",
@@ -6950,7 +6959,8 @@
      "title": "‘공소취소 안한다’는 말 끝내 안하고… 이용철 “검사들이 순리 따라 처리할 것”",
      "url": "https://n.news.naver.com/article/023/0004012675"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6967,8 +6977,8 @@
    "articleId": "0004012681",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6985,7 +6995,6 @@
    "articleId": "0004012684",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004012608",
@@ -6993,7 +7002,8 @@
      "title": "[김대중 칼럼] 김정은, 할아버지의 궤적을 따르는가",
      "url": "https://n.news.naver.com/article/023/0004012608"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -8290,8 +8300,8 @@
    "articleId": "0003569120",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8308,8 +8318,8 @@
    "articleId": "0003569104",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8339,7 +8349,8 @@
      "title": "법관회의 열린 날…범여권 5당 “조희대 탄핵” 맞불 연대",
      "url": "https://n.news.naver.com/article/025/0003569095"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -9489,7 +9500,16 @@
    "url": "https://n.news.naver.com/article/028/0002834666",
    "articleId": "0002834666",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0002834663",
+     "page": "4",
+     "title": "김정은, 첫 중국 국빈 방문 어떻게?…전용열차 ‘태양호’ 이용할 듯",
+     "url": "https://n.news.naver.com/article/028/0002834663"
+    }
+   ]
   },
   {
    "press": "028",
@@ -9506,8 +9526,8 @@
    "articleId": "0002834681",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9524,8 +9544,8 @@
    "articleId": "0002834702",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -10486,7 +10506,6 @@
    "articleId": "0003486089",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003486035",
@@ -10494,7 +10513,8 @@
      "title": "삶이 중했던 청춘, 독립 외치기까지…‘100일’이 남긴 여운",
      "url": "https://n.news.naver.com/article/032/0003486035"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10518,7 +10538,8 @@
      "title": "“문 잠그고 나오지 마”…수업 중 흉기 난동, 공포에 떤 학교",
      "url": "https://n.news.naver.com/article/032/0003486066"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10535,7 +10556,6 @@
    "articleId": "0003486088",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003486080",
@@ -10555,7 +10575,8 @@
      "title": "미국의 반도체 추가 규제에…“중국 AI 발전 속도 둔화할 것”",
      "url": "https://n.news.naver.com/article/032/0003486047"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10572,8 +10593,8 @@
    "articleId": "0003486086",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
