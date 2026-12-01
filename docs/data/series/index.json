@@ -1,6 +1,518 @@
 {
  "series": [
   {
+   "seriesKey": "020:임용한의전쟁사",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "임용한의 전쟁사",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "398",
+     "ord": 398,
+     "isEnd": false,
+     "date": "2026-01-06",
+     "page": "A31",
+     "column": null,
+     "title": "혁명의 봄[임용한의 전쟁사]〈398〉",
+     "url": "https://n.news.naver.com/article/020/0003686970",
+     "articleId": "0003686970"
+    },
+    {
+     "label": "399",
+     "ord": 399,
+     "isEnd": false,
+     "date": "2026-01-13",
+     "page": "A27",
+     "column": null,
+     "title": "우리가 겪지 못했던 세계[임용한의 전쟁사]〈399〉",
+     "url": "https://n.news.naver.com/article/020/0003688744",
+     "articleId": "0003688744"
+    },
+    {
+     "label": "436",
+     "ord": 436,
+     "isEnd": false,
+     "date": "2026-10-06",
+     "page": "A31",
+     "column": null,
+     "title": "‘방어용’ 지뢰?[임용한의 전쟁사]〈436〉",
+     "url": "https://n.news.naver.com/article/020/0003752806",
+     "articleId": "0003752806"
+    },
+    {
+     "label": "437",
+     "ord": 437,
+     "isEnd": false,
+     "date": "2026-10-13",
+     "page": "A27",
+     "column": null,
+     "title": "클라우제비츠가 말한 전쟁[임용한의 전쟁사]〈437〉",
+     "url": "https://n.news.naver.com/article/020/0003754396",
+     "articleId": "0003754396"
+    },
+    {
+     "label": "438",
+     "ord": 438,
+     "isEnd": false,
+     "date": "2026-10-20",
+     "page": "A27",
+     "column": null,
+     "title": "권력의 승부, 책임의 승부[임용한의 전쟁사]〈438〉",
+     "url": "https://n.news.naver.com/article/020/0003756030",
+     "articleId": "0003756030"
+    },
+    {
+     "label": "439",
+     "ord": 439,
+     "isEnd": false,
+     "date": "2026-10-27",
+     "page": "A31",
+     "column": null,
+     "title": "비방 엄금하면 비난 사라진다?[임용한의 전쟁사]〈439〉",
+     "url": "https://n.news.naver.com/article/020/0003757797",
+     "articleId": "0003757797"
+    },
+    {
+     "label": "440",
+     "ord": 440,
+     "isEnd": false,
+     "date": "2026-11-03",
+     "page": "A27",
+     "column": null,
+     "title": "군의 정치 중립[임용한의 전쟁사]〈440〉",
+     "url": "https://n.news.naver.com/article/020/0003759502",
+     "articleId": "0003759502"
+    },
+    {
+     "label": "441",
+     "ord": 441,
+     "isEnd": false,
+     "date": "2026-11-10",
+     "page": "A31",
+     "column": null,
+     "title": "푸틴의 죄, 트럼프의 죄[임용한의 전쟁사]〈441〉",
+     "url": "https://n.news.naver.com/article/020/0003761164",
+     "articleId": "0003761164"
+    },
+    {
+     "label": "442",
+     "ord": 442,
+     "isEnd": false,
+     "date": "2026-11-17",
+     "page": "A31",
+     "column": null,
+     "title": "나당전쟁의 교훈[임용한의 전쟁사]〈442〉",
+     "url": "https://n.news.naver.com/article/020/0003762854",
+     "articleId": "0003762854"
+    },
+    {
+     "label": "443",
+     "ord": 443,
+     "isEnd": false,
+     "date": "2026-11-24",
+     "page": "A31",
+     "column": null,
+     "title": "제국의 오만[임용한의 전쟁사]〈443〉",
+     "url": "https://n.news.naver.com/article/020/0003764505",
+     "articleId": "0003764505"
+    },
+    {
+     "label": "444",
+     "ord": 444,
+     "isEnd": false,
+     "date": "2026-12-01",
+     "page": "A31",
+     "column": null,
+     "title": "군대를 두려워한 비극[임용한의 전쟁사]〈444〉",
+     "url": "https://n.news.naver.com/article/020/0003766308",
+     "articleId": "0003766308"
+    }
+   ],
+   "firstDate": "2026-01-06",
+   "lastDate": "2026-12-01"
+  },
+  {
+   "seriesKey": "023:김국현의과학기술유행어도감",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "김국현의 과학기술 유행어 도감",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "1",
+     "ord": 1,
+     "isEnd": false,
+     "date": "2026-01-06",
+     "page": "A30",
+     "column": null,
+     "title": "[김국현의 과학기술 유행어 도감] [1] 피지컬 AI",
+     "url": "https://n.news.naver.com/article/023/0003951088",
+     "articleId": "0003951088"
+    },
+    {
+     "label": "20",
+     "ord": 20,
+     "isEnd": false,
+     "date": "2026-10-06",
+     "page": "A30",
+     "column": null,
+     "title": "[김국현의 과학기술 유행어 도감] [20] 종말 확률 ‘P(doom)’",
+     "url": "https://n.news.naver.com/article/023/0004002188",
+     "articleId": "0004002188"
+    },
+    {
+     "label": "21",
+     "ord": 21,
+     "isEnd": false,
+     "date": "2026-10-20",
+     "page": "A30",
+     "column": null,
+     "title": "[김국현의 과학기술 유행어 도감] [21] 중성미자",
+     "url": "https://n.news.naver.com/article/023/0004004727",
+     "articleId": "0004004727"
+    },
+    {
+     "label": "22",
+     "ord": 22,
+     "isEnd": false,
+     "date": "2026-11-03",
+     "page": "A34",
+     "column": null,
+     "title": "[김국현의 과학기술 유행어 도감] [22] 아이폰 ‘힌지니어’의 굴욕",
+     "url": "https://n.news.naver.com/article/023/0004007347",
+     "articleId": "0004007347"
+    },
+    {
+     "label": "23",
+     "ord": 23,
+     "isEnd": false,
+     "date": "2026-11-17",
+     "page": "A34",
+     "column": null,
+     "title": "[김국현의 과학기술 유행어 도감] [23] 보이저호, ‘1광일’ 도착",
+     "url": "https://n.news.naver.com/article/023/0004009933",
+     "articleId": "0004009933"
+    },
+    {
+     "label": "24",
+     "ord": 24,
+     "isEnd": false,
+     "date": "2026-12-01",
+     "page": "A34",
+     "column": null,
+     "title": "[김국현의 과학기술 유행어 도감] [24] AI 버블?",
+     "url": "https://n.news.naver.com/article/023/0004012600",
+     "articleId": "0004012600"
+    }
+   ],
+   "firstDate": "2026-01-06",
+   "lastDate": "2026-12-01"
+  },
+  {
+   "seriesKey": "023:우정아의아트스토리",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "우정아의 아트 스토리",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "614",
+     "ord": 614,
+     "isEnd": false,
+     "date": "2026-01-06",
+     "page": "A31",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [614] 어른이 다시 아이로",
+     "url": "https://n.news.naver.com/article/023/0003951089",
+     "articleId": "0003951089"
+    },
+    {
+     "label": "615",
+     "ord": 615,
+     "isEnd": false,
+     "date": "2026-01-13",
+     "page": "A31",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [615] 나폴리의 태양",
+     "url": "https://n.news.naver.com/article/023/0003952513",
+     "articleId": "0003952513"
+    },
+    {
+     "label": "652",
+     "ord": 652,
+     "isEnd": false,
+     "date": "2026-10-06",
+     "page": "A31",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [652] 나란히 걸린 윤형근과 로스코",
+     "url": "https://n.news.naver.com/article/023/0004002190",
+     "articleId": "0004002190"
+    },
+    {
+     "label": "653",
+     "ord": 653,
+     "isEnd": false,
+     "date": "2026-10-13",
+     "page": "A31",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [653] 서정 시인의 극적인 최후",
+     "url": "https://n.news.naver.com/article/023/0004003388",
+     "articleId": "0004003388"
+    },
+    {
+     "label": "654",
+     "ord": 654,
+     "isEnd": false,
+     "date": "2026-10-20",
+     "page": "A31",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [654] 박물관도 식후경",
+     "url": "https://n.news.naver.com/article/023/0004004729",
+     "articleId": "0004004729"
+    },
+    {
+     "label": "655",
+     "ord": 655,
+     "isEnd": false,
+     "date": "2026-10-27",
+     "page": "A31",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [655] 바우하우스 주전자 3억원",
+     "url": "https://n.news.naver.com/article/023/0004006027",
+     "articleId": "0004006027"
+    },
+    {
+     "label": "656",
+     "ord": 656,
+     "isEnd": false,
+     "date": "2026-11-03",
+     "page": "A35",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [656] 화랑에 틈입한 막걸리집",
+     "url": "https://n.news.naver.com/article/023/0004007346",
+     "articleId": "0004007346"
+    },
+    {
+     "label": "657",
+     "ord": 657,
+     "isEnd": false,
+     "date": "2026-11-10",
+     "page": "A31",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [657] 불꽃처럼 연주하는 파가니니",
+     "url": "https://n.news.naver.com/article/023/0004008637",
+     "articleId": "0004008637"
+    },
+    {
+     "label": "658",
+     "ord": 658,
+     "isEnd": false,
+     "date": "2026-11-17",
+     "page": "A35",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [658] 먼지마저 멈춘 듯한 고요함",
+     "url": "https://n.news.naver.com/article/023/0004009935",
+     "articleId": "0004009935"
+    },
+    {
+     "label": "659",
+     "ord": 659,
+     "isEnd": false,
+     "date": "2026-11-24",
+     "page": "A35",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [659] 빈 작업실에 피어난 봄",
+     "url": "https://n.news.naver.com/article/023/0004011252",
+     "articleId": "0004011252"
+    },
+    {
+     "label": "660",
+     "ord": 660,
+     "isEnd": false,
+     "date": "2026-12-01",
+     "page": "A35",
+     "column": null,
+     "title": "[우정아의 아트 스토리] [660] 야수파 화가가 그린 딸",
+     "url": "https://n.news.naver.com/article/023/0004012601",
+     "articleId": "0004012601"
+    }
+   ],
+   "firstDate": "2026-01-06",
+   "lastDate": "2026-12-01"
+  },
+  {
+   "seriesKey": "023:김교석의남자의물건",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "김교석의 남자의 물건",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "28",
+     "ord": 28,
+     "isEnd": false,
+     "date": "2026-01-09",
+     "page": "A25",
+     "column": null,
+     "title": "[김교석의 남자의 물건] [28] 말 엉덩이 가죽 6개월 무두질해 만든다",
+     "url": "https://n.news.naver.com/article/023/0003951839",
+     "articleId": "0003951839"
+    },
+    {
+     "label": "45",
+     "ord": 45,
+     "isEnd": false,
+     "date": "2026-10-06",
+     "page": "A28",
+     "column": null,
+     "title": "[김교석의 남자의 물건] [45] 오직 한 사람을 위한 빛",
+     "url": "https://n.news.naver.com/article/023/0004002182",
+     "articleId": "0004002182"
+    },
+    {
+     "label": "46",
+     "ord": 46,
+     "isEnd": false,
+     "date": "2026-11-03",
+     "page": "A32",
+     "column": null,
+     "title": "[김교석의 남자의 물건] [46] 익숙한 클래식에 새로움 3% 더한 ‘요즘 V넥’",
+     "url": "https://n.news.naver.com/article/023/0004007345",
+     "articleId": "0004007345"
+    },
+    {
+     "label": "47",
+     "ord": 47,
+     "isEnd": false,
+     "date": "2026-12-01",
+     "page": "A30",
+     "column": null,
+     "title": "[김교석의 남자의 물건] [47] 묶지 않아도 멋은 풀리지 않는다",
+     "url": "https://n.news.naver.com/article/023/0004012599",
+     "articleId": "0004012599"
+    }
+   ],
+   "firstDate": "2026-01-09",
+   "lastDate": "2026-12-01"
+  },
+  {
+   "seriesKey": "023:류호정의톱밥먹는중입니다",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "류호정의 톱밥 먹는 중입니다",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "13",
+     "ord": 13,
+     "isEnd": false,
+     "date": "2026-01-13",
+     "page": "A29",
+     "column": null,
+     "title": "[류호정의 톱밥 먹는 중입니다] [13] 일이란 무엇으로 구성되는가",
+     "url": "https://n.news.naver.com/article/023/0003952516",
+     "articleId": "0003952516"
+    },
+    {
+     "label": "31",
+     "ord": 31,
+     "isEnd": false,
+     "date": "2026-10-06",
+     "page": "A29",
+     "column": null,
+     "title": "[류호정의 톱밥 먹는 중입니다] [31] 예비 신혼부부 울린 ‘생애좌절대출’",
+     "url": "https://n.news.naver.com/article/023/0004002185",
+     "articleId": "0004002185"
+    },
+    {
+     "label": "32",
+     "ord": 32,
+     "isEnd": false,
+     "date": "2026-10-20",
+     "page": "A29",
+     "column": null,
+     "title": "[류호정의 톱밥 먹는 중입니다] [32] ‘기사님’이 돼 만난 어릴 적 풍경",
+     "url": "https://n.news.naver.com/article/023/0004004724",
+     "articleId": "0004004724"
+    },
+    {
+     "label": "33",
+     "ord": 33,
+     "isEnd": false,
+     "date": "2026-11-03",
+     "page": "A33",
+     "column": null,
+     "title": "[류호정의 톱밥 먹는 중입니다] [33] 근사한 목수의 신혼집을 꿈꿨건만",
+     "url": "https://n.news.naver.com/article/023/0004007343",
+     "articleId": "0004007343"
+    },
+    {
+     "label": "34",
+     "ord": 34,
+     "isEnd": false,
+     "date": "2026-11-17",
+     "page": "A33",
+     "column": null,
+     "title": "[류호정의 톱밥 먹는 중입니다] [34] “목수 일 계속할 건가요?” 의사가 물었다",
+     "url": "https://n.news.naver.com/article/023/0004009934",
+     "articleId": "0004009934"
+    },
+    {
+     "label": "35",
+     "ord": 35,
+     "isEnd": false,
+     "date": "2026-12-01",
+     "page": "A33",
+     "column": null,
+     "title": "[류호정의 톱밥 먹는 중입니다] [35] 과거의 내가 오늘의 나에게",
+     "url": "https://n.news.naver.com/article/023/0004012602",
+     "articleId": "0004012602"
+    }
+   ],
+   "firstDate": "2026-01-13",
+   "lastDate": "2026-12-01"
+  },
+  {
+   "seriesKey": "032:만나듣다",
+   "press": "032",
+   "pressName": "경향신문",
+   "name": "만나듣다",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "⑫",
+     "ord": 12,
+     "isEnd": false,
+     "date": "2026-11-03",
+     "page": "A16",
+     "column": null,
+     "title": "“동물 쉽게 죽이면서 죽임도 외주화하는 사회”···기록으로 싸우는 르포 작가 정윤영[만나듣다]⑫",
+     "url": "https://n.news.naver.com/article/032/0003480086",
+     "articleId": "0003480086"
+    },
+    {
+     "label": "⑭",
+     "ord": 14,
+     "isEnd": false,
+     "date": "2026-12-01",
+     "page": "A16",
+     "column": null,
+     "title": "“인간해방의 길, 연대와 자치에서 다시 찾는다”···[만나듣다]⑭김세균 백기완노나메기재단 고문",
+     "url": "https://n.news.naver.com/article/032/0003485945",
+     "articleId": "0003485945"
+    }
+   ],
+   "firstDate": "2026-11-03",
+   "lastDate": "2026-12-01"
+  },
+  {
    "seriesKey": "023:문태준의가슴이따뜻해지는",
    "press": "023",
    "pressName": "조선일보",
@@ -2456,250 +2968,6 @@
    "lastDate": "2026-11-25"
   },
   {
-   "seriesKey": "020:임용한의전쟁사",
-   "press": "020",
-   "pressName": "동아일보",
-   "name": "임용한의 전쟁사",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "398",
-     "ord": 398,
-     "isEnd": false,
-     "date": "2026-01-06",
-     "page": "A31",
-     "column": null,
-     "title": "혁명의 봄[임용한의 전쟁사]〈398〉",
-     "url": "https://n.news.naver.com/article/020/0003686970",
-     "articleId": "0003686970"
-    },
-    {
-     "label": "399",
-     "ord": 399,
-     "isEnd": false,
-     "date": "2026-01-13",
-     "page": "A27",
-     "column": null,
-     "title": "우리가 겪지 못했던 세계[임용한의 전쟁사]〈399〉",
-     "url": "https://n.news.naver.com/article/020/0003688744",
-     "articleId": "0003688744"
-    },
-    {
-     "label": "436",
-     "ord": 436,
-     "isEnd": false,
-     "date": "2026-10-06",
-     "page": "A31",
-     "column": null,
-     "title": "‘방어용’ 지뢰?[임용한의 전쟁사]〈436〉",
-     "url": "https://n.news.naver.com/article/020/0003752806",
-     "articleId": "0003752806"
-    },
-    {
-     "label": "437",
-     "ord": 437,
-     "isEnd": false,
-     "date": "2026-10-13",
-     "page": "A27",
-     "column": null,
-     "title": "클라우제비츠가 말한 전쟁[임용한의 전쟁사]〈437〉",
-     "url": "https://n.news.naver.com/article/020/0003754396",
-     "articleId": "0003754396"
-    },
-    {
-     "label": "438",
-     "ord": 438,
-     "isEnd": false,
-     "date": "2026-10-20",
-     "page": "A27",
-     "column": null,
-     "title": "권력의 승부, 책임의 승부[임용한의 전쟁사]〈438〉",
-     "url": "https://n.news.naver.com/article/020/0003756030",
-     "articleId": "0003756030"
-    },
-    {
-     "label": "439",
-     "ord": 439,
-     "isEnd": false,
-     "date": "2026-10-27",
-     "page": "A31",
-     "column": null,
-     "title": "비방 엄금하면 비난 사라진다?[임용한의 전쟁사]〈439〉",
-     "url": "https://n.news.naver.com/article/020/0003757797",
-     "articleId": "0003757797"
-    },
-    {
-     "label": "440",
-     "ord": 440,
-     "isEnd": false,
-     "date": "2026-11-03",
-     "page": "A27",
-     "column": null,
-     "title": "군의 정치 중립[임용한의 전쟁사]〈440〉",
-     "url": "https://n.news.naver.com/article/020/0003759502",
-     "articleId": "0003759502"
-    },
-    {
-     "label": "441",
-     "ord": 441,
-     "isEnd": false,
-     "date": "2026-11-10",
-     "page": "A31",
-     "column": null,
-     "title": "푸틴의 죄, 트럼프의 죄[임용한의 전쟁사]〈441〉",
-     "url": "https://n.news.naver.com/article/020/0003761164",
-     "articleId": "0003761164"
-    },
-    {
-     "label": "442",
-     "ord": 442,
-     "isEnd": false,
-     "date": "2026-11-17",
-     "page": "A31",
-     "column": null,
-     "title": "나당전쟁의 교훈[임용한의 전쟁사]〈442〉",
-     "url": "https://n.news.naver.com/article/020/0003762854",
-     "articleId": "0003762854"
-    },
-    {
-     "label": "443",
-     "ord": 443,
-     "isEnd": false,
-     "date": "2026-11-24",
-     "page": "A31",
-     "column": null,
-     "title": "제국의 오만[임용한의 전쟁사]〈443〉",
-     "url": "https://n.news.naver.com/article/020/0003764505",
-     "articleId": "0003764505"
-    }
-   ],
-   "firstDate": "2026-01-06",
-   "lastDate": "2026-11-24"
-  },
-  {
-   "seriesKey": "023:우정아의아트스토리",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "우정아의 아트 스토리",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "614",
-     "ord": 614,
-     "isEnd": false,
-     "date": "2026-01-06",
-     "page": "A31",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [614] 어른이 다시 아이로",
-     "url": "https://n.news.naver.com/article/023/0003951089",
-     "articleId": "0003951089"
-    },
-    {
-     "label": "615",
-     "ord": 615,
-     "isEnd": false,
-     "date": "2026-01-13",
-     "page": "A31",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [615] 나폴리의 태양",
-     "url": "https://n.news.naver.com/article/023/0003952513",
-     "articleId": "0003952513"
-    },
-    {
-     "label": "652",
-     "ord": 652,
-     "isEnd": false,
-     "date": "2026-10-06",
-     "page": "A31",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [652] 나란히 걸린 윤형근과 로스코",
-     "url": "https://n.news.naver.com/article/023/0004002190",
-     "articleId": "0004002190"
-    },
-    {
-     "label": "653",
-     "ord": 653,
-     "isEnd": false,
-     "date": "2026-10-13",
-     "page": "A31",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [653] 서정 시인의 극적인 최후",
-     "url": "https://n.news.naver.com/article/023/0004003388",
-     "articleId": "0004003388"
-    },
-    {
-     "label": "654",
-     "ord": 654,
-     "isEnd": false,
-     "date": "2026-10-20",
-     "page": "A31",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [654] 박물관도 식후경",
-     "url": "https://n.news.naver.com/article/023/0004004729",
-     "articleId": "0004004729"
-    },
-    {
-     "label": "655",
-     "ord": 655,
-     "isEnd": false,
-     "date": "2026-10-27",
-     "page": "A31",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [655] 바우하우스 주전자 3억원",
-     "url": "https://n.news.naver.com/article/023/0004006027",
-     "articleId": "0004006027"
-    },
-    {
-     "label": "656",
-     "ord": 656,
-     "isEnd": false,
-     "date": "2026-11-03",
-     "page": "A35",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [656] 화랑에 틈입한 막걸리집",
-     "url": "https://n.news.naver.com/article/023/0004007346",
-     "articleId": "0004007346"
-    },
-    {
-     "label": "657",
-     "ord": 657,
-     "isEnd": false,
-     "date": "2026-11-10",
-     "page": "A31",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [657] 불꽃처럼 연주하는 파가니니",
-     "url": "https://n.news.naver.com/article/023/0004008637",
-     "articleId": "0004008637"
-    },
-    {
-     "label": "658",
-     "ord": 658,
-     "isEnd": false,
-     "date": "2026-11-17",
-     "page": "A35",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [658] 먼지마저 멈춘 듯한 고요함",
-     "url": "https://n.news.naver.com/article/023/0004009935",
-     "articleId": "0004009935"
-    },
-    {
-     "label": "659",
-     "ord": 659,
-     "isEnd": false,
-     "date": "2026-11-24",
-     "page": "A35",
-     "column": null,
-     "title": "[우정아의 아트 스토리] [659] 빈 작업실에 피어난 봄",
-     "url": "https://n.news.naver.com/article/023/0004011252",
-     "articleId": "0004011252"
-    }
-   ],
-   "firstDate": "2026-01-06",
-   "lastDate": "2026-11-24"
-  },
-  {
    "seriesKey": "023:문지혁의슬기로운문학생활",
    "press": "023",
    "pressName": "조선일보",
@@ -3127,73 +3395,6 @@
    "lastDate": "2026-11-19"
   },
   {
-   "seriesKey": "023:김국현의과학기술유행어도감",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "김국현의 과학기술 유행어 도감",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "1",
-     "ord": 1,
-     "isEnd": false,
-     "date": "2026-01-06",
-     "page": "A30",
-     "column": null,
-     "title": "[김국현의 과학기술 유행어 도감] [1] 피지컬 AI",
-     "url": "https://n.news.naver.com/article/023/0003951088",
-     "articleId": "0003951088"
-    },
-    {
-     "label": "20",
-     "ord": 20,
-     "isEnd": false,
-     "date": "2026-10-06",
-     "page": "A30",
-     "column": null,
-     "title": "[김국현의 과학기술 유행어 도감] [20] 종말 확률 ‘P(doom)’",
-     "url": "https://n.news.naver.com/article/023/0004002188",
-     "articleId": "0004002188"
-    },
-    {
-     "label": "21",
-     "ord": 21,
-     "isEnd": false,
-     "date": "2026-10-20",
-     "page": "A30",
-     "column": null,
-     "title": "[김국현의 과학기술 유행어 도감] [21] 중성미자",
-     "url": "https://n.news.naver.com/article/023/0004004727",
-     "articleId": "0004004727"
-    },
-    {
-     "label": "22",
-     "ord": 22,
-     "isEnd": false,
-     "date": "2026-11-03",
-     "page": "A34",
-     "column": null,
-     "title": "[김국현의 과학기술 유행어 도감] [22] 아이폰 ‘힌지니어’의 굴욕",
-     "url": "https://n.news.naver.com/article/023/0004007347",
-     "articleId": "0004007347"
-    },
-    {
-     "label": "23",
-     "ord": 23,
-     "isEnd": false,
-     "date": "2026-11-17",
-     "page": "A34",
-     "column": null,
-     "title": "[김국현의 과학기술 유행어 도감] [23] 보이저호, ‘1광일’ 도착",
-     "url": "https://n.news.naver.com/article/023/0004009933",
-     "articleId": "0004009933"
-    }
-   ],
-   "firstDate": "2026-01-06",
-   "lastDate": "2026-11-17"
-  },
-  {
    "seriesKey": "020:이상곤의실록한의학",
    "press": "020",
    "pressName": "동아일보",
@@ -3233,73 +3434,6 @@
      "title": "인조-영조 괴롭힌 ‘귓속 소리’… 소리 달라도 결국 스트레스 탓[이상곤의 실록한의학]〈181〉",
      "url": "https://n.news.naver.com/article/020/0003762852",
      "articleId": "0003762852"
-    }
-   ],
-   "firstDate": "2026-01-13",
-   "lastDate": "2026-11-17"
-  },
-  {
-   "seriesKey": "023:류호정의톱밥먹는중입니다",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "류호정의 톱밥 먹는 중입니다",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "13",
-     "ord": 13,
-     "isEnd": false,
-     "date": "2026-01-13",
-     "page": "A29",
-     "column": null,
-     "title": "[류호정의 톱밥 먹는 중입니다] [13] 일이란 무엇으로 구성되는가",
-     "url": "https://n.news.naver.com/article/023/0003952516",
-     "articleId": "0003952516"
-    },
-    {
-     "label": "31",
-     "ord": 31,
-     "isEnd": false,
-     "date": "2026-10-06",
-     "page": "A29",
-     "column": null,
-     "title": "[류호정의 톱밥 먹는 중입니다] [31] 예비 신혼부부 울린 ‘생애좌절대출’",
-     "url": "https://n.news.naver.com/article/023/0004002185",
-     "articleId": "0004002185"
-    },
-    {
-     "label": "32",
-     "ord": 32,
-     "isEnd": false,
-     "date": "2026-10-20",
-     "page": "A29",
-     "column": null,
-     "title": "[류호정의 톱밥 먹는 중입니다] [32] ‘기사님’이 돼 만난 어릴 적 풍경",
-     "url": "https://n.news.naver.com/article/023/0004004724",
-     "articleId": "0004004724"
-    },
-    {
-     "label": "33",
-     "ord": 33,
-     "isEnd": false,
-     "date": "2026-11-03",
-     "page": "A33",
-     "column": null,
-     "title": "[류호정의 톱밥 먹는 중입니다] [33] 근사한 목수의 신혼집을 꿈꿨건만",
-     "url": "https://n.news.naver.com/article/023/0004007343",
-     "articleId": "0004007343"
-    },
-    {
-     "label": "34",
-     "ord": 34,
-     "isEnd": false,
-     "date": "2026-11-17",
-     "page": "A33",
-     "column": null,
-     "title": "[류호정의 톱밥 먹는 중입니다] [34] “목수 일 계속할 건가요?” 의사가 물었다",
-     "url": "https://n.news.naver.com/article/023/0004009934",
-     "articleId": "0004009934"
     }
    ],
    "firstDate": "2026-01-13",
@@ -3542,74 +3676,6 @@
    ],
    "firstDate": "2026-01-06",
    "lastDate": "2026-11-04"
-  },
-  {
-   "seriesKey": "023:김교석의남자의물건",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "김교석의 남자의 물건",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "28",
-     "ord": 28,
-     "isEnd": false,
-     "date": "2026-01-09",
-     "page": "A25",
-     "column": null,
-     "title": "[김교석의 남자의 물건] [28] 말 엉덩이 가죽 6개월 무두질해 만든다",
-     "url": "https://n.news.naver.com/article/023/0003951839",
-     "articleId": "0003951839"
-    },
-    {
-     "label": "45",
-     "ord": 45,
-     "isEnd": false,
-     "date": "2026-10-06",
-     "page": "A28",
-     "column": null,
-     "title": "[김교석의 남자의 물건] [45] 오직 한 사람을 위한 빛",
-     "url": "https://n.news.naver.com/article/023/0004002182",
-     "articleId": "0004002182"
-    },
-    {
-     "label": "46",
-     "ord": 46,
-     "isEnd": false,
-     "date": "2026-11-03",
-     "page": "A32",
-     "column": null,
-     "title": "[김교석의 남자의 물건] [46] 익숙한 클래식에 새로움 3% 더한 ‘요즘 V넥’",
-     "url": "https://n.news.naver.com/article/023/0004007345",
-     "articleId": "0004007345"
-    }
-   ],
-   "firstDate": "2026-01-09",
-   "lastDate": "2026-11-03"
-  },
-  {
-   "seriesKey": "032:만나듣다",
-   "press": "032",
-   "pressName": "경향신문",
-   "name": "만나듣다",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "⑫",
-     "ord": 12,
-     "isEnd": false,
-     "date": "2026-11-03",
-     "page": "A16",
-     "column": null,
-     "title": "“동물 쉽게 죽이면서 죽임도 외주화하는 사회”···기록으로 싸우는 르포 작가 정윤영[만나듣다]⑫",
-     "url": "https://n.news.naver.com/article/032/0003480086",
-     "articleId": "0003480086"
-    }
-   ],
-   "firstDate": "2026-11-03",
-   "lastDate": "2026-11-03"
   },
   {
    "seriesKey": "023:르포대한민국",
