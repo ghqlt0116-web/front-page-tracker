@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "collectedAt": "2026-12-02T16:01:59",
+ "collectedAt": "2026-12-02T16:27:22",
  "articles": [
   {
    "press": "009",
@@ -96,7 +96,8 @@
    "articleId": "0005772463",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -112,7 +113,8 @@
    "url": "https://n.news.naver.com/article/009/0005772464",
    "articleId": "0005772464",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "009",
@@ -3355,9 +3357,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "증안펀드관리위원장에 강면욱 前 국민연금CIO",
-   "url": "https://n.news.naver.com/article/015/0005361128",
-   "articleId": "0005361128",
+   "title": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망'",
+   "url": "https://n.news.naver.com/article/015/0005361135",
+   "articleId": "0005361135",
    "seriesKey": null,
    "seriesType": null
   },
@@ -3367,6 +3369,22 @@
    "date": "2026-12-03",
    "page": "A18",
    "pageOrder": 3,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "고배당주 된 삼전닉스, 자금 더 몰릴 듯",
+   "url": "https://n.news.naver.com/article/015/0005361131",
+   "articleId": "0005361131",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-03",
+   "page": "A18",
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -3382,30 +3400,14 @@
    "pressName": "한국경제",
    "date": "2026-12-03",
    "page": "A18",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "고배당주된 삼전닉스, 자금 더 몰릴 듯",
-   "url": "https://n.news.naver.com/article/015/0005361131",
-   "articleId": "0005361131",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "015",
-   "pressName": "한국경제",
-   "date": "2026-12-03",
-   "page": "A18",
    "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망'",
-   "url": "https://n.news.naver.com/article/015/0005361135",
-   "articleId": "0005361135",
+   "title": "증안펀드관리위원장에 강면욱 前 국민연금CIO",
+   "url": "https://n.news.naver.com/article/015/0005361128",
+   "articleId": "0005361128",
    "seriesKey": null,
    "seriesType": null
   },
@@ -3416,12 +3418,12 @@
    "page": "A19",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/02/5361140.jpg?type=nf264_176",
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
-   "title": "주가 66% 폭등한 두부 회사…한국 개미들 日서 '보물 찾기'",
-   "url": "https://n.news.naver.com/article/015/0005361140",
-   "articleId": "0005361140",
+   "title": "넷플릭스 반토막 날 때 주가 40% 뛴 월트디즈니",
+   "url": "https://n.news.naver.com/article/015/0005361136",
+   "articleId": "0005361136",
    "seriesKey": null,
    "seriesType": null
   },
@@ -3435,9 +3437,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "넷플릭스 반토막 날 때…주가 40% 뛴 월트디즈니",
-   "url": "https://n.news.naver.com/article/015/0005361136",
-   "articleId": "0005361136",
+   "title": "인텔 이어 엔비디아도 美 정부가 주주 될까",
+   "url": "https://n.news.naver.com/article/015/0005361141",
+   "articleId": "0005361141",
    "seriesKey": null,
    "seriesType": null
   },
@@ -3451,9 +3453,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "마벨, 호실적에도 주가 급락한 까닭",
-   "url": "https://n.news.naver.com/article/015/0005361139",
-   "articleId": "0005361139",
+   "title": "주가 66% 폭등한 두부 회사…한국 개미들 日서 '보물 찾기'",
+   "url": "https://n.news.naver.com/article/015/0005361140",
+   "articleId": "0005361140",
    "seriesKey": null,
    "seriesType": null
   },
@@ -3467,9 +3469,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "인텔 이어 엔비디아도 美 정부가 주주 될까",
-   "url": "https://n.news.naver.com/article/015/0005361141",
-   "articleId": "0005361141",
+   "title": "마벨, 호실적에도 주가 급락한 까닭",
+   "url": "https://n.news.naver.com/article/015/0005361139",
+   "articleId": "0005361139",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4955,6 +4957,30 @@
    "page": "A1",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/03/4013166.jpg?type=nf264_176",
+   "column": null,
+   "title": "투자의 신으로 살다가… 나눔의 천사로 떠났다",
+   "url": "https://n.news.naver.com/article/023/0004013166",
+   "articleId": "0004013166",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0004013164",
+     "page": "A2",
+     "title": "“투자의 첫 규칙은 돈을 절대 잃지 않는 것, 두번째 규칙은 첫 규칙을 잊지 않는 것이다”",
+     "url": "https://n.news.naver.com/article/023/0004013164"
+    }
+   ]
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-03",
+   "page": "A1",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -4977,30 +5003,6 @@
    "pressName": "조선일보",
    "date": "2026-12-03",
    "page": "A1",
-   "pageOrder": 2,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "투자의 신으로 살다가… 나눔의 천사로 떠났다",
-   "url": "https://n.news.naver.com/article/023/0004013166",
-   "articleId": "0004013166",
-   "seriesKey": null,
-   "seriesType": null,
-   "related": [
-    {
-     "articleId": "0004013164",
-     "page": "A2",
-     "title": "“투자의 첫 규칙은 돈을 절대 잃지 않는 것, 두번째 규칙은 첫 규칙을 잊지 않는 것이다”",
-     "url": "https://n.news.naver.com/article/023/0004013164"
-    }
-   ]
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-03",
-   "page": "A1",
    "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
@@ -5009,6 +5011,47 @@
    "title": "중앙지법 재판장 전원 ‘曺 탄핵 반대’ 회의 소집",
    "url": "https://n.news.naver.com/article/023/0004013167",
    "articleId": "0004013167",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": []
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-03",
+   "page": "A1",
+   "pageOrder": 4,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "‘중국 권력 심장’에 김정은 부른 시진핑",
+   "url": "https://n.news.naver.com/article/023/0004013169",
+   "articleId": "0004013169",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0004013163",
+     "page": "A3",
+     "title": "“中은 의지할 이웃” 김정은 발언, 北 발표선 빠져",
+     "url": "https://n.news.naver.com/article/023/0004013163"
+    }
+   ]
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-03",
+   "page": "A1",
+   "pageOrder": 5,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "北中 밀착 속 韓美는 연합사 해체 수순",
+   "url": "https://n.news.naver.com/article/023/0004013170",
+   "articleId": "0004013170",
    "seriesKey": null,
    "seriesType": null,
    "related": []
@@ -5106,6 +5149,22 @@
    "title": "고속도로 덮친 2m 헬기 부품… 수리온 비행 중 또 사고",
    "url": "https://n.news.naver.com/article/023/0004013157",
    "articleId": "0004013157",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-03",
+   "page": "A6",
+   "pageOrder": 1,
+   "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/03/4013168.jpg?type=nf264_176",
+   "column": null,
+   "title": "與, 조희대 탄핵 사유로 “소송 지휘권 남용”… 李선거법 사건 등 걸어",
+   "url": "https://n.news.naver.com/article/023/0004013168",
+   "articleId": "0004013168",
    "seriesKey": null,
    "seriesType": null
   },
