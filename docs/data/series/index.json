@@ -1,6 +1,217 @@
 {
  "series": [
   {
+   "seriesKey": "023:이응준의과거에서보내는엽서",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "이응준의 과거에서 보내는 엽서",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "47",
+     "ord": 47,
+     "isEnd": false,
+     "date": "2026-01-01",
+     "page": "A26",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [47] 우주소년 아톰",
+     "url": "https://n.news.naver.com/article/023/0003950198",
+     "articleId": "0003950198"
+    },
+    {
+     "label": "48",
+     "ord": 48,
+     "isEnd": false,
+     "date": "2026-01-08",
+     "page": "A30",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [48] 마오쩌둥과 저우언라이",
+     "url": "https://n.news.naver.com/article/023/0003951589",
+     "articleId": "0003951589"
+    },
+    {
+     "label": "87",
+     "ord": 87,
+     "isEnd": false,
+     "date": "2026-10-08",
+     "page": "A30",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [87] 버마의 ‘암살자(들)’",
+     "url": "https://n.news.naver.com/article/023/0004002649",
+     "articleId": "0004002649"
+    },
+    {
+     "label": "88",
+     "ord": 88,
+     "isEnd": false,
+     "date": "2026-10-15",
+     "page": "A30",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [88] ‘마녀사냥’의 중독성",
+     "url": "https://n.news.naver.com/article/023/0004003846",
+     "articleId": "0004003846"
+    },
+    {
+     "label": "89",
+     "ord": 89,
+     "isEnd": false,
+     "date": "2026-10-22",
+     "page": "A30",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [89] 케네디의 승부수",
+     "url": "https://n.news.naver.com/article/023/0004005158",
+     "articleId": "0004005158"
+    },
+    {
+     "label": "90",
+     "ord": 90,
+     "isEnd": false,
+     "date": "2026-10-29",
+     "page": "A30",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [90] 튀르키예의 진짜 혁명",
+     "url": "https://n.news.naver.com/article/023/0004006480",
+     "articleId": "0004006480"
+    },
+    {
+     "label": "91",
+     "ord": 91,
+     "isEnd": false,
+     "date": "2026-11-05",
+     "page": "A30",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [91] 프로이트의 1900년",
+     "url": "https://n.news.naver.com/article/023/0004007789",
+     "articleId": "0004007789"
+    },
+    {
+     "label": "92",
+     "ord": 92,
+     "isEnd": false,
+     "date": "2026-11-12",
+     "page": "A34",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [92] 마지막 빨치산 정순덕",
+     "url": "https://n.news.naver.com/article/023/0004009077",
+     "articleId": "0004009077"
+    },
+    {
+     "label": "93",
+     "ord": 93,
+     "isEnd": false,
+     "date": "2026-11-19",
+     "page": "A34",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [93] 링컨이 일깨운 국가의 의미",
+     "url": "https://n.news.naver.com/article/023/0004010401",
+     "articleId": "0004010401"
+    },
+    {
+     "label": "94",
+     "ord": 94,
+     "isEnd": false,
+     "date": "2026-11-26",
+     "page": "A34",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [94] 도쿄를 뒤흔든 할복",
+     "url": "https://n.news.naver.com/article/023/0004011725",
+     "articleId": "0004011725"
+    },
+    {
+     "label": "95",
+     "ord": 95,
+     "isEnd": false,
+     "date": "2026-12-03",
+     "page": "A34",
+     "column": null,
+     "title": "[이응준의 과거에서 보내는 엽서] [95] ‘금 모으기’ 또 가능할까",
+     "url": "https://n.news.naver.com/article/023/0004013080",
+     "articleId": "0004013080"
+    }
+   ],
+   "firstDate": "2026-01-01",
+   "lastDate": "2026-12-03"
+  },
+  {
+   "seriesKey": "023:이미도의아라비안나이트",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "이미도의 아라비안 舞飛 나이트",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "1",
+     "ord": 1,
+     "isEnd": false,
+     "date": "2026-01-01",
+     "page": "A27",
+     "column": null,
+     "title": "[이미도의 아라비안 舞飛 나이트] [1] When life gives you lemons, make lemonade",
+     "url": "https://n.news.naver.com/article/023/0003950199",
+     "articleId": "0003950199"
+    },
+    {
+     "label": "21",
+     "ord": 21,
+     "isEnd": false,
+     "date": "2026-10-08",
+     "page": "A31",
+     "column": null,
+     "title": "[이미도의 아라비안 舞飛 나이트] [21] 방관은 惡을 편든다",
+     "url": "https://n.news.naver.com/article/023/0004002650",
+     "articleId": "0004002650"
+    },
+    {
+     "label": "22",
+     "ord": 22,
+     "isEnd": false,
+     "date": "2026-10-22",
+     "page": "A31",
+     "column": null,
+     "title": "[이미도의 아라비안 舞飛 나이트] [22] 가장 해로운 칭찬",
+     "url": "https://n.news.naver.com/article/023/0004005159",
+     "articleId": "0004005159"
+    },
+    {
+     "label": "23",
+     "ord": 23,
+     "isEnd": false,
+     "date": "2026-11-05",
+     "page": "A31",
+     "column": null,
+     "title": "[이미도의 아라비안 舞飛 나이트] [23] 극장에서 죽는 히틀러",
+     "url": "https://n.news.naver.com/article/023/0004007790",
+     "articleId": "0004007790"
+    },
+    {
+     "label": "24",
+     "ord": 24,
+     "isEnd": false,
+     "date": "2026-11-19",
+     "page": "A35",
+     "column": null,
+     "title": "[이미도의 아라비안 舞飛 나이트] [24] CGV 유형의 A급 리더",
+     "url": "https://n.news.naver.com/article/023/0004010403",
+     "articleId": "0004010403"
+    },
+    {
+     "label": "25",
+     "ord": 25,
+     "isEnd": false,
+     "date": "2026-12-03",
+     "page": "A35",
+     "column": null,
+     "title": "[이미도의 아라비안 舞飛 나이트] [25] 프로메테우스의 딜레마",
+     "url": "https://n.news.naver.com/article/023/0004013081",
+     "articleId": "0004013081"
+    }
+   ],
+   "firstDate": "2026-01-01",
+   "lastDate": "2026-12-03"
+  },
+  {
    "seriesKey": "025:시조가있는아침",
    "press": "025",
    "pressName": "중앙일보",
@@ -2067,128 +2278,6 @@
    "lastDate": "2026-11-26"
   },
   {
-   "seriesKey": "023:이응준의과거에서보내는엽서",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "이응준의 과거에서 보내는 엽서",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "47",
-     "ord": 47,
-     "isEnd": false,
-     "date": "2026-01-01",
-     "page": "A26",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [47] 우주소년 아톰",
-     "url": "https://n.news.naver.com/article/023/0003950198",
-     "articleId": "0003950198"
-    },
-    {
-     "label": "48",
-     "ord": 48,
-     "isEnd": false,
-     "date": "2026-01-08",
-     "page": "A30",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [48] 마오쩌둥과 저우언라이",
-     "url": "https://n.news.naver.com/article/023/0003951589",
-     "articleId": "0003951589"
-    },
-    {
-     "label": "87",
-     "ord": 87,
-     "isEnd": false,
-     "date": "2026-10-08",
-     "page": "A30",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [87] 버마의 ‘암살자(들)’",
-     "url": "https://n.news.naver.com/article/023/0004002649",
-     "articleId": "0004002649"
-    },
-    {
-     "label": "88",
-     "ord": 88,
-     "isEnd": false,
-     "date": "2026-10-15",
-     "page": "A30",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [88] ‘마녀사냥’의 중독성",
-     "url": "https://n.news.naver.com/article/023/0004003846",
-     "articleId": "0004003846"
-    },
-    {
-     "label": "89",
-     "ord": 89,
-     "isEnd": false,
-     "date": "2026-10-22",
-     "page": "A30",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [89] 케네디의 승부수",
-     "url": "https://n.news.naver.com/article/023/0004005158",
-     "articleId": "0004005158"
-    },
-    {
-     "label": "90",
-     "ord": 90,
-     "isEnd": false,
-     "date": "2026-10-29",
-     "page": "A30",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [90] 튀르키예의 진짜 혁명",
-     "url": "https://n.news.naver.com/article/023/0004006480",
-     "articleId": "0004006480"
-    },
-    {
-     "label": "91",
-     "ord": 91,
-     "isEnd": false,
-     "date": "2026-11-05",
-     "page": "A30",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [91] 프로이트의 1900년",
-     "url": "https://n.news.naver.com/article/023/0004007789",
-     "articleId": "0004007789"
-    },
-    {
-     "label": "92",
-     "ord": 92,
-     "isEnd": false,
-     "date": "2026-11-12",
-     "page": "A34",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [92] 마지막 빨치산 정순덕",
-     "url": "https://n.news.naver.com/article/023/0004009077",
-     "articleId": "0004009077"
-    },
-    {
-     "label": "93",
-     "ord": 93,
-     "isEnd": false,
-     "date": "2026-11-19",
-     "page": "A34",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [93] 링컨이 일깨운 국가의 의미",
-     "url": "https://n.news.naver.com/article/023/0004010401",
-     "articleId": "0004010401"
-    },
-    {
-     "label": "94",
-     "ord": 94,
-     "isEnd": false,
-     "date": "2026-11-26",
-     "page": "A34",
-     "column": null,
-     "title": "[이응준의 과거에서 보내는 엽서] [94] 도쿄를 뒤흔든 할복",
-     "url": "https://n.news.naver.com/article/023/0004011725",
-     "articleId": "0004011725"
-    }
-   ],
-   "firstDate": "2026-01-01",
-   "lastDate": "2026-11-26"
-  },
-  {
    "seriesKey": "020:만화그리는의사들",
    "press": "020",
    "pressName": "동아일보",
@@ -3314,73 +3403,6 @@
    ],
    "firstDate": "2026-11-20",
    "lastDate": "2026-11-20"
-  },
-  {
-   "seriesKey": "023:이미도의아라비안나이트",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "이미도의 아라비안 舞飛 나이트",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "1",
-     "ord": 1,
-     "isEnd": false,
-     "date": "2026-01-01",
-     "page": "A27",
-     "column": null,
-     "title": "[이미도의 아라비안 舞飛 나이트] [1] When life gives you lemons, make lemonade",
-     "url": "https://n.news.naver.com/article/023/0003950199",
-     "articleId": "0003950199"
-    },
-    {
-     "label": "21",
-     "ord": 21,
-     "isEnd": false,
-     "date": "2026-10-08",
-     "page": "A31",
-     "column": null,
-     "title": "[이미도의 아라비안 舞飛 나이트] [21] 방관은 惡을 편든다",
-     "url": "https://n.news.naver.com/article/023/0004002650",
-     "articleId": "0004002650"
-    },
-    {
-     "label": "22",
-     "ord": 22,
-     "isEnd": false,
-     "date": "2026-10-22",
-     "page": "A31",
-     "column": null,
-     "title": "[이미도의 아라비안 舞飛 나이트] [22] 가장 해로운 칭찬",
-     "url": "https://n.news.naver.com/article/023/0004005159",
-     "articleId": "0004005159"
-    },
-    {
-     "label": "23",
-     "ord": 23,
-     "isEnd": false,
-     "date": "2026-11-05",
-     "page": "A31",
-     "column": null,
-     "title": "[이미도의 아라비안 舞飛 나이트] [23] 극장에서 죽는 히틀러",
-     "url": "https://n.news.naver.com/article/023/0004007790",
-     "articleId": "0004007790"
-    },
-    {
-     "label": "24",
-     "ord": 24,
-     "isEnd": false,
-     "date": "2026-11-19",
-     "page": "A35",
-     "column": null,
-     "title": "[이미도의 아라비안 舞飛 나이트] [24] CGV 유형의 A급 리더",
-     "url": "https://n.news.naver.com/article/023/0004010403",
-     "articleId": "0004010403"
-    }
-   ],
-   "firstDate": "2026-01-01",
-   "lastDate": "2026-11-19"
   },
   {
    "seriesKey": "032:cop31정치와삶사이1",
