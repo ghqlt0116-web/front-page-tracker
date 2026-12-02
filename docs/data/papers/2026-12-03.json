@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "collectedAt": "2026-12-02T17:00:08",
+ "collectedAt": "2026-12-02T17:28:34",
  "articles": [
   {
    "press": "009",
@@ -2311,7 +2311,8 @@
      "title": "월가 \"美 침체 온다\"…내년 금리인하 베팅",
      "url": "https://n.news.naver.com/article/015/0005361211"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2892,11 +2893,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/02/5361219.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/02/5361222.jpg?type=nf264_176",
    "column": null,
-   "title": "덩치는 큰데 기름값은 아낀다…미국인들 사로잡은 한국車",
-   "url": "https://n.news.naver.com/article/015/0005361219",
-   "articleId": "0005361219",
+   "title": "세액 공제·배터리 구독…韓 전기차 가격 싸진다",
+   "url": "https://n.news.naver.com/article/015/0005361222",
+   "articleId": "0005361222",
    "seriesKey": null,
    "seriesType": null
   },
@@ -2910,9 +2911,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[포토] '더 뉴 BMW X5' 국내 출시",
-   "url": "https://n.news.naver.com/article/015/0005361214",
-   "articleId": "0005361214",
+   "title": "'전력기기 골리앗' 대규모 증설…韓과 치열한 수주 경쟁",
+   "url": "https://n.news.naver.com/article/015/0005361218",
+   "articleId": "0005361218",
    "seriesKey": null,
    "seriesType": null
   },
@@ -2922,6 +2923,22 @@
    "date": "2026-12-03",
    "page": "A13",
    "pageOrder": 3,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "덩치는 큰데 기름값은 아낀다…미국인들 사로잡은 한국車",
+   "url": "https://n.news.naver.com/article/015/0005361219",
+   "articleId": "0005361219",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-03",
+   "page": "A13",
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -2937,7 +2954,7 @@
    "pressName": "한국경제",
    "date": "2026-12-03",
    "page": "A13",
-   "pageOrder": 4,
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -2953,30 +2970,14 @@
    "pressName": "한국경제",
    "date": "2026-12-03",
    "page": "A13",
-   "pageOrder": 5,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "'전력기기 골리앗' 대규모 증설…韓과 치열한 수주 경쟁 예고",
-   "url": "https://n.news.naver.com/article/015/0005361218",
-   "articleId": "0005361218",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "015",
-   "pressName": "한국경제",
-   "date": "2026-12-03",
-   "page": "A13",
    "pageOrder": 6,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "세액 공제·배터리 구독…韓 전기차 가격 싸진다",
-   "url": "https://n.news.naver.com/article/015/0005361222",
-   "articleId": "0005361222",
+   "title": "[포토] ‘더 뉴 BMW X5’ 국내 출시",
+   "url": "https://n.news.naver.com/article/015/0005361214",
+   "articleId": "0005361214",
    "seriesKey": null,
    "seriesType": null
   },
