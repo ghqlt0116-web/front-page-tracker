@@ -1,6 +1,139 @@
 {
  "series": [
   {
+   "seriesKey": "025:시조가있는아침",
+   "press": "025",
+   "pressName": "중앙일보",
+   "name": "시조가 있는 아침",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "310",
+     "ord": 310,
+     "isEnd": false,
+     "date": "2026-01-01",
+     "page": "A21",
+     "column": null,
+     "title": "[시조가 있는 아침] (310) 혹한(酷寒)",
+     "url": "https://n.news.naver.com/article/025/0003493756",
+     "articleId": "0003493756"
+    },
+    {
+     "label": "311",
+     "ord": 311,
+     "isEnd": false,
+     "date": "2026-01-08",
+     "page": "A26",
+     "column": null,
+     "title": "[시조가 있는 아침] (311) 동짓달 밤 길단 말이",
+     "url": "https://n.news.naver.com/article/025/0003495188",
+     "articleId": "0003495188"
+    },
+    {
+     "label": "349",
+     "ord": 349,
+     "isEnd": false,
+     "date": "2026-10-08",
+     "page": "A23",
+     "column": null,
+     "title": "[시조가 있는 아침] (349) 흰 이슬 서리 되니",
+     "url": "https://n.news.naver.com/article/025/0003556453",
+     "articleId": "0003556453"
+    },
+    {
+     "label": "350",
+     "ord": 350,
+     "isEnd": false,
+     "date": "2026-10-15",
+     "page": "A23",
+     "column": null,
+     "title": "[시조가 있는 아침] (350) 서귀포 바다",
+     "url": "https://n.news.naver.com/article/025/0003557987",
+     "articleId": "0003557987"
+    },
+    {
+     "label": "351",
+     "ord": 351,
+     "isEnd": false,
+     "date": "2026-10-22",
+     "page": "A27",
+     "column": null,
+     "title": "[시조가 있는 아침] (351) 흰 구름 푸른 내는",
+     "url": "https://n.news.naver.com/article/025/0003559618",
+     "articleId": "0003559618"
+    },
+    {
+     "label": "352",
+     "ord": 352,
+     "isEnd": false,
+     "date": "2026-10-29",
+     "page": "A27",
+     "column": null,
+     "title": "[시조가 있는 아침] (352) 사막으로 가는 길",
+     "url": "https://n.news.naver.com/article/025/0003561282",
+     "articleId": "0003561282"
+    },
+    {
+     "label": "353",
+     "ord": 353,
+     "isEnd": false,
+     "date": "2026-11-05",
+     "page": "A27",
+     "column": null,
+     "title": "[시조가 있는 아침] (353) 흉중(胸中)에 불이 나니",
+     "url": "https://n.news.naver.com/article/025/0003562920",
+     "articleId": "0003562920"
+    },
+    {
+     "label": "354",
+     "ord": 354,
+     "isEnd": false,
+     "date": "2026-11-12",
+     "page": "A23",
+     "column": null,
+     "title": "[시조가 있는 아침] (354) 가지 많은 나무",
+     "url": "https://n.news.naver.com/article/025/0003564563",
+     "articleId": "0003564563"
+    },
+    {
+     "label": "355",
+     "ord": 355,
+     "isEnd": false,
+     "date": "2026-11-19",
+     "page": "A27",
+     "column": null,
+     "title": "[시조가 있는 아침] (355) 한숨은 바람이 되고",
+     "url": "https://n.news.naver.com/article/025/0003566261",
+     "articleId": "0003566261"
+    },
+    {
+     "label": "356",
+     "ord": 356,
+     "isEnd": false,
+     "date": "2026-11-26",
+     "page": "A27",
+     "column": null,
+     "title": "[시조가 있는 아침] (356) 오늘",
+     "url": "https://n.news.naver.com/article/025/0003567979",
+     "articleId": "0003567979"
+    },
+    {
+     "label": "357",
+     "ord": 357,
+     "isEnd": false,
+     "date": "2026-12-03",
+     "page": "A23",
+     "column": null,
+     "title": "[시조가 있는 아침] (357) 평사(平沙)에 낙안(落雁)하고",
+     "url": "https://n.news.naver.com/article/025/0003569717",
+     "articleId": "0003569717"
+    }
+   ],
+   "firstDate": "2026-01-01",
+   "lastDate": "2026-12-03"
+  },
+  {
    "seriesKey": "020:임용한의전쟁사",
    "press": "020",
    "pressName": "동아일보",
@@ -2050,128 +2183,6 @@
      "title": "[이응준의 과거에서 보내는 엽서] [94] 도쿄를 뒤흔든 할복",
      "url": "https://n.news.naver.com/article/023/0004011725",
      "articleId": "0004011725"
-    }
-   ],
-   "firstDate": "2026-01-01",
-   "lastDate": "2026-11-26"
-  },
-  {
-   "seriesKey": "025:시조가있는아침",
-   "press": "025",
-   "pressName": "중앙일보",
-   "name": "시조가 있는 아침",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "310",
-     "ord": 310,
-     "isEnd": false,
-     "date": "2026-01-01",
-     "page": "A21",
-     "column": null,
-     "title": "[시조가 있는 아침] (310) 혹한(酷寒)",
-     "url": "https://n.news.naver.com/article/025/0003493756",
-     "articleId": "0003493756"
-    },
-    {
-     "label": "311",
-     "ord": 311,
-     "isEnd": false,
-     "date": "2026-01-08",
-     "page": "A26",
-     "column": null,
-     "title": "[시조가 있는 아침] (311) 동짓달 밤 길단 말이",
-     "url": "https://n.news.naver.com/article/025/0003495188",
-     "articleId": "0003495188"
-    },
-    {
-     "label": "349",
-     "ord": 349,
-     "isEnd": false,
-     "date": "2026-10-08",
-     "page": "A23",
-     "column": null,
-     "title": "[시조가 있는 아침] (349) 흰 이슬 서리 되니",
-     "url": "https://n.news.naver.com/article/025/0003556453",
-     "articleId": "0003556453"
-    },
-    {
-     "label": "350",
-     "ord": 350,
-     "isEnd": false,
-     "date": "2026-10-15",
-     "page": "A23",
-     "column": null,
-     "title": "[시조가 있는 아침] (350) 서귀포 바다",
-     "url": "https://n.news.naver.com/article/025/0003557987",
-     "articleId": "0003557987"
-    },
-    {
-     "label": "351",
-     "ord": 351,
-     "isEnd": false,
-     "date": "2026-10-22",
-     "page": "A27",
-     "column": null,
-     "title": "[시조가 있는 아침] (351) 흰 구름 푸른 내는",
-     "url": "https://n.news.naver.com/article/025/0003559618",
-     "articleId": "0003559618"
-    },
-    {
-     "label": "352",
-     "ord": 352,
-     "isEnd": false,
-     "date": "2026-10-29",
-     "page": "A27",
-     "column": null,
-     "title": "[시조가 있는 아침] (352) 사막으로 가는 길",
-     "url": "https://n.news.naver.com/article/025/0003561282",
-     "articleId": "0003561282"
-    },
-    {
-     "label": "353",
-     "ord": 353,
-     "isEnd": false,
-     "date": "2026-11-05",
-     "page": "A27",
-     "column": null,
-     "title": "[시조가 있는 아침] (353) 흉중(胸中)에 불이 나니",
-     "url": "https://n.news.naver.com/article/025/0003562920",
-     "articleId": "0003562920"
-    },
-    {
-     "label": "354",
-     "ord": 354,
-     "isEnd": false,
-     "date": "2026-11-12",
-     "page": "A23",
-     "column": null,
-     "title": "[시조가 있는 아침] (354) 가지 많은 나무",
-     "url": "https://n.news.naver.com/article/025/0003564563",
-     "articleId": "0003564563"
-    },
-    {
-     "label": "355",
-     "ord": 355,
-     "isEnd": false,
-     "date": "2026-11-19",
-     "page": "A27",
-     "column": null,
-     "title": "[시조가 있는 아침] (355) 한숨은 바람이 되고",
-     "url": "https://n.news.naver.com/article/025/0003566261",
-     "articleId": "0003566261"
-    },
-    {
-     "label": "356",
-     "ord": 356,
-     "isEnd": false,
-     "date": "2026-11-26",
-     "page": "A27",
-     "column": null,
-     "title": "[시조가 있는 아침] (356) 오늘",
-     "url": "https://n.news.naver.com/article/025/0003567979",
-     "articleId": "0003567979"
     }
    ],
    "firstDate": "2026-01-01",
