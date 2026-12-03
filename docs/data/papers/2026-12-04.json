@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "collectedAt": "2026-12-03T20:16:52",
+ "collectedAt": "2026-12-03T20:30:45",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005773131",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005773088",
@@ -25,7 +24,8 @@
      "title": "하락세 돌아선 서울 집값…안심 말고 공급 더 속도내야 [사설]",
      "url": "https://n.news.naver.com/article/009/0005773088"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -49,7 +49,8 @@
      "title": "집값이 가른 2030 vs 4050 자산 격차",
      "url": "https://n.news.naver.com/article/009/0005773080"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1945,8 +1946,32 @@
    "page": "A1",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/03/5361689.jpg?type=nf600_340",
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "집값 95주만에 하락…전셋값 95주째 상승",
+   "url": "https://n.news.naver.com/article/015/0005361686",
+   "articleId": "0005361686",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0005361698",
+     "page": "A3",
+     "title": "42억 찍었던 은마아파트마저 꺾였다…심상찮은 서울 집값",
+     "url": "https://n.news.naver.com/article/015/0005361698"
+    }
+   ]
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-04",
+   "page": "A1",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "현대차 30년 만에 국내 신공장…\"울산을 전기차 심장으로\"",
    "url": "https://n.news.naver.com/article/015/0005361689",
@@ -1979,7 +2004,7 @@
    "pressName": "한국경제",
    "date": "2026-12-04",
    "page": "A1",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -1996,7 +2021,7 @@
    "pressName": "한국경제",
    "date": "2026-12-04",
    "page": "A1",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -2007,30 +2032,6 @@
    "seriesKey": null,
    "seriesType": null,
    "related": []
-  },
-  {
-   "press": "015",
-   "pressName": "한국경제",
-   "date": "2026-12-04",
-   "page": "A1",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "집값 95주만에 하락…전셋값 95주째 상승",
-   "url": "https://n.news.naver.com/article/015/0005361686",
-   "articleId": "0005361686",
-   "seriesKey": null,
-   "seriesType": null,
-   "related": [
-    {
-     "articleId": "0005361698",
-     "page": "A3",
-     "title": "42억 찍었던 은마아파트마저 꺾였다…심상찮은 서울 집값",
-     "url": "https://n.news.naver.com/article/015/0005361698"
-    }
-   ]
   },
   {
    "press": "015",
@@ -3592,7 +3593,24 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/04/3767360.jpg?type=nf600_340",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/04/3767384.jpg?type=nf600_340",
+   "column": null,
+   "title": "미래기금 합의 하루만에… 與 “국민배당 활용 검토”",
+   "url": "https://n.news.naver.com/article/020/0003767384",
+   "articleId": "0003767384",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": []
+  },
+  {
+   "press": "020",
+   "pressName": "동아일보",
+   "date": "2026-12-04",
+   "page": "A1",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "계엄 2년, 상처 치유도 통합도 못한 정치",
    "url": "https://n.news.naver.com/article/020/0003767360",
@@ -3613,7 +3631,7 @@
    "pressName": "동아일보",
    "date": "2026-12-04",
    "page": "A1",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -3631,23 +3649,6 @@
      "url": "https://n.news.naver.com/article/020/0003767311"
     }
    ]
-  },
-  {
-   "press": "020",
-   "pressName": "동아일보",
-   "date": "2026-12-04",
-   "page": "A1",
-   "pageOrder": 3,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "미래기금 합의 하루만에… 與 “국민배당 활용 검토”",
-   "url": "https://n.news.naver.com/article/020/0003767384",
-   "articleId": "0003767384",
-   "seriesKey": null,
-   "seriesType": null,
-   "related": []
   },
   {
    "press": "020",
@@ -5097,7 +5098,24 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/04/4013416.jpg?type=nf600_340",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/04/4013419.jpg?type=nf600_340",
+   "column": null,
+   "title": "정부는 돈잔치, 국민은 빚걱정",
+   "url": "https://n.news.naver.com/article/023/0004013419",
+   "articleId": "0004013419",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": []
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-04",
+   "page": "A1",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "서울 아파트값 95주 만에 하락",
    "url": "https://n.news.naver.com/article/023/0004013416",
@@ -5130,7 +5148,7 @@
    "pressName": "조선일보",
    "date": "2026-12-04",
    "page": "A1",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -5148,23 +5166,6 @@
      "url": "https://n.news.naver.com/article/023/0004013405"
     }
    ]
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-04",
-   "page": "A1",
-   "pageOrder": 3,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "정부는 돈잔치, 국민은 빚걱정",
-   "url": "https://n.news.naver.com/article/023/0004013419",
-   "articleId": "0004013419",
-   "seriesKey": null,
-   "seriesType": null,
-   "related": []
   },
   {
    "press": "023",
