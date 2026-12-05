@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "collectedAt": "2026-12-05T02:00:47",
+ "collectedAt": "2026-12-05T02:23:04",
  "articles": [
   {
    "press": "009",
@@ -34,8 +34,8 @@
    "articleId": "0005773603",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -52,8 +52,8 @@
    "articleId": "0005773599",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -70,7 +70,6 @@
    "articleId": "0005773602",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005773518",
@@ -90,7 +89,8 @@
      "title": "양자컴도 못 여는 암호, AI가 뚫나…코인株 와르르",
      "url": "https://n.news.naver.com/article/009/0005773551"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -107,7 +107,6 @@
    "articleId": "0005773600",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005773596",
@@ -115,7 +114,8 @@
      "title": "제5차 국가철도망 구축 계획 … 문제는 돈",
      "url": "https://n.news.naver.com/article/009/0005773596"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1588,7 +1588,6 @@
    "articleId": "0005362159",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005362185",
@@ -1596,7 +1595,8 @@
      "title": "오픈AI·메타도 'AI 비서' 출격…디지털 경제 주도권 누가 쥐나",
      "url": "https://n.news.naver.com/article/015/0005362185"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1613,8 +1613,8 @@
    "articleId": "0005362169",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1631,8 +1631,8 @@
    "articleId": "0005362165",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1649,7 +1649,6 @@
    "articleId": "0005362162",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005362245",
@@ -1657,7 +1656,8 @@
      "title": "[사설] AI가 뒤흔든 암호 체계…디지털 안보 시급히 재정비해야",
      "url": "https://n.news.naver.com/article/015/0005362245"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3178,7 +3178,6 @@
    "articleId": "0003767604",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003767559",
@@ -3198,7 +3197,8 @@
      "title": "‘AI 평준화’ 시대[횡설수설/김창덕]",
      "url": "https://n.news.naver.com/article/020/0003767553"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3215,8 +3215,8 @@
    "articleId": "0003767606",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3233,7 +3233,6 @@
    "articleId": "0003767561",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003767555",
@@ -3241,7 +3240,8 @@
      "title": "[사설]‘평양 무인기’ 尹 2심도 중형… 거듭 확인된 ‘내란 목적 도발 유도’",
      "url": "https://n.news.naver.com/article/020/0003767555"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3258,8 +3258,8 @@
    "articleId": "0003767605",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3397,11 +3397,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/05/3767560.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/05/3767603.jpg?type=nf264_176",
    "column": null,
-   "title": "당정, 청년 반발에 “정년연장법 공식입장 아냐”",
-   "url": "https://n.news.naver.com/article/020/0003767560",
-   "articleId": "0003767560",
+   "title": "與 “법원장들, 曺 비호 집단행동” vs 野 “엄중한 경고장 던진 것”",
+   "url": "https://n.news.naver.com/article/020/0003767603",
+   "articleId": "0003767603",
    "seriesKey": null,
    "seriesType": null
   },
@@ -3415,9 +3415,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "與 “법원장들, 曺 비호 집단행동” 野 “엄중한 경고장 던진 것”",
-   "url": "https://n.news.naver.com/article/020/0003767603",
-   "articleId": "0003767603",
+   "title": "당정, 청년 반발에 “정년연장법 공식입장 아냐”",
+   "url": "https://n.news.naver.com/article/020/0003767560",
+   "articleId": "0003767560",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4236,7 +4236,6 @@
    "articleId": "0004013612",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004013609",
@@ -4244,7 +4243,8 @@
      "title": "법원장들 이견 없이 “탄핵 반대”...  회의 막판에 ‘단호히’ 표현 추가",
      "url": "https://n.news.naver.com/article/023/0004013609"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4261,8 +4261,8 @@
    "articleId": "0004013611",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4279,7 +4279,6 @@
    "articleId": "0004013613",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004013600",
@@ -4299,7 +4298,8 @@
      "title": "명령만 하면 음악 내놓는 AI… 기계도 창작자인가",
      "url": "https://n.news.naver.com/article/023/0004013567"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4316,8 +4316,8 @@
    "articleId": "0004013614",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5662,8 +5662,8 @@
    "articleId": "0000057479",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "353",
@@ -5680,7 +5680,6 @@
    "articleId": "0000057526",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0000057496",
@@ -5688,7 +5687,8 @@
      "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
      "url": "https://n.news.naver.com/article/353/0000057496"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "353",
@@ -5705,7 +5705,6 @@
    "articleId": "0000057523",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0000057524",
@@ -5719,7 +5718,8 @@
      "title": "수출 1조 달러 시대, 바다가 막히면 나라가 멈춘다",
      "url": "https://n.news.naver.com/article/353/0000057486"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "353",
