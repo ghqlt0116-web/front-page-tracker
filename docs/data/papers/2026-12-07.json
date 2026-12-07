@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "collectedAt": "2026-12-07T02:06:45",
+ "collectedAt": "2026-12-07T02:51:46",
  "articles": [
   {
    "press": "009",
@@ -6094,7 +6094,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/06/4013737.jpg?type=nf264_176",
    "column": null,
-   "title": "“삼전닉스 이익 늘어난다... 조금만 더 참고 버티시길”",
+   "title": "[경제포커스] “삼전닉스 이익 늘어난다... 조금만 더 참고 버티시길”",
    "url": "https://n.news.naver.com/article/023/0004013737",
    "articleId": "0004013737",
    "seriesKey": null,
@@ -6904,8 +6904,8 @@
    "page": "A12",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/025/2026/12/07/3570471.jpg?type=nf264_176",
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "서귀포에 쏟아진 ‘골프공 우박’…유리창도 감귤도 뚫렸다",
    "url": "https://n.news.naver.com/article/025/0003570471",
@@ -8177,7 +8177,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[영상] 하늘서 흰 돌덩이…제주 ‘탁구공 우박’ 차 유리 깨고 귤나무 난타",
+   "title": "[영상] 제주 ‘탁구공 크기 우박’ 쏟아져…차 유리 깨고 귤나무 난타",
    "url": "https://n.news.naver.com/article/028/0002835592",
    "articleId": "0002835592",
    "seriesKey": null,
