@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "collectedAt": "2026-12-08T06:31:38",
+ "collectedAt": "2026-12-08T06:43:37",
  "articles": [
   {
    "press": "009",
@@ -17,8 +17,8 @@
    "articleId": "0005774594",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -35,8 +35,8 @@
    "articleId": "0005774598",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -60,7 +60,8 @@
      "title": "\"탄핵안 통과땐 옷벗겠다\"…사법파동 번지나",
      "url": "https://n.news.naver.com/article/009/0005774523"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -77,7 +78,6 @@
    "articleId": "0005774596",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005774472",
@@ -97,7 +97,8 @@
      "title": "[2026 만추문예] 타인의 삶 안다고 하기엔 모르는 세상 너무 많아 … 오랫동안 바라보며 시 쓰죠",
      "url": "https://n.news.naver.com/article/009/0005774471"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -114,8 +115,8 @@
    "articleId": "0005774599",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -131,7 +132,28 @@
    "url": "https://n.news.naver.com/article/009/0005774595",
    "articleId": "0005774595",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0005774661",
+     "page": "A5",
+     "title": "'이스라엘 19년 집권' 네타냐후 실각 위기… 야권 정부구성 선언",
+     "url": "https://n.news.naver.com/article/009/0005774661"
+    },
+    {
+     "articleId": "0005774545",
+     "page": "A5",
+     "title": "네타냐후 축출에 아랍계 정당도 팔걷어 … 중동전쟁 출구 찾나",
+     "url": "https://n.news.naver.com/article/009/0005774545"
+    },
+    {
+     "articleId": "0005774543",
+     "page": "A5",
+     "title": "트럼프 \"이스라엘 지원 끊겠다\" … 380억달러 군사원조 협정 흔들",
+     "url": "https://n.news.naver.com/article/009/0005774543"
+    }
+   ]
   },
   {
    "press": "009",
@@ -2532,7 +2554,6 @@
    "articleId": "0005362933",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005362953",
@@ -2540,7 +2561,8 @@
      "title": "나스닥 담은 ETF 132조…투자 셈법 바뀐다",
      "url": "https://n.news.naver.com/article/015/0005362953"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2581,8 +2603,8 @@
    "articleId": "0005362940",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2599,8 +2621,8 @@
    "articleId": "0005362941",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2617,7 +2639,6 @@
    "articleId": "0005362931",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005362932",
@@ -2625,7 +2646,8 @@
      "title": "1년 만에 국민소득 5만달러 넘지만…체감경기는 '싸늘'",
      "url": "https://n.news.naver.com/article/015/0005362932"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2641,7 +2663,16 @@
    "url": "https://n.news.naver.com/article/015/0005362934",
    "articleId": "0005362934",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0005362913",
+     "page": "A15",
+     "title": "[단독] \"주당 4500원 공개매수 반대…주주이익 위한 대응방안 검토\"",
+     "url": "https://n.news.naver.com/article/015/0005362913"
+    }
+   ]
   },
   {
    "press": "015",
@@ -4850,8 +4881,8 @@
    "articleId": "0003768075",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4868,7 +4899,6 @@
    "articleId": "0003768076",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003768059",
@@ -4888,7 +4918,8 @@
      "title": "[동아광장/박원호]AI 시대, 공부는 누구의 것인가",
      "url": "https://n.news.naver.com/article/020/0003768010"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4912,7 +4943,8 @@
      "title": "중앙지법 판사들 “재판 독립 흔들어”… 일부는 “공동 입장문 반대”",
      "url": "https://n.news.naver.com/article/020/0003768060"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4929,8 +4961,8 @@
    "articleId": "0003768101",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6803,7 +6835,6 @@
    "articleId": "0004014031",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004014021",
@@ -6811,7 +6842,8 @@
      "title": "한준호, 고개 숙였지만… 당 경선 때도 ‘연세대(서울) 수학’ 허위 기재",
      "url": "https://n.news.naver.com/article/023/0004014021"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6852,7 +6884,6 @@
    "articleId": "0004014030",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004014023",
@@ -6860,7 +6891,8 @@
      "title": "‘조희대 탄핵’엔 한배 탄 친명·친청… “흔들림 없이 전진해 나갈 것”",
      "url": "https://n.news.naver.com/article/023/0004014023"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -8221,7 +8253,6 @@
    "articleId": "0003570839",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003570770",
@@ -8229,7 +8260,8 @@
      "title": "[중앙광고대상] 시대 초월한 아름다움…창조·혁신의 여정 계속될 것 | 수상소감",
      "url": "https://n.news.naver.com/article/025/0003570770"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8246,7 +8278,8 @@
    "articleId": "0003570820",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8263,8 +8296,8 @@
    "articleId": "0003570819",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -9321,7 +9354,6 @@
    "articleId": "0002835724",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002835749",
@@ -9341,7 +9373,8 @@
      "title": "[사설] 공장까지 멈춰 세운 사이버 공격, 국가 차원 대응해야",
      "url": "https://n.news.naver.com/article/028/0002835790"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9357,7 +9390,9 @@
    "url": "https://n.news.naver.com/article/028/0002835778",
    "articleId": "0002835778",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "028",
@@ -9373,7 +9408,9 @@
    "url": "https://n.news.naver.com/article/028/0002835819",
    "articleId": "0002835819",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "028",
@@ -10333,7 +10370,16 @@
    "url": "https://n.news.naver.com/article/032/0003487596",
    "articleId": "0003487596",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003487571",
+     "page": "A4",
+     "title": "한준호 ‘학력·이력 부풀리기’ 의혹에도…일단 청문회까지 직진",
+     "url": "https://n.news.naver.com/article/032/0003487571"
+    }
+   ]
   },
   {
    "press": "032",
@@ -10350,7 +10396,6 @@
    "articleId": "0003487580",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003487504",
@@ -10358,7 +10403,8 @@
      "title": "[사설]기업 생산까지 멈춘 사이버 공격, ‘경제 안보’ 차원 대응 시급하다",
      "url": "https://n.news.naver.com/article/032/0003487504"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10375,8 +10421,8 @@
    "articleId": "0003487579",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10400,7 +10446,8 @@
      "title": "[사설] ‘탄핵 반대’ 릴레이 나선 법원, 시민은 안중에 없나",
      "url": "https://n.news.naver.com/article/032/0003487543"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
