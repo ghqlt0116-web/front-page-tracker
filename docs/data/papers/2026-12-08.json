@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "collectedAt": "2026-12-08T06:43:37",
+ "collectedAt": "2026-12-08T06:55:34",
  "articles": [
   {
    "press": "009",
@@ -133,7 +133,6 @@
    "articleId": "0005774595",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005774661",
@@ -153,7 +152,8 @@
      "title": "트럼프 \"이스라엘 지원 끊겠다\" … 380억달러 군사원조 협정 흔들",
      "url": "https://n.news.naver.com/article/009/0005774543"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -169,7 +169,8 @@
    "url": "https://n.news.naver.com/article/009/0005774662",
    "articleId": "0005774662",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "009",
@@ -2664,7 +2665,6 @@
    "articleId": "0005362934",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005362913",
@@ -2672,7 +2672,8 @@
      "title": "[단독] \"주당 4500원 공개매수 반대…주주이익 위한 대응방안 검토\"",
      "url": "https://n.news.naver.com/article/015/0005362913"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -6867,7 +6868,8 @@
      "title": "[사설] 금융·공공 뚫리더니 생산라인까지 셧다운, ‘사이버 안보’ 새판 짜야",
      "url": "https://n.news.naver.com/article/023/0004013961"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -9391,8 +9393,8 @@
    "articleId": "0002835778",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9409,8 +9411,8 @@
    "articleId": "0002835819",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -10371,7 +10373,6 @@
    "articleId": "0003487596",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003487571",
@@ -10379,7 +10380,8 @@
      "title": "한준호 ‘학력·이력 부풀리기’ 의혹에도…일단 청문회까지 직진",
      "url": "https://n.news.naver.com/article/032/0003487571"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
