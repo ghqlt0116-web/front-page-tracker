@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "collectedAt": "2026-12-08T06:55:34",
+ "collectedAt": "2026-12-08T07:16:18",
  "articles": [
   {
    "press": "009",
@@ -2587,7 +2587,8 @@
      "title": "테슬라·스페이스X '몸값', 서로 너무 비싸게 불렀다",
      "url": "https://n.news.naver.com/article/015/0005363063"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
