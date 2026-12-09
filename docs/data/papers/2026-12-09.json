@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "collectedAt": "2026-12-09T04:40:55",
+ "collectedAt": "2026-12-09T05:09:03",
  "articles": [
   {
    "press": "009",
@@ -1722,7 +1722,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/009/2026/12/08/5775072.jpg?type=nf264_176",
    "column": null,
-   "title": "[김선걸칼럼] 버핏이 청년들에게 지갑을 건넨 날",
+   "title": "[김선걸칼럼] 내가 만난 버핏, 차원이 다른 복리투자",
    "url": "https://n.news.naver.com/article/009/0005775072",
    "articleId": "0005775072",
    "seriesKey": null,
@@ -2174,7 +2174,8 @@
    "articleId": "0005363459",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4172,7 +4173,8 @@
      "title": "“2027년은 건설 AI 도입 원년” “설계-시공-유지관리 전 주기 활용”",
      "url": "https://n.news.naver.com/article/020/0003768303"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -10028,7 +10030,8 @@
      "title": "[박상훈의 민주주의 시간]원인은 당 내부에 있다",
      "url": "https://n.news.naver.com/article/032/0003487772"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
