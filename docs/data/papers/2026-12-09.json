@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "collectedAt": "2026-12-09T04:16:38",
+ "collectedAt": "2026-12-09T04:40:55",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005775130",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005775115",
@@ -25,7 +24,8 @@
      "title": "AI發 전력난·재생에너지 한계 … 멀리 내다보고 원전 늘려야",
      "url": "https://n.news.naver.com/article/009/0005775115"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -59,8 +59,8 @@
    "articleId": "0005775131",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -77,8 +77,8 @@
    "articleId": "0005775132",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2095,8 +2095,8 @@
    "articleId": "0005363447",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2113,8 +2113,8 @@
    "articleId": "0005363449",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2131,7 +2131,6 @@
    "articleId": "0005363461",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005363489",
@@ -2139,7 +2138,8 @@
      "title": "무인차·로봇개…'미래 전장' 보여준 K방산",
      "url": "https://n.news.naver.com/article/015/0005363489"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2156,8 +2156,8 @@
    "articleId": "0005363454",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2173,7 +2173,8 @@
    "url": "https://n.news.naver.com/article/015/0005363459",
    "articleId": "0005363459",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "015",
@@ -4078,7 +4079,6 @@
    "articleId": "0003768387",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003768393",
@@ -4092,7 +4092,8 @@
      "title": "범행 촉법소년 절반이 13세… 법 개정땐 형사처벌 대상된다",
      "url": "https://n.news.naver.com/article/020/0003768391"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4109,8 +4110,8 @@
    "articleId": "0003768389",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4127,7 +4128,6 @@
    "articleId": "0003768351",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003768291",
@@ -4135,7 +4135,8 @@
      "title": "[사설]2달 만에 대미투자 2차 송금 검토… 깜깜이 투자는 안 될 말",
      "url": "https://n.news.naver.com/article/020/0003768291"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4188,8 +4189,8 @@
    "articleId": "0003768390",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6270,8 +6271,8 @@
    "articleId": "0004014263",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6288,8 +6289,8 @@
    "articleId": "0004014262",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6306,7 +6307,6 @@
    "articleId": "0004014261",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004014251",
@@ -6320,7 +6320,8 @@
      "title": "세계 최대 M&A 무산… 머스크의 반도체 자립 늦춰지나",
      "url": "https://n.news.naver.com/article/023/0004014193"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6337,7 +6338,6 @@
    "articleId": "0004014260",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004014101",
@@ -6345,7 +6345,8 @@
      "title": "中요리사 살해했는데 18개월형? 미국판 ‘촉법소년’ 논란",
      "url": "https://n.news.naver.com/article/023/0004014101"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -7658,7 +7659,6 @@
    "articleId": "0003571117",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003571119",
@@ -7666,7 +7666,8 @@
      "title": "조희대 탄핵하려…여당 ‘박정희 유신헌법’까지 끌고 왔다",
      "url": "https://n.news.naver.com/article/025/0003571119"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7683,8 +7684,8 @@
    "articleId": "0003571120",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7701,7 +7702,6 @@
    "articleId": "0003571146",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003571147",
@@ -7709,7 +7709,8 @@
      "title": "[단독] 이런 김홍도는 처음…보물급 화첩, 120년 만에 돌아왔다",
      "url": "https://n.news.naver.com/article/025/0003571147"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8910,7 +8911,6 @@
    "articleId": "0002835988",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002835989",
@@ -8930,7 +8930,8 @@
      "title": "법원행정처 “판사들 탄핵 반대, 조희대 대법원장 옹호 아냐”",
      "url": "https://n.news.naver.com/article/028/0002835959"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8947,8 +8948,8 @@
    "articleId": "0002835949",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8965,7 +8966,6 @@
    "articleId": "0002835979",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002835982",
@@ -8985,7 +8985,8 @@
      "title": "촉법소년 연령 하향에…“피해자 보호” vs “낙인 효과” 격돌",
      "url": "https://n.news.naver.com/article/028/0002835934"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9002,8 +9003,8 @@
    "articleId": "0002835996",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9916,7 +9917,6 @@
    "articleId": "0003487827",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003487757",
@@ -9936,7 +9936,8 @@
      "title": "‘소년범 단죄 = 범죄 감소’ 실질 근거 부족…‘일괄 적용’도 시민 공론화 조사 때와 달라",
      "url": "https://n.news.naver.com/article/032/0003487768"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9953,8 +9954,8 @@
    "articleId": "0003487828",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9971,7 +9972,6 @@
    "articleId": "0003487829",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003487821",
@@ -9985,7 +9985,8 @@
      "title": "LG엔솔, 9일 오전 중 생산 정상화 전망…“피해액 최대 3144억”",
      "url": "https://n.news.naver.com/article/032/0003487824"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10002,7 +10003,8 @@
    "articleId": "0003487830",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10043,7 +10045,8 @@
    "articleId": "0003487845",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
