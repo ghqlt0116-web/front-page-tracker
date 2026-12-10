@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "collectedAt": "2026-12-10T09:56:28",
+ "collectedAt": "2026-12-10T10:27:00",
  "articles": [
   {
    "press": "009",
@@ -84,7 +84,8 @@
    "articleId": "0005775734",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2524,7 +2525,8 @@
      "title": "[단독] 매각 대신 합병…자산 27조 국책보험사 생기나",
      "url": "https://n.news.naver.com/article/015/0005363857"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2548,7 +2550,8 @@
      "title": "韓수출 '엔저 충격' 없다…환율보다 업황이 좌우",
      "url": "https://n.news.naver.com/article/015/0005363846"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2596,7 +2599,8 @@
      "title": "[사설] 민주당 대법원장 탄핵안 발의…'아니면 말고'식 정치는 곤란",
      "url": "https://n.news.naver.com/article/015/0005363997"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2620,7 +2624,8 @@
      "title": "삼성, AI인프라 빅딜…북미 빅테크 고객·냉각 기술 한꺼번에 확보",
      "url": "https://n.news.naver.com/article/015/0005363860"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3037,6 +3042,24 @@
    "articleId": "0005363840",
    "seriesKey": null,
    "seriesType": null
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-10",
+   "page": "A11",
+   "pageOrder": 1,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": 1,
+   "title": "갤폴드8, 아이폰 듀오에 소비자평가 '압승'",
+   "url": "https://n.news.naver.com/article/015/0005364441",
+   "articleId": "0005364441",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": null,
+   "source": "search"
   },
   {
    "press": "015",
@@ -4624,7 +4647,8 @@
      "title": "헌법재판관 9명중 6명 찬성땐 曺 탄핵",
      "url": "https://n.news.naver.com/article/020/0003768713"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6617,7 +6641,8 @@
    "articleId": "0004014512",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6634,7 +6659,8 @@
    "articleId": "0004014518",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -7970,7 +7996,8 @@
      "title": "‘알몸사진 징계’ 日판사까지 소환…민주당 꺼낸 조희대 탄핵 근거",
      "url": "https://n.news.naver.com/article/025/0003571467"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -9320,7 +9347,8 @@
      "title": "한준호, ‘1740만원 후원’ 가족 아들 보좌진 채용…“후원금과 무관”",
      "url": "https://n.news.naver.com/article/028/0002836157"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9337,7 +9365,8 @@
    "articleId": "0002836081",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9361,7 +9390,8 @@
      "title": "민주 “당당하게 조희대 탄핵 개시”…국힘, 탁상 내리치며 격렬 반발",
      "url": "https://n.news.naver.com/article/028/0002836159"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -10319,7 +10349,8 @@
      "title": "[사설]집권여당의 대법원장 탄핵안 발의, 모두의 패배로 귀착될 것",
      "url": "https://n.news.naver.com/article/032/0003488013"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10353,7 +10384,8 @@
    "articleId": "0003488103",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10377,7 +10409,8 @@
      "title": "반도체 호황에 기업 달러·엔화 예금 ‘역대 최대’",
      "url": "https://n.news.naver.com/article/032/0003488062"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
