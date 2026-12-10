@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "collectedAt": "2026-12-10T08:32:19",
+ "collectedAt": "2026-12-10T08:47:34",
  "articles": [
   {
    "press": "009",
@@ -17,8 +17,8 @@
    "articleId": "0005775732",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -42,7 +42,8 @@
      "title": "억지스러운 曺 탄핵안 강행 … 이런 권한남용이야말로 탄핵감 [사설]",
      "url": "https://n.news.naver.com/article/009/0005775652"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
