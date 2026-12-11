@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "collectedAt": "2026-12-11T10:06:43",
+ "collectedAt": "2026-12-11T10:39:59",
  "articles": [
   {
    "press": "009",
@@ -30,7 +30,8 @@
      "title": "로이터 \"군사정권도 못한 대법원장 탄핵안 통과\"",
      "url": "https://n.news.naver.com/article/009/0005776390"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
