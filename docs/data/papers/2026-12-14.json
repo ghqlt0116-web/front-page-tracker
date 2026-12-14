@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "collectedAt": "2026-12-14T08:58:12",
+ "collectedAt": "2026-12-14T09:12:43",
  "articles": [
   {
    "press": "009",
@@ -47,7 +47,28 @@
    "url": "https://n.news.naver.com/article/009/0005777233",
    "articleId": "0005777233",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0005777203",
+     "page": "A27",
+     "title": "대학가로 번진 탄핵 규탄 '시국선언 지도'까지 등장",
+     "url": "https://n.news.naver.com/article/009/0005777203"
+    },
+    {
+     "articleId": "0005777236",
+     "page": "A6",
+     "title": "\"曺탄핵 설명부족\"…52쪽 카드뉴스 꺼낸 與",
+     "url": "https://n.news.naver.com/article/009/0005777236"
+    },
+    {
+     "articleId": "0005777240",
+     "page": "A6",
+     "title": "대학가 시국선언 반긴 국힘 … 학생들과 연대방식은 '고심'",
+     "url": "https://n.news.naver.com/article/009/0005777240"
+    }
+   ]
   },
   {
    "press": "009",
@@ -454,7 +475,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/009/2026/12/13/5777231.jpg?type=nf264_176",
    "column": null,
-   "title": "[단독] 정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
+   "title": "[단독] 정부, 내달 '2045 국가전략' 발표 … 5대 중장기 과제 선정",
    "url": "https://n.news.naver.com/article/009/0005777231",
    "articleId": "0005777231",
    "seriesKey": null,
@@ -2188,7 +2209,6 @@
    "articleId": "0005365125",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005365163",
@@ -2202,7 +2222,8 @@
      "title": "규제합리화委 이례적 참석한 이소영 장관…'비대면 문턱' 더 낮춰지나",
      "url": "https://n.news.naver.com/article/015/0005365138"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3437,7 +3458,6 @@
    "articleId": "0003769469",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003769473",
@@ -3445,7 +3465,8 @@
      "title": "탄핵심판 재판장은 헌재소장이 맡아… 증거조사 담당할 ‘수명재판관’ 곧 지정",
      "url": "https://n.news.naver.com/article/020/0003769473"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3461,7 +3482,9 @@
    "url": "https://n.news.naver.com/article/020/0003769497",
    "articleId": "0003769497",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "020",
@@ -3478,7 +3501,6 @@
    "articleId": "0003769496",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003769477",
@@ -3498,7 +3520,8 @@
      "title": "[DBR]AI 시대, 마케팅+영업 전략",
      "url": "https://n.news.naver.com/article/020/0003769426"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3515,7 +3538,6 @@
    "articleId": "0003769470",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003769395",
@@ -3523,7 +3545,8 @@
      "title": "[사설]한 곳 뚫리자 700만 명 정보 유출… 연쇄 해킹 진원지 된 AIDC",
      "url": "https://n.news.naver.com/article/020/0003769395"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -5380,8 +5403,8 @@
    "articleId": "0004015163",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -8043,7 +8066,6 @@
    "articleId": "0002836691",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002836646",
@@ -8063,7 +8085,8 @@
      "title": "“절제 잃은 견제” “국민 납득부터”…‘대법원장 탄핵’ 대학가 시국선언 이어져",
      "url": "https://n.news.naver.com/article/028/0002836656"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8953,7 +8976,6 @@
    "articleId": "0003488761",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003488751",
@@ -8973,7 +8995,8 @@
      "title": "적십자사 회장에 이재정 전 장관",
      "url": "https://n.news.naver.com/article/032/0003488703"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
