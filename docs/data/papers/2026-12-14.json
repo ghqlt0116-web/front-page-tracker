@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "collectedAt": "2026-12-14T09:12:43",
+ "collectedAt": "2026-12-14T09:40:38",
  "articles": [
   {
    "press": "009",
@@ -48,7 +48,6 @@
    "articleId": "0005777233",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005777203",
@@ -68,7 +67,8 @@
      "title": "대학가 시국선언 반긴 국힘 … 학생들과 연대방식은 '고심'",
      "url": "https://n.news.naver.com/article/009/0005777240"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -3483,8 +3483,8 @@
    "articleId": "0003769497",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
