@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "collectedAt": "2026-12-14T08:43:29",
+ "collectedAt": "2026-12-14T08:58:12",
  "articles": [
   {
    "press": "009",
@@ -30,7 +30,8 @@
      "title": "中企 \"우린 발행 꿈도 못 꿔\"… 올해 회사채 조달 고작 2건뿐",
      "url": "https://n.news.naver.com/article/009/0005777222"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -63,8 +64,8 @@
    "articleId": "0005777235",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -81,7 +82,6 @@
    "articleId": "0005777234",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005777167",
@@ -89,7 +89,8 @@
      "title": "\"밸류업, 기업의 지속가능한 성장 틀서 봐야\"",
      "url": "https://n.news.naver.com/article/009/0005777167"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2106,7 +2107,6 @@
    "articleId": "0005365123",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005365164",
@@ -2114,7 +2114,8 @@
      "title": "\"韓 데이터센터 건설 환경 꼴찌…큰손 MS 떠나면 산업계 피해\"",
      "url": "https://n.news.naver.com/article/015/0005365164"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2131,7 +2132,6 @@
    "articleId": "0005365127",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005365129",
@@ -2139,7 +2139,8 @@
      "title": "美 레버리지 3배 ETF 88% 폭락에도…\"월급 타면 물타기\"",
      "url": "https://n.news.naver.com/article/015/0005365129"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2169,7 +2170,8 @@
      "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러…이달 전·월세 대책 발표\"",
      "url": "https://n.news.naver.com/article/015/0005365105"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2185,7 +2187,22 @@
    "url": "https://n.news.naver.com/article/015/0005365125",
    "articleId": "0005365125",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0005365163",
+     "page": "A4",
+     "title": "초진 병원 지역 제한…지방 환자 소외 우려",
+     "url": "https://n.news.naver.com/article/015/0005365163"
+    },
+    {
+     "articleId": "0005365138",
+     "page": "A4",
+     "title": "규제합리화委 이례적 참석한 이소영 장관…'비대면 문턱' 더 낮춰지나",
+     "url": "https://n.news.naver.com/article/015/0005365138"
+    }
+   ]
   },
   {
    "press": "015",
@@ -2202,7 +2219,8 @@
    "articleId": "0005365132",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3418,7 +3436,16 @@
    "url": "https://n.news.naver.com/article/020/0003769469",
    "articleId": "0003769469",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003769473",
+     "page": "A3",
+     "title": "탄핵심판 재판장은 헌재소장이 맡아… 증거조사 담당할 ‘수명재판관’ 곧 지정",
+     "url": "https://n.news.naver.com/article/020/0003769473"
+    }
+   ]
   },
   {
    "press": "020",
@@ -3450,7 +3477,28 @@
    "url": "https://n.news.naver.com/article/020/0003769496",
    "articleId": "0003769496",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003769477",
+     "page": "A5",
+     "title": "日, G20 앞두고 5년간 방위비 54% 증액",
+     "url": "https://n.news.naver.com/article/020/0003769477"
+    },
+    {
+     "articleId": "0003769499",
+     "page": "A5",
+     "title": "李, 이틀간 G20 회의 참석… 트럼프와 정상회담 여부 주목",
+     "url": "https://n.news.naver.com/article/020/0003769499"
+    },
+    {
+     "articleId": "0003769426",
+     "page": "B7",
+     "title": "[DBR]AI 시대, 마케팅+영업 전략",
+     "url": "https://n.news.naver.com/article/020/0003769426"
+    }
+   ]
   },
   {
    "press": "020",
@@ -3466,7 +3514,16 @@
    "url": "https://n.news.naver.com/article/020/0003769470",
    "articleId": "0003769470",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003769395",
+     "page": "A31",
+     "title": "[사설]한 곳 뚫리자 700만 명 정보 유출… 연쇄 해킹 진원지 된 AIDC",
+     "url": "https://n.news.naver.com/article/020/0003769395"
+    }
+   ]
   },
   {
    "press": "020",
@@ -5322,7 +5379,9 @@
    "url": "https://n.news.naver.com/article/023/0004015163",
    "articleId": "0004015163",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "023",
@@ -5339,8 +5398,8 @@
    "articleId": "0004015162",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5357,7 +5416,8 @@
    "articleId": "0004015161",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6565,7 +6625,8 @@
      "title": "[사설] “허위 사실 책임 묻겠다”는 한준호 후보자의 적반하장",
      "url": "https://n.news.naver.com/article/025/0003572212"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -6582,7 +6643,6 @@
    "articleId": "0003572203",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003572201",
@@ -6596,7 +6656,8 @@
      "title": "트럼프, 시진핑과 따로 만찬한다…관세 전쟁 갈림길",
      "url": "https://n.news.naver.com/article/025/0003572192"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -6620,7 +6681,8 @@
      "title": "100개 대학 총학서 시국선언…로스쿨생 1000여 명도 나섰다",
      "url": "https://n.news.naver.com/article/025/0003572233"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7980,7 +8042,28 @@
    "url": "https://n.news.naver.com/article/028/0002836691",
    "articleId": "0002836691",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0002836646",
+     "page": "4",
+     "title": "헌재 오늘 ‘조희대 탄핵’ 첫 회의…신속심리·완전체 재판 가능할까",
+     "url": "https://n.news.naver.com/article/028/0002836646"
+    },
+    {
+     "articleId": "0002836677",
+     "page": "4",
+     "title": "국힘, ‘조희대 탄핵 반대’ 범국민 서명운동…전방위 여론전 나서",
+     "url": "https://n.news.naver.com/article/028/0002836677"
+    },
+    {
+     "articleId": "0002836656",
+     "page": "4",
+     "title": "“절제 잃은 견제” “국민 납득부터”…‘대법원장 탄핵’ 대학가 시국선언 이어져",
+     "url": "https://n.news.naver.com/article/028/0002836656"
+    }
+   ]
   },
   {
    "press": "028",
@@ -7997,8 +8080,8 @@
    "articleId": "0002836647",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8815,7 +8898,6 @@
    "articleId": "0003488762",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003488776",
@@ -8835,7 +8917,8 @@
      "title": "[아침을 열며]이상한 대법원장, 더 이상한 탄핵",
      "url": "https://n.news.naver.com/article/032/0003488701"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -8852,8 +8935,8 @@
    "articleId": "0003488760",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -8869,7 +8952,28 @@
    "url": "https://n.news.naver.com/article/032/0003488761",
    "articleId": "0003488761",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003488751",
+     "page": "A5",
+     "title": "한준호 방어하는 여당…“20%대 지지율 땐 위험” 물밑선 ‘비토’",
+     "url": "https://n.news.naver.com/article/032/0003488751"
+    },
+    {
+     "articleId": "0003488752",
+     "page": "A5",
+     "title": "한준호 “감당해야 할 책임은 제 몫…스폰서 의혹 등엔 반드시 책임 추궁”",
+     "url": "https://n.news.naver.com/article/032/0003488752"
+    },
+    {
+     "articleId": "0003488703",
+     "page": "A23",
+     "title": "적십자사 회장에 이재정 전 장관",
+     "url": "https://n.news.naver.com/article/032/0003488703"
+    }
+   ]
   },
   {
    "press": "032",
@@ -8893,7 +8997,8 @@
      "title": "[사설]슈퍼 엘니뇨에 경고등 켜진 밥상 물가, 선제적 대책 마련하길",
      "url": "https://n.news.naver.com/article/032/0003488687"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
