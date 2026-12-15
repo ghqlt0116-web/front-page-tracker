@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "collectedAt": "2026-12-15T14:47:04",
+ "collectedAt": "2026-12-15T14:57:28",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005777727",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005778282",
@@ -37,7 +36,8 @@
      "title": "\"韓반도체 中생산 바이든이 방치\"",
      "url": "https://n.news.naver.com/article/009/0005777705"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -54,8 +54,8 @@
    "articleId": "0005777733",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -72,7 +72,6 @@
    "articleId": "0005777735",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005777728",
@@ -92,7 +91,8 @@
      "title": "\"韓반도체 中생산 바이든이 방치\"",
      "url": "https://n.news.naver.com/article/009/0005777705"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -109,7 +109,6 @@
    "articleId": "0005777736",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005777691",
@@ -117,7 +116,8 @@
      "title": "曺탄핵·한준호 임명 … 최저치로 떨어진 국정 지지율 [사설]",
      "url": "https://n.news.naver.com/article/009/0005777691"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2092,21 +2092,8 @@
    "articleId": "0005365526",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": [
-    {
-     "articleId": "0005365551",
-     "page": "A3",
-     "title": "헌재 '조희대 탄핵' 첫 회의…주 2~3회 집중심리 전망",
-     "url": "https://n.news.naver.com/article/015/0005365551"
-    },
-    {
-     "articleId": "0005365557",
-     "page": "A3",
-     "title": "'선출 권력 만능'에 멀어지는 민심…당내선 \"쓴소리도 의미 없어\"",
-     "url": "https://n.news.naver.com/article/015/0005365557"
-    }
-   ]
+   "related": null,
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2123,8 +2110,8 @@
    "articleId": "0005365275",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2141,8 +2128,8 @@
    "articleId": "0005365520",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2165,8 +2152,15 @@
      "page": "A5",
      "title": "구글도 AI 비서 출격…글로벌 빅4, 韓서 진검승부",
      "url": "https://n.news.naver.com/article/015/0005365689"
+    },
+    {
+     "articleId": "0005366094",
+     "page": "A16",
+     "title": "'전 국민 무료 AI 나왔다' 들썩…기차표 예매 시켜봤더니",
+     "url": "https://n.news.naver.com/article/015/0005366094"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3049,6 +3043,24 @@
    "articleId": "0005365531",
    "seriesKey": null,
    "seriesType": null
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-15",
+   "page": "A16",
+   "pageOrder": 6,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": 1,
+   "title": "'전 국민 무료 AI 나왔다' 들썩…기차표 예매 시켜봤더니",
+   "url": "https://n.news.naver.com/article/015/0005366094",
+   "articleId": "0005366094",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": null,
+   "source": "search"
   },
   {
    "press": "015",
@@ -4171,7 +4183,6 @@
    "articleId": "0003769823",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003769829",
@@ -4191,7 +4202,8 @@
      "title": "‘한준호 강행’에… 野 “요식행위 전락” 홍익표 청문회 보이콧",
      "url": "https://n.news.naver.com/article/020/0003769826"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4208,8 +4220,8 @@
    "articleId": "0003769821",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4226,7 +4238,6 @@
    "articleId": "0003769822",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003769714",
@@ -4240,7 +4251,8 @@
      "title": "‘내란 우두머리’ 尹 내달 항소심 선고… 김용현-노상원 함께 진행",
      "url": "https://n.news.naver.com/article/020/0003769836"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4257,8 +4269,8 @@
    "articleId": "0003769824",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6435,7 +6447,6 @@
    "articleId": "0004015380",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004015307",
@@ -6443,7 +6454,8 @@
      "title": "[기고] 정년 연장 서두르기 전에 청년 채용 계획부터 내놔야",
      "url": "https://n.news.naver.com/article/023/0004015307"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6460,7 +6472,6 @@
    "articleId": "0004015381",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004015372",
@@ -6468,7 +6479,8 @@
      "title": "헌재 판례 보면… 탄핵 사유 6개 모두 ‘파면할 중대 위반’ 해당 안돼",
      "url": "https://n.news.naver.com/article/023/0004015372"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6485,7 +6497,6 @@
    "articleId": "0004015383",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004015314",
@@ -6493,7 +6504,8 @@
      "title": "[사설] 국민 놀림감 된 장관, 임명한 정권도 같은 수모 겪을 것",
      "url": "https://n.news.naver.com/article/023/0004015314"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6510,8 +6522,8 @@
    "articleId": "0004015382",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -7792,7 +7804,6 @@
    "articleId": "0003572546",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003572513",
@@ -7806,7 +7817,8 @@
      "title": "한준호 임명에…“민주당, 뭘 위해 존재하나” 여권서도 회의감",
      "url": "https://n.news.naver.com/article/025/0003572548"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7823,7 +7835,6 @@
    "articleId": "0003572550",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003572539",
@@ -7831,7 +7842,8 @@
      "title": "[단독] 박물관도, AI전환도…공공기관 노조 낙하산 尹정부 육박",
      "url": "https://n.news.naver.com/article/025/0003572539"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7848,8 +7860,8 @@
    "articleId": "0003572521",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8986,7 +8998,6 @@
    "articleId": "0002836802",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002836841",
@@ -9006,7 +9017,8 @@
      "title": "‘한준호 임명’ 이해충돌 논란…피의자 신분 장관이 경찰·중수청 지휘·감독",
      "url": "https://n.news.naver.com/article/028/0002836810"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9023,7 +9035,6 @@
    "articleId": "0002836850",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002836861",
@@ -9037,7 +9048,8 @@
      "title": "[사설] ‘내란 유죄 첫 확정’ 이상민, 다른 재판도 서둘러야",
      "url": "https://n.news.naver.com/article/028/0002836839"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9054,7 +9066,6 @@
    "articleId": "0002836856",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002836860",
@@ -9074,7 +9085,8 @@
      "title": "내란 맞선 청년들이 본 ‘조희대 탄핵'…“권력 과잉 행사는 문제”",
      "url": "https://n.news.naver.com/article/028/0002836848"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9091,8 +9103,8 @@
    "articleId": "0002836866",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -10101,7 +10113,6 @@
    "articleId": "0003489025",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003488944",
@@ -10121,7 +10132,8 @@
      "title": "강유정 문체부 장관 취임 첫날 김구 묘역 왜?",
      "url": "https://n.news.naver.com/article/032/0003489245"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10138,7 +10150,6 @@
    "articleId": "0003489024",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003489013",
@@ -10152,7 +10163,8 @@
      "title": "헌재 앞으로 온 찬반 목소리 “즉각 파면” “정치적 보복”",
      "url": "https://n.news.naver.com/article/032/0003489272"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10169,7 +10181,6 @@
    "articleId": "0003489026",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003489011",
@@ -10183,7 +10194,8 @@
      "title": "[사설]내란 혐의 이상민 첫 유죄 확정, 헌정 파괴 단죄 속도내야",
      "url": "https://n.news.naver.com/article/032/0003488937"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10219,7 +10231,8 @@
      "title": "‘AI 비서’들의 천하쟁패…글로벌 빅테크·토종 플랫폼 격돌",
      "url": "https://n.news.naver.com/article/032/0003489003"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
