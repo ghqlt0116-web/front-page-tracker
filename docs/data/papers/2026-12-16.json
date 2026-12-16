@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "collectedAt": "2026-12-16T09:37:08",
+ "collectedAt": "2026-12-16T09:51:49",
  "articles": [
   {
    "press": "009",
@@ -5658,9 +5658,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "LG이노텍, 반도체 기판 생산에 3조 투자… “AI수요 급증에 발맞춰 중장기 물량 선점”",
-   "url": "https://n.news.naver.com/article/020/0003770066",
-   "articleId": "0003770066",
+   "title": "AI 반도체 기업 리벨리온, 공공부문 공략 첫 행사",
+   "url": "https://n.news.naver.com/article/020/0003770065",
+   "articleId": "0003770065",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5674,9 +5674,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "삼성 AI TV, 야구-골프 등도 스포츠 모드로 본다",
-   "url": "https://n.news.naver.com/article/020/0003770063",
-   "articleId": "0003770063",
+   "title": "LG이노텍, 반도체 기판 생산에 3조 투자… “AI수요 급증에 발맞춰 중장기 물량 선점”",
+   "url": "https://n.news.naver.com/article/020/0003770066",
+   "articleId": "0003770066",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5690,9 +5690,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "AI 반도체 기업 리벨리온, 공공부문 공략 첫 행사",
-   "url": "https://n.news.naver.com/article/020/0003770065",
-   "articleId": "0003770065",
+   "title": "삼성 AI TV, 야구-골프 등도 스포츠 모드로 본다",
+   "url": "https://n.news.naver.com/article/020/0003770063",
+   "articleId": "0003770063",
    "seriesKey": null,
    "seriesType": null
   },
