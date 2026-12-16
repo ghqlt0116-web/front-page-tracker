@@ -1,6 +1,150 @@
 {
  "series": [
   {
+   "seriesKey": "020:정덕현의그영화이대사",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "정덕현의 그 영화 이 대사",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "89",
+     "ord": 89,
+     "isEnd": false,
+     "date": "2026-01-07",
+     "page": "A31",
+     "column": null,
+     "title": "누군가 있다는 것[정덕현의 그 영화 이 대사]〈89〉",
+     "url": "https://n.news.naver.com/article/020/0003687301",
+     "articleId": "0003687301"
+    },
+    {
+     "label": "90",
+     "ord": 90,
+     "isEnd": false,
+     "date": "2026-01-14",
+     "page": "A27",
+     "column": null,
+     "title": "예쁜 고래 한 마리[정덕현의 그 영화 이 대사]〈90〉",
+     "url": "https://n.news.naver.com/article/020/0003689094",
+     "articleId": "0003689094"
+    },
+    {
+     "label": "127",
+     "ord": 127,
+     "isEnd": false,
+     "date": "2026-10-07",
+     "page": "A31",
+     "column": null,
+     "title": "명성보다 소중한 일상[정덕현의 그 영화 이 대사]〈127〉",
+     "url": "https://n.news.naver.com/article/020/0003753147",
+     "articleId": "0003753147"
+    },
+    {
+     "label": "128",
+     "ord": 128,
+     "isEnd": false,
+     "date": "2026-10-14",
+     "page": "A31",
+     "column": null,
+     "title": "실제라 믿고 싶지 않은 풍자극[정덕현의 그 영화 이 대사]〈128〉",
+     "url": "https://n.news.naver.com/article/020/0003754718",
+     "articleId": "0003754718"
+    },
+    {
+     "label": "129",
+     "ord": 129,
+     "isEnd": false,
+     "date": "2026-10-21",
+     "page": "A27",
+     "column": null,
+     "title": "나를 성장시킨 누군가의 등[정덕현의 그 영화 이 대사]〈129〉",
+     "url": "https://n.news.naver.com/article/020/0003756366",
+     "articleId": "0003756366"
+    },
+    {
+     "label": "130",
+     "ord": 130,
+     "isEnd": false,
+     "date": "2026-10-28",
+     "page": "A31",
+     "column": null,
+     "title": "기억, 살아있다는 것[정덕현의 그 영화 이 대사]〈130〉",
+     "url": "https://n.news.naver.com/article/020/0003758116",
+     "articleId": "0003758116"
+    },
+    {
+     "label": "131",
+     "ord": 131,
+     "isEnd": false,
+     "date": "2026-11-04",
+     "page": "A31",
+     "column": null,
+     "title": "이민자와 이방인[정덕현의 그 영화 이 대사]〈131〉",
+     "url": "https://n.news.naver.com/article/020/0003759813",
+     "articleId": "0003759813"
+    },
+    {
+     "label": "132",
+     "ord": 132,
+     "isEnd": false,
+     "date": "2026-11-11",
+     "page": "A31",
+     "column": null,
+     "title": "폭로와 진실[정덕현의 그 영화 이 대사]〈132〉",
+     "url": "https://n.news.naver.com/article/020/0003761469",
+     "articleId": "0003761469"
+    },
+    {
+     "label": "133",
+     "ord": 133,
+     "isEnd": false,
+     "date": "2026-11-18",
+     "page": "A31",
+     "column": null,
+     "title": "마무리는 야생마로[정덕현의 그 영화 이 대사]〈133〉",
+     "url": "https://n.news.naver.com/article/020/0003763185",
+     "articleId": "0003763185"
+    },
+    {
+     "label": "134",
+     "ord": 134,
+     "isEnd": false,
+     "date": "2026-11-25",
+     "page": "A31",
+     "column": null,
+     "title": "생존과 승리[정덕현의 그 영화 이 대사]〈134〉",
+     "url": "https://n.news.naver.com/article/020/0003764854",
+     "articleId": "0003764854"
+    },
+    {
+     "label": "136",
+     "ord": 136,
+     "isEnd": false,
+     "date": "2026-12-09",
+     "page": "A31",
+     "column": null,
+     "title": "악의 평범성[정덕현의 그 영화 이 대사]〈136〉",
+     "url": "https://n.news.naver.com/article/020/0003768281",
+     "articleId": "0003768281"
+    },
+    {
+     "label": "137",
+     "ord": 137,
+     "isEnd": false,
+     "date": "2026-12-16",
+     "page": "A31",
+     "column": null,
+     "title": "보이는 것과 진실 사이[정덕현의 그 영화 이 대사]〈137〉",
+     "url": "https://n.news.naver.com/article/020/0003770036",
+     "articleId": "0003770036"
+    }
+   ],
+   "firstDate": "2026-01-07",
+   "lastDate": "2026-12-16"
+  },
+  {
    "seriesKey": "023:김도훈의엑스레이",
    "press": "023",
    "pressName": "조선일보",
@@ -286,6 +430,96 @@
     }
    ],
    "firstDate": "2026-01-07",
+   "lastDate": "2026-12-16"
+  },
+  {
+   "seriesKey": "020:서광원의자연과삶",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "서광원의 자연과 삶",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "117",
+     "ord": 117,
+     "isEnd": false,
+     "date": "2026-01-14",
+     "page": "A24",
+     "column": null,
+     "title": "말이 바꿔 놓은 남미의 운명[서광원의 자연과 삶]〈117〉",
+     "url": "https://n.news.naver.com/article/020/0003689093",
+     "articleId": "0003689093"
+    },
+    {
+     "label": "130",
+     "ord": 130,
+     "isEnd": false,
+     "date": "2026-10-14",
+     "page": "A28",
+     "column": null,
+     "title": "중력에 맞서 쌓아 올린 결속의 탑[서광원의 자연과 삶]〈130〉",
+     "url": "https://n.news.naver.com/article/020/0003754717",
+     "articleId": "0003754717"
+    },
+    {
+     "label": "131",
+     "ord": 131,
+     "isEnd": false,
+     "date": "2026-11-04",
+     "page": "A28",
+     "column": null,
+     "title": "하늘에서 ‘감’ 떨어질 때를 아는 상어[서광원의 자연과 삶]〈131〉",
+     "url": "https://n.news.naver.com/article/020/0003759815",
+     "articleId": "0003759815"
+    },
+    {
+     "label": "132",
+     "ord": 132,
+     "isEnd": false,
+     "date": "2026-11-25",
+     "page": "A28",
+     "column": null,
+     "title": "톰 행크스를 한눈에 알아본 ‘촉’[서광원의 자연과 삶]〈132〉",
+     "url": "https://n.news.naver.com/article/020/0003764856",
+     "articleId": "0003764856"
+    },
+    {
+     "label": "133",
+     "ord": 133,
+     "isEnd": false,
+     "date": "2026-12-16",
+     "page": "A28",
+     "column": null,
+     "title": "‘유전자 가위’ 탄생 뒤에 숨은 운[서광원의 자연과 삶]〈133〉",
+     "url": "https://n.news.naver.com/article/020/0003770037",
+     "articleId": "0003770037"
+    }
+   ],
+   "firstDate": "2026-01-14",
+   "lastDate": "2026-12-16"
+  },
+  {
+   "seriesKey": "020:이준만의세상을바꾼기업가들",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "이준만의 세상을 바꾼 기업가들",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "5부",
+     "ord": 5,
+     "isEnd": false,
+     "date": "2026-12-16",
+     "page": "A29",
+     "column": null,
+     "title": "英 5부 팀 구단주는 할리우드 스타… 콘텐츠로 축구-지역경제 살렸다[이준만의 세상을 바꾼 기업가들]",
+     "url": "https://n.news.naver.com/article/020/0003770038",
+     "articleId": "0003770038"
+    }
+   ],
+   "firstDate": "2026-12-16",
    "lastDate": "2026-12-16"
   },
   {
@@ -3129,139 +3363,6 @@
    "lastDate": "2026-12-10"
   },
   {
-   "seriesKey": "020:정덕현의그영화이대사",
-   "press": "020",
-   "pressName": "동아일보",
-   "name": "정덕현의 그 영화 이 대사",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "89",
-     "ord": 89,
-     "isEnd": false,
-     "date": "2026-01-07",
-     "page": "A31",
-     "column": null,
-     "title": "누군가 있다는 것[정덕현의 그 영화 이 대사]〈89〉",
-     "url": "https://n.news.naver.com/article/020/0003687301",
-     "articleId": "0003687301"
-    },
-    {
-     "label": "90",
-     "ord": 90,
-     "isEnd": false,
-     "date": "2026-01-14",
-     "page": "A27",
-     "column": null,
-     "title": "예쁜 고래 한 마리[정덕현의 그 영화 이 대사]〈90〉",
-     "url": "https://n.news.naver.com/article/020/0003689094",
-     "articleId": "0003689094"
-    },
-    {
-     "label": "127",
-     "ord": 127,
-     "isEnd": false,
-     "date": "2026-10-07",
-     "page": "A31",
-     "column": null,
-     "title": "명성보다 소중한 일상[정덕현의 그 영화 이 대사]〈127〉",
-     "url": "https://n.news.naver.com/article/020/0003753147",
-     "articleId": "0003753147"
-    },
-    {
-     "label": "128",
-     "ord": 128,
-     "isEnd": false,
-     "date": "2026-10-14",
-     "page": "A31",
-     "column": null,
-     "title": "실제라 믿고 싶지 않은 풍자극[정덕현의 그 영화 이 대사]〈128〉",
-     "url": "https://n.news.naver.com/article/020/0003754718",
-     "articleId": "0003754718"
-    },
-    {
-     "label": "129",
-     "ord": 129,
-     "isEnd": false,
-     "date": "2026-10-21",
-     "page": "A27",
-     "column": null,
-     "title": "나를 성장시킨 누군가의 등[정덕현의 그 영화 이 대사]〈129〉",
-     "url": "https://n.news.naver.com/article/020/0003756366",
-     "articleId": "0003756366"
-    },
-    {
-     "label": "130",
-     "ord": 130,
-     "isEnd": false,
-     "date": "2026-10-28",
-     "page": "A31",
-     "column": null,
-     "title": "기억, 살아있다는 것[정덕현의 그 영화 이 대사]〈130〉",
-     "url": "https://n.news.naver.com/article/020/0003758116",
-     "articleId": "0003758116"
-    },
-    {
-     "label": "131",
-     "ord": 131,
-     "isEnd": false,
-     "date": "2026-11-04",
-     "page": "A31",
-     "column": null,
-     "title": "이민자와 이방인[정덕현의 그 영화 이 대사]〈131〉",
-     "url": "https://n.news.naver.com/article/020/0003759813",
-     "articleId": "0003759813"
-    },
-    {
-     "label": "132",
-     "ord": 132,
-     "isEnd": false,
-     "date": "2026-11-11",
-     "page": "A31",
-     "column": null,
-     "title": "폭로와 진실[정덕현의 그 영화 이 대사]〈132〉",
-     "url": "https://n.news.naver.com/article/020/0003761469",
-     "articleId": "0003761469"
-    },
-    {
-     "label": "133",
-     "ord": 133,
-     "isEnd": false,
-     "date": "2026-11-18",
-     "page": "A31",
-     "column": null,
-     "title": "마무리는 야생마로[정덕현의 그 영화 이 대사]〈133〉",
-     "url": "https://n.news.naver.com/article/020/0003763185",
-     "articleId": "0003763185"
-    },
-    {
-     "label": "134",
-     "ord": 134,
-     "isEnd": false,
-     "date": "2026-11-25",
-     "page": "A31",
-     "column": null,
-     "title": "생존과 승리[정덕현의 그 영화 이 대사]〈134〉",
-     "url": "https://n.news.naver.com/article/020/0003764854",
-     "articleId": "0003764854"
-    },
-    {
-     "label": "136",
-     "ord": 136,
-     "isEnd": false,
-     "date": "2026-12-09",
-     "page": "A31",
-     "column": null,
-     "title": "악의 평범성[정덕현의 그 영화 이 대사]〈136〉",
-     "url": "https://n.news.naver.com/article/020/0003768281",
-     "articleId": "0003768281"
-    }
-   ],
-   "firstDate": "2026-01-07",
-   "lastDate": "2026-12-09"
-  },
-  {
    "seriesKey": "023:문지혁의슬기로운문학생활",
    "press": "023",
    "pressName": "조선일보",
@@ -3944,62 +4045,6 @@
    ],
    "firstDate": "2026-11-26",
    "lastDate": "2026-11-26"
-  },
-  {
-   "seriesKey": "020:서광원의자연과삶",
-   "press": "020",
-   "pressName": "동아일보",
-   "name": "서광원의 자연과 삶",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "117",
-     "ord": 117,
-     "isEnd": false,
-     "date": "2026-01-14",
-     "page": "A24",
-     "column": null,
-     "title": "말이 바꿔 놓은 남미의 운명[서광원의 자연과 삶]〈117〉",
-     "url": "https://n.news.naver.com/article/020/0003689093",
-     "articleId": "0003689093"
-    },
-    {
-     "label": "130",
-     "ord": 130,
-     "isEnd": false,
-     "date": "2026-10-14",
-     "page": "A28",
-     "column": null,
-     "title": "중력에 맞서 쌓아 올린 결속의 탑[서광원의 자연과 삶]〈130〉",
-     "url": "https://n.news.naver.com/article/020/0003754717",
-     "articleId": "0003754717"
-    },
-    {
-     "label": "131",
-     "ord": 131,
-     "isEnd": false,
-     "date": "2026-11-04",
-     "page": "A28",
-     "column": null,
-     "title": "하늘에서 ‘감’ 떨어질 때를 아는 상어[서광원의 자연과 삶]〈131〉",
-     "url": "https://n.news.naver.com/article/020/0003759815",
-     "articleId": "0003759815"
-    },
-    {
-     "label": "132",
-     "ord": 132,
-     "isEnd": false,
-     "date": "2026-11-25",
-     "page": "A28",
-     "column": null,
-     "title": "톰 행크스를 한눈에 알아본 ‘촉’[서광원의 자연과 삶]〈132〉",
-     "url": "https://n.news.naver.com/article/020/0003764856",
-     "articleId": "0003764856"
-    }
-   ],
-   "firstDate": "2026-01-14",
-   "lastDate": "2026-11-25"
   },
   {
    "seriesKey": "023:조수빈의말로사람읽기",
