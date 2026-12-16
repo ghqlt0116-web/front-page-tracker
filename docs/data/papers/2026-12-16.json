@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "collectedAt": "2026-12-16T08:58:45",
+ "collectedAt": "2026-12-16T09:10:18",
  "articles": [
   {
    "press": "009",
@@ -4351,7 +4351,6 @@
    "articleId": "0003770113",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003770119",
@@ -4371,7 +4370,8 @@
      "title": "[사설]트럼프 ‘G20 생중계 쇼’가 드러낸 갈등과 반목, 그리고 결탁",
      "url": "https://n.news.naver.com/article/020/0003770048"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4388,8 +4388,8 @@
    "articleId": "0003770114",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4423,8 +4423,8 @@
    "articleId": "0003770115",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -7177,7 +7177,6 @@
    "articleId": "0003572846",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003572817",
@@ -7191,7 +7190,8 @@
      "title": "[사설] 탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
      "url": "https://n.news.naver.com/article/025/0003572829"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7208,7 +7208,6 @@
    "articleId": "0003572847",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003572797",
@@ -7228,7 +7227,8 @@
      "title": "[대입 내비게이션] 바이오 분야 통합·AI 신설 등 ‘학사 개편’",
      "url": "https://n.news.naver.com/article/025/0003572868"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8940,8 +8940,8 @@
    "articleId": "0002837047",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8958,7 +8958,6 @@
    "articleId": "0002837035",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002837039",
@@ -8972,7 +8971,8 @@
      "title": "조희대 탄핵에 청년들 헌재 앞 ‘맞불 회견’…대학가선 “과잉 대표 경계해야”",
      "url": "https://n.news.naver.com/article/028/0002836997"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8989,7 +8989,6 @@
    "articleId": "0002836911",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002836968",
@@ -8997,7 +8996,8 @@
      "title": "“국민연금, ‘기금형 퇴직연금’ 참여 땐 공공기관 340곳부터”",
      "url": "https://n.news.naver.com/article/028/0002836968"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9014,7 +9014,6 @@
    "articleId": "0002836903",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002837012",
@@ -9034,7 +9033,8 @@
      "title": "이 대통령 “G20 다시 위대하게” 띄우자…트럼프 “베리 나이스” 화답",
      "url": "https://n.news.naver.com/article/028/0002837043"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -10306,7 +10306,6 @@
    "articleId": "0003489296",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003489295",
@@ -10326,7 +10325,8 @@
      "title": "NASA 까지…전 세계·전방위 해킹 “AI 퍼펙트 스톰”",
      "url": "https://n.news.naver.com/article/032/0003489238"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
