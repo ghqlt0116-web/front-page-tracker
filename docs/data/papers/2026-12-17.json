@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "collectedAt": "2026-12-17T01:00:27",
+ "collectedAt": "2026-12-17T01:22:36",
  "articles": [
   {
    "press": "009",
@@ -17,8 +17,8 @@
    "articleId": "0005778908",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -34,7 +34,21 @@
    "url": "https://n.news.naver.com/article/009/0005778905",
    "articleId": "0005778905",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0005778879",
+     "page": "A5",
+     "title": "'반도체 윈윈' 절충나선 美中 … 무역휴전 연장은 여전히 안갯속",
+     "url": "https://n.news.naver.com/article/009/0005778879"
+    },
+    {
+     "articleId": "0005778877",
+     "page": "A5",
+     "title": "李 발언 못했는데 … 갑자기 회의 끝낸 트럼프",
+     "url": "https://n.news.naver.com/article/009/0005778877"
+    }
+   ]
   },
   {
    "press": "009",
@@ -50,7 +64,8 @@
    "url": "https://n.news.naver.com/article/009/0005778906",
    "articleId": "0005778906",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "009",
@@ -66,7 +81,8 @@
    "url": "https://n.news.naver.com/article/009/0005778907",
    "articleId": "0005778907",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "009",
@@ -2210,7 +2226,8 @@
    "url": "https://n.news.naver.com/article/015/0005366542",
    "articleId": "0005366542",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "015",
@@ -2226,7 +2243,15 @@
    "url": "https://n.news.naver.com/article/015/0005366560",
    "articleId": "0005366560",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0005366559",
+     "page": "A17",
+     "title": "대출 옥죄기에 '마통 한도'까지 긁어쓴다",
+     "url": "https://n.news.naver.com/article/015/0005366559"
+    }
+   ]
   },
   {
    "press": "015",
@@ -2242,7 +2267,8 @@
    "url": "https://n.news.naver.com/article/015/0005366561",
    "articleId": "0005366561",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "015",
@@ -2258,7 +2284,27 @@
    "url": "https://n.news.naver.com/article/015/0005366553",
    "articleId": "0005366553",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0005366421",
+     "page": "C3",
+     "title": "\"내년에 AI 기업 옥석 가려질 것…혁신이 태동하는 美 딥테크 주목해야\"",
+     "url": "https://n.news.naver.com/article/015/0005366421"
+    },
+    {
+     "articleId": "0005366595",
+     "page": "A12",
+     "title": "최태원 \"한·일 경제공동체는 미래의 보험…전력망 연결·의료부터 협력 필요\"",
+     "url": "https://n.news.naver.com/article/015/0005366595"
+    },
+    {
+     "articleId": "0005366590",
+     "page": "A10",
+     "title": "'직원 1500명에 AI 맘껏 쓰게 했더니…' CEO가 한숨 쉰 이유",
+     "url": "https://n.news.naver.com/article/015/0005366590"
+    }
+   ]
   },
   {
    "press": "015",
@@ -4306,7 +4352,21 @@
    "url": "https://n.news.naver.com/article/020/0003770426",
    "articleId": "0003770426",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003770319",
+     "page": "A31",
+     "title": "[사설]李-트럼프 마러라고 회담… 동맹 ‘이익 균형’ 찾는 담판을",
+     "url": "https://n.news.naver.com/article/020/0003770319"
+    },
+    {
+     "articleId": "0003770418",
+     "page": "A3",
+     "title": "李-트럼프 4번째 회담, 핵잠 등 의제… 북미대화 논의될 수도",
+     "url": "https://n.news.naver.com/article/020/0003770418"
+    }
+   ]
   },
   {
    "press": "020",
@@ -4322,7 +4382,15 @@
    "url": "https://n.news.naver.com/article/020/0003770424",
    "articleId": "0003770424",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003770369",
+     "page": "C3",
+     "title": "반도체 인쇄장비 30년 기술로 흑자 전환",
+     "url": "https://n.news.naver.com/article/020/0003770369"
+    }
+   ]
   },
   {
    "press": "020",
@@ -4362,7 +4430,21 @@
    "url": "https://n.news.naver.com/article/020/0003770427",
    "articleId": "0003770427",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003770368",
+     "page": "C3",
+     "title": "유럽 계측 기술 잇는 가교, 데이터센터 냉각의 눈",
+     "url": "https://n.news.naver.com/article/020/0003770368"
+    },
+    {
+     "articleId": "0003770417",
+     "page": "A2",
+     "title": "우회전 일시정지-유턴 척척 ‘K무인택시’, 상암동에 1대뿐… 자율주행 갈 길 멀어",
+     "url": "https://n.news.naver.com/article/020/0003770417"
+    }
+   ]
   },
   {
    "press": "020",
@@ -4646,7 +4728,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘반도체 기술유출’ 제보한 한국인, 中서 징역 8년 선고",
+   "title": "中, ‘반도체 기술유출’ 알린 한국인에 징역 8년 선고",
    "url": "https://n.news.naver.com/article/020/0003770378",
    "articleId": "0003770378",
    "seriesKey": null,
@@ -6378,7 +6460,8 @@
    "url": "https://n.news.naver.com/article/023/0004015862",
    "articleId": "0004015862",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "023",
@@ -6394,7 +6477,8 @@
    "url": "https://n.news.naver.com/article/023/0004015860",
    "articleId": "0004015860",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "023",
@@ -6410,7 +6494,15 @@
    "url": "https://n.news.naver.com/article/023/0004015858",
    "articleId": "0004015858",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0004015854",
+     "page": "A5",
+     "title": "정청래 “조희대 탄핵, 인용 안돼도 당 분위기 일신하는데 좋아”",
+     "url": "https://n.news.naver.com/article/023/0004015854"
+    }
+   ]
   },
   {
    "press": "023",
@@ -6426,7 +6518,15 @@
    "url": "https://n.news.naver.com/article/023/0004015773",
    "articleId": "0004015773",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0004015861",
+     "page": "A2",
+     "title": "트럼프 “中에 반도체 수출 확대… 대만 지도자 언행 지지 안한다”",
+     "url": "https://n.news.naver.com/article/023/0004015861"
+    }
+   ]
   },
   {
    "press": "023",
@@ -6996,7 +7096,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/17/4015818.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/17/4015817.jpg?type=nf264_176",
+   "column": null,
+   "title": "불소 함유한 치약은 양치질 후 1번만 헹구는 게 좋다",
+   "url": "https://n.news.naver.com/article/023/0004015817",
+   "articleId": "0004015817",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-17",
+   "page": "A23",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "주말에 몰아서 하기… 운동은 ‘OK’, 잠은 ‘NO’",
    "url": "https://n.news.naver.com/article/023/0004015818",
@@ -7009,7 +7125,7 @@
    "pressName": "조선일보",
    "date": "2026-12-17",
    "page": "A23",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7025,7 +7141,7 @@
    "pressName": "조선일보",
    "date": "2026-12-17",
    "page": "A23",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7033,22 +7149,6 @@
    "title": "정보 출처 확인하고 식품 포장지 성분표 읽기… 건강정보 문해력이 건강한 생활습관 키운다",
    "url": "https://n.news.naver.com/article/023/0004015812",
    "articleId": "0004015812",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-17",
-   "page": "A23",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "불소 함유한 치약은 양치질 후 1번만 헹구는 게 좋다",
-   "url": "https://n.news.naver.com/article/023/0004015817",
-   "articleId": "0004015817",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7380,7 +7480,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/17/4015787.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/17/4015791.jpg?type=nf264_176",
+   "column": null,
+   "title": "올해 서울 아파트, 매매보다 월세가 더 올라",
+   "url": "https://n.news.naver.com/article/023/0004015791",
+   "articleId": "0004015791",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-17",
+   "page": "B2",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "“해외 AI 성능의 90%”라더니… 실망 안긴 ‘모두의 AI’",
    "url": "https://n.news.naver.com/article/023/0004015787",
@@ -7393,7 +7509,7 @@
    "pressName": "조선일보",
    "date": "2026-12-17",
    "page": "B2",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7409,7 +7525,7 @@
    "pressName": "조선일보",
    "date": "2026-12-17",
    "page": "B2",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7417,22 +7533,6 @@
    "title": "11월 취업자 증가폭, 5개월 만에 최저",
    "url": "https://n.news.naver.com/article/023/0004015790",
    "articleId": "0004015790",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-17",
-   "page": "B2",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "올해 서울 아파트, 매매보다 월세가 더 올라",
-   "url": "https://n.news.naver.com/article/023/0004015791",
-   "articleId": "0004015791",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7722,7 +7822,8 @@
    "url": "https://n.news.naver.com/article/025/0003573198",
    "articleId": "0003573198",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "025",
@@ -7738,7 +7839,8 @@
    "url": "https://n.news.naver.com/article/025/0003573190",
    "articleId": "0003573190",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "025",
@@ -7754,7 +7856,8 @@
    "url": "https://n.news.naver.com/article/025/0003573176",
    "articleId": "0003573176",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "025",
@@ -8986,7 +9089,8 @@
    "url": "https://n.news.naver.com/article/028/0002837239",
    "articleId": "0002837239",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "028",
@@ -9002,7 +9106,8 @@
    "url": "https://n.news.naver.com/article/028/0002837146",
    "articleId": "0002837146",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "028",
@@ -9018,7 +9123,27 @@
    "url": "https://n.news.naver.com/article/028/0002837229",
    "articleId": "0002837229",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0002837225",
+     "page": "5",
+     "title": "전작권·핵잠·원자력 협정…이 대통령-트럼프, 안보협상 돌파구 열까",
+     "url": "https://n.news.naver.com/article/028/0002837225"
+    },
+    {
+     "articleId": "0002837144",
+     "page": "4",
+     "title": "트럼프, G20 회의 돌발 종료…이 대통령 발언 못 했다",
+     "url": "https://n.news.naver.com/article/028/0002837144"
+    },
+    {
+     "articleId": "0002837081",
+     "page": "16",
+     "title": "젠슨 황, 외국 여성 2명과 추가 혼외관계 시인…위증·안보 논란 확산",
+     "url": "https://n.news.naver.com/article/028/0002837081"
+    }
+   ]
   },
   {
    "press": "028",
@@ -9034,7 +9159,21 @@
    "url": "https://n.news.naver.com/article/028/0002837231",
    "articleId": "0002837231",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0002837230",
+     "page": "3",
+     "title": "정청래 “조희대 탄핵 돼야…안돼도 당 분위기 일신에 좋겠다 생각”",
+     "url": "https://n.news.naver.com/article/028/0002837230"
+    },
+    {
+     "articleId": "0002837222",
+     "page": "3",
+     "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
+     "url": "https://n.news.naver.com/article/028/0002837222"
+    }
+   ]
   },
   {
    "press": "028",
@@ -10138,7 +10277,15 @@
    "url": "https://n.news.naver.com/article/032/0003489534",
    "articleId": "0003489534",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003489460",
+     "page": "A27",
+     "title": "[사설]이재명 대통령 국정 지지율 20%대, 총체적 위기 직시하길",
+     "url": "https://n.news.naver.com/article/032/0003489460"
+    }
+   ]
   },
   {
    "press": "032",
@@ -10154,7 +10301,8 @@
    "url": "https://n.news.naver.com/article/032/0003489535",
    "articleId": "0003489535",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": []
   },
   {
    "press": "032",
@@ -10170,7 +10318,15 @@
    "url": "https://n.news.naver.com/article/032/0003489532",
    "articleId": "0003489532",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003489516",
+     "page": "A9",
+     "title": "발전 노동자 직무전환 지원…폐지 지역엔 대체산업 육성 담아",
+     "url": "https://n.news.naver.com/article/032/0003489516"
+    }
+   ]
   },
   {
    "press": "032",
@@ -10186,7 +10342,21 @@
    "url": "https://n.news.naver.com/article/032/0003489533",
    "articleId": "0003489533",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003489529",
+     "page": "A2",
+     "title": "“디지털 기술 활용해 노인 일자리 기회 확대 필요”[희망이음 함께하는 내일]",
+     "url": "https://n.news.naver.com/article/032/0003489529"
+    },
+    {
+     "articleId": "0003489530",
+     "page": "A2",
+     "title": "“이주배경 청소년 성인기 자립 위해 ‘역량 강화’ 지원해야”[희망이음 함께하는 내일]",
+     "url": "https://n.news.naver.com/article/032/0003489530"
+    }
+   ]
   },
   {
    "press": "032",
@@ -10404,7 +10574,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/16/3489465.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/17/3489542.jpg?type=nf264_176",
+   "column": null,
+   "title": "50대는 “애들 취업 때까지 더 다녀야” 간절···20대는 “또 버려진 기분, 덜 뽑나” 불안",
+   "url": "https://n.news.naver.com/article/032/0003489542",
+   "articleId": "0003489542",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-17",
+   "page": "A8",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "김영훈 노동부 장관 “정년 연장 대상자 11만명 추산…신입 채용 안 줄게 나라가 지원할 것”",
    "url": "https://n.news.naver.com/article/032/0003489465",
@@ -10417,7 +10603,7 @@
    "pressName": "경향신문",
    "date": "2026-12-17",
    "page": "A8",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10483,6 +10669,22 @@
    "page": "A10",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/17/3489547.jpg?type=nf264_176",
+   "column": null,
+   "title": "“세종 흉기난동, 여성혐오 맥락 읽어야”…되풀이되는 여성 살해, 경찰 ‘1호 여성대책관’의 진단",
+   "url": "https://n.news.naver.com/article/032/0003489547",
+   "articleId": "0003489547",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-17",
+   "page": "A10",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -10497,7 +10699,7 @@
    "pressName": "경향신문",
    "date": "2026-12-17",
    "page": "A10",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10513,7 +10715,7 @@
    "pressName": "경향신문",
    "date": "2026-12-17",
    "page": "A10",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10529,7 +10731,7 @@
    "pressName": "경향신문",
    "date": "2026-12-17",
    "page": "A10",
-   "pageOrder": 4,
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10544,11 +10746,43 @@
    "press": "032",
    "pressName": "경향신문",
    "date": "2026-12-17",
+   "page": "A10",
+   "pageOrder": 6,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "[단독]‘소년원 만기퇴원자 보호관찰’ 추진···법무부 “재범 방지” 법 개정 검토에 “과잉처분” 우려도",
+   "url": "https://n.news.naver.com/article/032/0003489544",
+   "articleId": "0003489544",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-17",
    "page": "A11",
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/16/3489510.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/17/3489548.jpg?type=nf264_176",
+   "column": null,
+   "title": "떠난 ‘푸루후’에 상실감…“판다 외교, 이제 그만”",
+   "url": "https://n.news.naver.com/article/032/0003489548",
+   "articleId": "0003489548",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-17",
+   "page": "A11",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "총길이 77m 민족해방 걸개그림에 ‘이적’ 낙인, 35년 만에 벗었다",
    "url": "https://n.news.naver.com/article/032/0003489510",
@@ -10561,7 +10795,7 @@
    "pressName": "경향신문",
    "date": "2026-12-17",
    "page": "A11",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10577,7 +10811,7 @@
    "pressName": "경향신문",
    "date": "2026-12-17",
    "page": "A11",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10593,7 +10827,7 @@
    "pressName": "경향신문",
    "date": "2026-12-17",
    "page": "A11",
-   "pageOrder": 4,
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10665,6 +10899,22 @@
    "title": "동대문구, 올겨울 ‘한파 대피 목욕탕’ 운영[서울25]",
    "url": "https://n.news.naver.com/article/032/0003489506",
    "articleId": "0003489506",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-17",
+   "page": "A12",
+   "pageOrder": 5,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "운전석 비운 채 상암동 달렸다···국내 첫 ‘레벨4 자율주행택시’ 타보니",
+   "url": "https://n.news.naver.com/article/032/0003489291",
+   "articleId": "0003489291",
    "seriesKey": null,
    "seriesType": null
   },
