@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "collectedAt": "2026-12-18T23:00:39",
+ "collectedAt": "2026-12-18T23:32:28",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,8 @@
    "articleId": "0005779979",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -41,7 +42,8 @@
      "title": "버넘 개혁 키워드는 '공공 강화'… 상원 혁파해 지방경제 살린다",
      "url": "https://n.news.naver.com/article/009/0005779945"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -65,7 +67,8 @@
      "title": "LG전자·서울대 \"피지컬 AI 공동연구센터 설립\"",
      "url": "https://n.news.naver.com/article/009/0005779906"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1456,7 +1459,8 @@
      "title": "엔비디아 '빈틈' 파고드는 韓NPU",
      "url": "https://n.news.naver.com/article/015/0005367505"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1473,7 +1477,8 @@
    "articleId": "0005367500",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1497,7 +1502,8 @@
      "title": "[사설] 공공부문 부채 2000조 육박…미래세대로 빚 떠넘겨선 곤란",
      "url": "https://n.news.naver.com/article/015/0005367555"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1533,7 +1539,8 @@
      "title": "'자금난' 네오클라우드, AI 생태계 약한 고리 됐다",
      "url": "https://n.news.naver.com/article/015/0005367506"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2981,7 +2988,8 @@
      "title": "“나는 좌파지만 曺탄핵 반대” 겨울밤 추위속 9시간 밤샘 총회",
      "url": "https://n.news.naver.com/article/020/0003770914"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3005,7 +3013,8 @@
      "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
      "url": "https://n.news.naver.com/article/020/0003770951"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3022,7 +3031,8 @@
    "articleId": "0003770916",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4054,7 +4064,8 @@
      "title": "[TV조선] 20%대 추락한 대통령 지지율",
      "url": "https://n.news.naver.com/article/023/0004016270"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4071,7 +4082,8 @@
    "articleId": "0004016323",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4088,7 +4100,8 @@
    "articleId": "0004016321",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4112,7 +4125,8 @@
      "title": "日, 안보3문서 4년만에 개정... 원잠 도입 검토 공식화",
      "url": "https://n.news.naver.com/article/023/0004016212"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5378,7 +5392,8 @@
    "articleId": "0000057699",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "353",
@@ -5402,7 +5417,8 @@
      "title": "일, 핵잠 도입 검토 공식화…방위비도 ‘GDP 3%’로 늘린다",
      "url": "https://n.news.naver.com/article/353/0000057693"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "353",
