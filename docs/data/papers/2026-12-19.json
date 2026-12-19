@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "collectedAt": "2026-12-19T00:52:23",
+ "collectedAt": "2026-12-19T01:20:59",
  "articles": [
   {
    "press": "009",
@@ -3909,7 +3909,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/18/3770909.jpg?type=nf264_176",
    "column": null,
-   "title": "한은의 집단행동이 유별나 보이는 이유[횡설수설/박희창]",
+   "title": "[횡설수설/박희창]한은의 집단행동이 유별나 보이는 이유",
    "url": "https://n.news.naver.com/article/020/0003770909",
    "articleId": "0003770909",
    "seriesKey": null,
@@ -3989,7 +3989,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "누구도 정의를 독점할 순 없다 [오늘과 내일/우경임]",
+   "title": "[오늘과 내일/우경임]누구도 정의를 독점할 순 없다",
    "url": "https://n.news.naver.com/article/020/0003770908",
    "articleId": "0003770908",
    "seriesKey": null,
@@ -4363,7 +4363,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/19/4016305.jpg?type=nf264_176",
    "column": null,
-   "title": "“행복만 안고 졸업해” 14년간 사춘기 6학년 골라 맡았다",
+   "title": "14년간 사춘기 6학년만 맡았다… 학생과 목욕탕 가는 ‘올해의 스승’",
    "url": "https://n.news.naver.com/article/023/0004016305",
    "articleId": "0004016305",
    "seriesKey": null,
@@ -5376,7 +5376,8 @@
    "articleId": "0000057698",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "353",
