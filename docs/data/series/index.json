@@ -1,6 +1,561 @@
 {
  "series": [
   {
+   "seriesKey": "020:정덕현의그영화이대사",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "정덕현의 그 영화 이 대사",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "89",
+     "ord": 89,
+     "isEnd": false,
+     "date": "2026-01-07",
+     "page": "A31",
+     "column": null,
+     "title": "누군가 있다는 것[정덕현의 그 영화 이 대사]〈89〉",
+     "url": "https://n.news.naver.com/article/020/0003687301",
+     "articleId": "0003687301"
+    },
+    {
+     "label": "90",
+     "ord": 90,
+     "isEnd": false,
+     "date": "2026-01-14",
+     "page": "A27",
+     "column": null,
+     "title": "예쁜 고래 한 마리[정덕현의 그 영화 이 대사]〈90〉",
+     "url": "https://n.news.naver.com/article/020/0003689094",
+     "articleId": "0003689094"
+    },
+    {
+     "label": "127",
+     "ord": 127,
+     "isEnd": false,
+     "date": "2026-10-07",
+     "page": "A31",
+     "column": null,
+     "title": "명성보다 소중한 일상[정덕현의 그 영화 이 대사]〈127〉",
+     "url": "https://n.news.naver.com/article/020/0003753147",
+     "articleId": "0003753147"
+    },
+    {
+     "label": "128",
+     "ord": 128,
+     "isEnd": false,
+     "date": "2026-10-14",
+     "page": "A31",
+     "column": null,
+     "title": "실제라 믿고 싶지 않은 풍자극[정덕현의 그 영화 이 대사]〈128〉",
+     "url": "https://n.news.naver.com/article/020/0003754718",
+     "articleId": "0003754718"
+    },
+    {
+     "label": "129",
+     "ord": 129,
+     "isEnd": false,
+     "date": "2026-10-21",
+     "page": "A27",
+     "column": null,
+     "title": "나를 성장시킨 누군가의 등[정덕현의 그 영화 이 대사]〈129〉",
+     "url": "https://n.news.naver.com/article/020/0003756366",
+     "articleId": "0003756366"
+    },
+    {
+     "label": "130",
+     "ord": 130,
+     "isEnd": false,
+     "date": "2026-10-28",
+     "page": "A31",
+     "column": null,
+     "title": "기억, 살아있다는 것[정덕현의 그 영화 이 대사]〈130〉",
+     "url": "https://n.news.naver.com/article/020/0003758116",
+     "articleId": "0003758116"
+    },
+    {
+     "label": "131",
+     "ord": 131,
+     "isEnd": false,
+     "date": "2026-11-04",
+     "page": "A31",
+     "column": null,
+     "title": "이민자와 이방인[정덕현의 그 영화 이 대사]〈131〉",
+     "url": "https://n.news.naver.com/article/020/0003759813",
+     "articleId": "0003759813"
+    },
+    {
+     "label": "132",
+     "ord": 132,
+     "isEnd": false,
+     "date": "2026-11-11",
+     "page": "A31",
+     "column": null,
+     "title": "폭로와 진실[정덕현의 그 영화 이 대사]〈132〉",
+     "url": "https://n.news.naver.com/article/020/0003761469",
+     "articleId": "0003761469"
+    },
+    {
+     "label": "133",
+     "ord": 133,
+     "isEnd": false,
+     "date": "2026-11-18",
+     "page": "A31",
+     "column": null,
+     "title": "마무리는 야생마로[정덕현의 그 영화 이 대사]〈133〉",
+     "url": "https://n.news.naver.com/article/020/0003763185",
+     "articleId": "0003763185"
+    },
+    {
+     "label": "134",
+     "ord": 134,
+     "isEnd": false,
+     "date": "2026-11-25",
+     "page": "A31",
+     "column": null,
+     "title": "생존과 승리[정덕현의 그 영화 이 대사]〈134〉",
+     "url": "https://n.news.naver.com/article/020/0003764854",
+     "articleId": "0003764854"
+    },
+    {
+     "label": "136",
+     "ord": 136,
+     "isEnd": false,
+     "date": "2026-12-09",
+     "page": "A31",
+     "column": null,
+     "title": "악의 평범성[정덕현의 그 영화 이 대사]〈136〉",
+     "url": "https://n.news.naver.com/article/020/0003768281",
+     "articleId": "0003768281"
+    },
+    {
+     "label": "137",
+     "ord": 137,
+     "isEnd": false,
+     "date": "2026-12-16",
+     "page": "A31",
+     "column": null,
+     "title": "보이는 것과 진실 사이[정덕현의 그 영화 이 대사]〈137〉",
+     "url": "https://n.news.naver.com/article/020/0003770036",
+     "articleId": "0003770036"
+    },
+    {
+     "label": "138",
+     "ord": 138,
+     "isEnd": false,
+     "date": "2026-12-23",
+     "page": "A31",
+     "column": null,
+     "title": "세상을 바꾸는 건[정덕현의 그 영화 이 대사]〈138〉",
+     "url": "https://n.news.naver.com/article/020/0003771724",
+     "articleId": "0003771724"
+    }
+   ],
+   "firstDate": "2026-01-07",
+   "lastDate": "2026-12-23"
+  },
+  {
+   "seriesKey": "023:김도훈의엑스레이",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "김도훈의 엑스레이",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "103",
+     "ord": 103,
+     "isEnd": false,
+     "date": "2026-01-07",
+     "page": "A30",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [103] 정치판 가면 거덜날 사주",
+     "url": "https://n.news.naver.com/article/023/0003951332",
+     "articleId": "0003951332"
+    },
+    {
+     "label": "104",
+     "ord": 104,
+     "isEnd": false,
+     "date": "2026-01-14",
+     "page": "A30",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [104] 새해 결심의 공동묘지",
+     "url": "https://n.news.naver.com/article/023/0003952771",
+     "articleId": "0003952771"
+    },
+    {
+     "label": "141",
+     "ord": 141,
+     "isEnd": false,
+     "date": "2026-10-07",
+     "page": "A30",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [141] 신나는 괴짜",
+     "url": "https://n.news.naver.com/article/023/0004002373",
+     "articleId": "0004002373"
+    },
+    {
+     "label": "142",
+     "ord": 142,
+     "isEnd": false,
+     "date": "2026-10-14",
+     "page": "A30",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [142] 귀여워야 산다",
+     "url": "https://n.news.naver.com/article/023/0004003631",
+     "articleId": "0004003631"
+    },
+    {
+     "label": "143",
+     "ord": 143,
+     "isEnd": false,
+     "date": "2026-10-21",
+     "page": "A30",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [143] 계시 좀 주세요",
+     "url": "https://n.news.naver.com/article/023/0004004938",
+     "articleId": "0004004938"
+    },
+    {
+     "label": "144",
+     "ord": 144,
+     "isEnd": false,
+     "date": "2026-10-28",
+     "page": "A34",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [144] 박물관으로 간 낙관주의",
+     "url": "https://n.news.naver.com/article/023/0004006259",
+     "articleId": "0004006259"
+    },
+    {
+     "label": "145",
+     "ord": 145,
+     "isEnd": false,
+     "date": "2026-11-04",
+     "page": "A30",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [145] 위기의 중년 남자들",
+     "url": "https://n.news.naver.com/article/023/0004007564",
+     "articleId": "0004007564"
+    },
+    {
+     "label": "146",
+     "ord": 146,
+     "isEnd": false,
+     "date": "2026-11-11",
+     "page": "A34",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [146] 남자의 가죽 재킷은 위험하다",
+     "url": "https://n.news.naver.com/article/023/0004008839",
+     "articleId": "0004008839"
+    },
+    {
+     "label": "147",
+     "ord": 147,
+     "isEnd": false,
+     "date": "2026-11-18",
+     "page": "A34",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [147] ‘스마트 어쩌고’가 사람 잡네",
+     "url": "https://n.news.naver.com/article/023/0004010159",
+     "articleId": "0004010159"
+    },
+    {
+     "label": "148",
+     "ord": 148,
+     "isEnd": false,
+     "date": "2026-11-25",
+     "page": "A34",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [148] 돌고 돌아 소크라테스",
+     "url": "https://n.news.naver.com/article/023/0004011489",
+     "articleId": "0004011489"
+    },
+    {
+     "label": "150",
+     "ord": 150,
+     "isEnd": false,
+     "date": "2026-12-09",
+     "page": "A30",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [150] 실패한 자의 자기계발",
+     "url": "https://n.news.naver.com/article/023/0004014181",
+     "articleId": "0004014181"
+    },
+    {
+     "label": "151",
+     "ord": 151,
+     "isEnd": false,
+     "date": "2026-12-16",
+     "page": "A34",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [151] 몰래 우는 남자들",
+     "url": "https://n.news.naver.com/article/023/0004015516",
+     "articleId": "0004015516"
+    },
+    {
+     "label": "152",
+     "ord": 152,
+     "isEnd": false,
+     "date": "2026-12-23",
+     "page": "A34",
+     "column": null,
+     "title": "[김도훈의 엑스레이] [152] 지겹다, 머라이어 캐리",
+     "url": "https://n.news.naver.com/article/023/0004016957",
+     "articleId": "0004016957"
+    }
+   ],
+   "firstDate": "2026-01-07",
+   "lastDate": "2026-12-23"
+  },
+  {
+   "seriesKey": "023:유재덕의공유주방",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "유재덕의 공유주방",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "1",
+     "ord": 1,
+     "isEnd": false,
+     "date": "2026-01-07",
+     "page": "A31",
+     "column": null,
+     "title": "[유재덕의 공유주방] [1] 30년 칼잡이의 깨달음",
+     "url": "https://n.news.naver.com/article/023/0003951333",
+     "articleId": "0003951333"
+    },
+    {
+     "label": "2",
+     "ord": 2,
+     "isEnd": false,
+     "date": "2026-01-14",
+     "page": "A31",
+     "column": null,
+     "title": "[유재덕의 공유주방] [2] 요리는 고통인가, 궁리인가",
+     "url": "https://n.news.naver.com/article/023/0003952772",
+     "articleId": "0003952772"
+    },
+    {
+     "label": "39",
+     "ord": 39,
+     "isEnd": false,
+     "date": "2026-10-07",
+     "page": "A31",
+     "column": null,
+     "title": "[유재덕의 공유주방] [39] 맛의 세계 넓히는 ‘절제’",
+     "url": "https://n.news.naver.com/article/023/0004002414",
+     "articleId": "0004002414"
+    },
+    {
+     "label": "40",
+     "ord": 40,
+     "isEnd": false,
+     "date": "2026-10-14",
+     "page": "A31",
+     "column": null,
+     "title": "[유재덕의 공유주방] [40] 잔소리할 줄 아는 선배",
+     "url": "https://n.news.naver.com/article/023/0004003632",
+     "articleId": "0004003632"
+    },
+    {
+     "label": "41",
+     "ord": 41,
+     "isEnd": false,
+     "date": "2026-10-21",
+     "page": "A31",
+     "column": null,
+     "title": "[유재덕의 공유주방] [41] 넌 ‘불평할 자격’이 없어",
+     "url": "https://n.news.naver.com/article/023/0004004939",
+     "articleId": "0004004939"
+    },
+    {
+     "label": "42",
+     "ord": 42,
+     "isEnd": false,
+     "date": "2026-10-28",
+     "page": "A35",
+     "column": null,
+     "title": "[유재덕의 공유주방] [42] 흘러내린 접시",
+     "url": "https://n.news.naver.com/article/023/0004006261",
+     "articleId": "0004006261"
+    },
+    {
+     "label": "43",
+     "ord": 43,
+     "isEnd": false,
+     "date": "2026-11-04",
+     "page": "A31",
+     "column": null,
+     "title": "[유재덕의 공유주방] [43] 원고지 앞의 견습생",
+     "url": "https://n.news.naver.com/article/023/0004007565",
+     "articleId": "0004007565"
+    },
+    {
+     "label": "44",
+     "ord": 44,
+     "isEnd": false,
+     "date": "2026-11-11",
+     "page": "A35",
+     "column": null,
+     "title": "[유재덕의 공유주방] [44] 기억이 먹는 음식",
+     "url": "https://n.news.naver.com/article/023/0004008840",
+     "articleId": "0004008840"
+    },
+    {
+     "label": "45",
+     "ord": 45,
+     "isEnd": false,
+     "date": "2026-11-18",
+     "page": "A35",
+     "column": null,
+     "title": "[유재덕의 공유주방] [45] 가슴에 넣고 사는 질문",
+     "url": "https://n.news.naver.com/article/023/0004010160",
+     "articleId": "0004010160"
+    },
+    {
+     "label": "46",
+     "ord": 46,
+     "isEnd": false,
+     "date": "2026-11-25",
+     "page": "A35",
+     "column": null,
+     "title": "[유재덕의 공유주방] [46] 神은 ‘과정’ 속에 있다",
+     "url": "https://n.news.naver.com/article/023/0004011490",
+     "articleId": "0004011490"
+    },
+    {
+     "label": "48",
+     "ord": 48,
+     "isEnd": false,
+     "date": "2026-12-09",
+     "page": "A31",
+     "column": null,
+     "title": "[유재덕의 공유주방] [48] 새벽밥 함께한 기억의 온기",
+     "url": "https://n.news.naver.com/article/023/0004014182",
+     "articleId": "0004014182"
+    },
+    {
+     "label": "49",
+     "ord": 49,
+     "isEnd": false,
+     "date": "2026-12-16",
+     "page": "A35",
+     "column": null,
+     "title": "[유재덕의 공유주방] [49] 탐식과 미식의 경계",
+     "url": "https://n.news.naver.com/article/023/0004015555",
+     "articleId": "0004015555"
+    },
+    {
+     "label": "50",
+     "ord": 50,
+     "isEnd": false,
+     "date": "2026-12-23",
+     "page": "A35",
+     "column": null,
+     "title": "[유재덕의 공유주방] [50] 크리스마스에 ‘먹는’ 장작",
+     "url": "https://n.news.naver.com/article/023/0004016958",
+     "articleId": "0004016958"
+    }
+   ],
+   "firstDate": "2026-01-07",
+   "lastDate": "2026-12-23"
+  },
+  {
+   "seriesKey": "020:김창일의갯마을탐구",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "김창일의 갯마을 탐구",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "153",
+     "ord": 153,
+     "isEnd": false,
+     "date": "2026-10-21",
+     "page": "A24",
+     "column": null,
+     "title": "‘부캉이’가 깨운 상어에 대한 오랜 기억[김창일의 갯마을 탐구]〈153〉",
+     "url": "https://n.news.naver.com/article/020/0003756368",
+     "articleId": "0003756368"
+    },
+    {
+     "label": "154",
+     "ord": 154,
+     "isEnd": false,
+     "date": "2026-11-11",
+     "page": "A28",
+     "column": null,
+     "title": "우리 강을 찾는 연어[김창일의 갯마을 탐구]〈154〉",
+     "url": "https://n.news.naver.com/article/020/0003761472",
+     "articleId": "0003761472"
+    },
+    {
+     "label": "156",
+     "ord": 156,
+     "isEnd": false,
+     "date": "2026-12-23",
+     "page": "A28",
+     "column": null,
+     "title": "두 외래 송어의 엇갈린 운명[김창일의 갯마을 탐구]〈156〉",
+     "url": "https://n.news.naver.com/article/020/0003771723",
+     "articleId": "0003771723"
+    }
+   ],
+   "firstDate": "2026-10-21",
+   "lastDate": "2026-12-23"
+  },
+  {
+   "seriesKey": "023:조수빈의말로사람읽기",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "조수빈의 말로 사람 읽기",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "12",
+     "ord": 12,
+     "isEnd": false,
+     "date": "2026-10-28",
+     "page": "A33",
+     "column": null,
+     "title": "[조수빈의 말로 사람 읽기] [12] ‘한미 동맹 70년’이라는 장미 한 송이",
+     "url": "https://n.news.naver.com/article/023/0004006258",
+     "articleId": "0004006258"
+    },
+    {
+     "label": "13",
+     "ord": 13,
+     "isEnd": false,
+     "date": "2026-11-25",
+     "page": "A33",
+     "column": null,
+     "title": "[조수빈의 말로 사람 읽기] [13] “자유는 갚아야 할 빚” 지오다노 창업주의 삶",
+     "url": "https://n.news.naver.com/article/023/0004011488",
+     "articleId": "0004011488"
+    },
+    {
+     "label": "14",
+     "ord": 14,
+     "isEnd": false,
+     "date": "2026-12-23",
+     "page": "A33",
+     "column": null,
+     "title": "[조수빈의 말로 사람 읽기] [14] 학생들의 말, 한 줄도 버릴 수 없었다",
+     "url": "https://n.news.naver.com/article/023/0004016959",
+     "articleId": "0004016959"
+    }
+   ],
+   "firstDate": "2026-10-28",
+   "lastDate": "2026-12-23"
+  },
+  {
    "seriesKey": "020:임용한의전쟁사",
    "press": "020",
    "pressName": "동아일보",
@@ -3085,438 +3640,6 @@
    "lastDate": "2026-12-17"
   },
   {
-   "seriesKey": "020:정덕현의그영화이대사",
-   "press": "020",
-   "pressName": "동아일보",
-   "name": "정덕현의 그 영화 이 대사",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "89",
-     "ord": 89,
-     "isEnd": false,
-     "date": "2026-01-07",
-     "page": "A31",
-     "column": null,
-     "title": "누군가 있다는 것[정덕현의 그 영화 이 대사]〈89〉",
-     "url": "https://n.news.naver.com/article/020/0003687301",
-     "articleId": "0003687301"
-    },
-    {
-     "label": "90",
-     "ord": 90,
-     "isEnd": false,
-     "date": "2026-01-14",
-     "page": "A27",
-     "column": null,
-     "title": "예쁜 고래 한 마리[정덕현의 그 영화 이 대사]〈90〉",
-     "url": "https://n.news.naver.com/article/020/0003689094",
-     "articleId": "0003689094"
-    },
-    {
-     "label": "127",
-     "ord": 127,
-     "isEnd": false,
-     "date": "2026-10-07",
-     "page": "A31",
-     "column": null,
-     "title": "명성보다 소중한 일상[정덕현의 그 영화 이 대사]〈127〉",
-     "url": "https://n.news.naver.com/article/020/0003753147",
-     "articleId": "0003753147"
-    },
-    {
-     "label": "128",
-     "ord": 128,
-     "isEnd": false,
-     "date": "2026-10-14",
-     "page": "A31",
-     "column": null,
-     "title": "실제라 믿고 싶지 않은 풍자극[정덕현의 그 영화 이 대사]〈128〉",
-     "url": "https://n.news.naver.com/article/020/0003754718",
-     "articleId": "0003754718"
-    },
-    {
-     "label": "129",
-     "ord": 129,
-     "isEnd": false,
-     "date": "2026-10-21",
-     "page": "A27",
-     "column": null,
-     "title": "나를 성장시킨 누군가의 등[정덕현의 그 영화 이 대사]〈129〉",
-     "url": "https://n.news.naver.com/article/020/0003756366",
-     "articleId": "0003756366"
-    },
-    {
-     "label": "130",
-     "ord": 130,
-     "isEnd": false,
-     "date": "2026-10-28",
-     "page": "A31",
-     "column": null,
-     "title": "기억, 살아있다는 것[정덕현의 그 영화 이 대사]〈130〉",
-     "url": "https://n.news.naver.com/article/020/0003758116",
-     "articleId": "0003758116"
-    },
-    {
-     "label": "131",
-     "ord": 131,
-     "isEnd": false,
-     "date": "2026-11-04",
-     "page": "A31",
-     "column": null,
-     "title": "이민자와 이방인[정덕현의 그 영화 이 대사]〈131〉",
-     "url": "https://n.news.naver.com/article/020/0003759813",
-     "articleId": "0003759813"
-    },
-    {
-     "label": "132",
-     "ord": 132,
-     "isEnd": false,
-     "date": "2026-11-11",
-     "page": "A31",
-     "column": null,
-     "title": "폭로와 진실[정덕현의 그 영화 이 대사]〈132〉",
-     "url": "https://n.news.naver.com/article/020/0003761469",
-     "articleId": "0003761469"
-    },
-    {
-     "label": "133",
-     "ord": 133,
-     "isEnd": false,
-     "date": "2026-11-18",
-     "page": "A31",
-     "column": null,
-     "title": "마무리는 야생마로[정덕현의 그 영화 이 대사]〈133〉",
-     "url": "https://n.news.naver.com/article/020/0003763185",
-     "articleId": "0003763185"
-    },
-    {
-     "label": "134",
-     "ord": 134,
-     "isEnd": false,
-     "date": "2026-11-25",
-     "page": "A31",
-     "column": null,
-     "title": "생존과 승리[정덕현의 그 영화 이 대사]〈134〉",
-     "url": "https://n.news.naver.com/article/020/0003764854",
-     "articleId": "0003764854"
-    },
-    {
-     "label": "136",
-     "ord": 136,
-     "isEnd": false,
-     "date": "2026-12-09",
-     "page": "A31",
-     "column": null,
-     "title": "악의 평범성[정덕현의 그 영화 이 대사]〈136〉",
-     "url": "https://n.news.naver.com/article/020/0003768281",
-     "articleId": "0003768281"
-    },
-    {
-     "label": "137",
-     "ord": 137,
-     "isEnd": false,
-     "date": "2026-12-16",
-     "page": "A31",
-     "column": null,
-     "title": "보이는 것과 진실 사이[정덕현의 그 영화 이 대사]〈137〉",
-     "url": "https://n.news.naver.com/article/020/0003770036",
-     "articleId": "0003770036"
-    }
-   ],
-   "firstDate": "2026-01-07",
-   "lastDate": "2026-12-16"
-  },
-  {
-   "seriesKey": "023:김도훈의엑스레이",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "김도훈의 엑스레이",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "103",
-     "ord": 103,
-     "isEnd": false,
-     "date": "2026-01-07",
-     "page": "A30",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [103] 정치판 가면 거덜날 사주",
-     "url": "https://n.news.naver.com/article/023/0003951332",
-     "articleId": "0003951332"
-    },
-    {
-     "label": "104",
-     "ord": 104,
-     "isEnd": false,
-     "date": "2026-01-14",
-     "page": "A30",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [104] 새해 결심의 공동묘지",
-     "url": "https://n.news.naver.com/article/023/0003952771",
-     "articleId": "0003952771"
-    },
-    {
-     "label": "141",
-     "ord": 141,
-     "isEnd": false,
-     "date": "2026-10-07",
-     "page": "A30",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [141] 신나는 괴짜",
-     "url": "https://n.news.naver.com/article/023/0004002373",
-     "articleId": "0004002373"
-    },
-    {
-     "label": "142",
-     "ord": 142,
-     "isEnd": false,
-     "date": "2026-10-14",
-     "page": "A30",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [142] 귀여워야 산다",
-     "url": "https://n.news.naver.com/article/023/0004003631",
-     "articleId": "0004003631"
-    },
-    {
-     "label": "143",
-     "ord": 143,
-     "isEnd": false,
-     "date": "2026-10-21",
-     "page": "A30",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [143] 계시 좀 주세요",
-     "url": "https://n.news.naver.com/article/023/0004004938",
-     "articleId": "0004004938"
-    },
-    {
-     "label": "144",
-     "ord": 144,
-     "isEnd": false,
-     "date": "2026-10-28",
-     "page": "A34",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [144] 박물관으로 간 낙관주의",
-     "url": "https://n.news.naver.com/article/023/0004006259",
-     "articleId": "0004006259"
-    },
-    {
-     "label": "145",
-     "ord": 145,
-     "isEnd": false,
-     "date": "2026-11-04",
-     "page": "A30",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [145] 위기의 중년 남자들",
-     "url": "https://n.news.naver.com/article/023/0004007564",
-     "articleId": "0004007564"
-    },
-    {
-     "label": "146",
-     "ord": 146,
-     "isEnd": false,
-     "date": "2026-11-11",
-     "page": "A34",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [146] 남자의 가죽 재킷은 위험하다",
-     "url": "https://n.news.naver.com/article/023/0004008839",
-     "articleId": "0004008839"
-    },
-    {
-     "label": "147",
-     "ord": 147,
-     "isEnd": false,
-     "date": "2026-11-18",
-     "page": "A34",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [147] ‘스마트 어쩌고’가 사람 잡네",
-     "url": "https://n.news.naver.com/article/023/0004010159",
-     "articleId": "0004010159"
-    },
-    {
-     "label": "148",
-     "ord": 148,
-     "isEnd": false,
-     "date": "2026-11-25",
-     "page": "A34",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [148] 돌고 돌아 소크라테스",
-     "url": "https://n.news.naver.com/article/023/0004011489",
-     "articleId": "0004011489"
-    },
-    {
-     "label": "150",
-     "ord": 150,
-     "isEnd": false,
-     "date": "2026-12-09",
-     "page": "A30",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [150] 실패한 자의 자기계발",
-     "url": "https://n.news.naver.com/article/023/0004014181",
-     "articleId": "0004014181"
-    },
-    {
-     "label": "151",
-     "ord": 151,
-     "isEnd": false,
-     "date": "2026-12-16",
-     "page": "A34",
-     "column": null,
-     "title": "[김도훈의 엑스레이] [151] 몰래 우는 남자들",
-     "url": "https://n.news.naver.com/article/023/0004015516",
-     "articleId": "0004015516"
-    }
-   ],
-   "firstDate": "2026-01-07",
-   "lastDate": "2026-12-16"
-  },
-  {
-   "seriesKey": "023:유재덕의공유주방",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "유재덕의 공유주방",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "1",
-     "ord": 1,
-     "isEnd": false,
-     "date": "2026-01-07",
-     "page": "A31",
-     "column": null,
-     "title": "[유재덕의 공유주방] [1] 30년 칼잡이의 깨달음",
-     "url": "https://n.news.naver.com/article/023/0003951333",
-     "articleId": "0003951333"
-    },
-    {
-     "label": "2",
-     "ord": 2,
-     "isEnd": false,
-     "date": "2026-01-14",
-     "page": "A31",
-     "column": null,
-     "title": "[유재덕의 공유주방] [2] 요리는 고통인가, 궁리인가",
-     "url": "https://n.news.naver.com/article/023/0003952772",
-     "articleId": "0003952772"
-    },
-    {
-     "label": "39",
-     "ord": 39,
-     "isEnd": false,
-     "date": "2026-10-07",
-     "page": "A31",
-     "column": null,
-     "title": "[유재덕의 공유주방] [39] 맛의 세계 넓히는 ‘절제’",
-     "url": "https://n.news.naver.com/article/023/0004002414",
-     "articleId": "0004002414"
-    },
-    {
-     "label": "40",
-     "ord": 40,
-     "isEnd": false,
-     "date": "2026-10-14",
-     "page": "A31",
-     "column": null,
-     "title": "[유재덕의 공유주방] [40] 잔소리할 줄 아는 선배",
-     "url": "https://n.news.naver.com/article/023/0004003632",
-     "articleId": "0004003632"
-    },
-    {
-     "label": "41",
-     "ord": 41,
-     "isEnd": false,
-     "date": "2026-10-21",
-     "page": "A31",
-     "column": null,
-     "title": "[유재덕의 공유주방] [41] 넌 ‘불평할 자격’이 없어",
-     "url": "https://n.news.naver.com/article/023/0004004939",
-     "articleId": "0004004939"
-    },
-    {
-     "label": "42",
-     "ord": 42,
-     "isEnd": false,
-     "date": "2026-10-28",
-     "page": "A35",
-     "column": null,
-     "title": "[유재덕의 공유주방] [42] 흘러내린 접시",
-     "url": "https://n.news.naver.com/article/023/0004006261",
-     "articleId": "0004006261"
-    },
-    {
-     "label": "43",
-     "ord": 43,
-     "isEnd": false,
-     "date": "2026-11-04",
-     "page": "A31",
-     "column": null,
-     "title": "[유재덕의 공유주방] [43] 원고지 앞의 견습생",
-     "url": "https://n.news.naver.com/article/023/0004007565",
-     "articleId": "0004007565"
-    },
-    {
-     "label": "44",
-     "ord": 44,
-     "isEnd": false,
-     "date": "2026-11-11",
-     "page": "A35",
-     "column": null,
-     "title": "[유재덕의 공유주방] [44] 기억이 먹는 음식",
-     "url": "https://n.news.naver.com/article/023/0004008840",
-     "articleId": "0004008840"
-    },
-    {
-     "label": "45",
-     "ord": 45,
-     "isEnd": false,
-     "date": "2026-11-18",
-     "page": "A35",
-     "column": null,
-     "title": "[유재덕의 공유주방] [45] 가슴에 넣고 사는 질문",
-     "url": "https://n.news.naver.com/article/023/0004010160",
-     "articleId": "0004010160"
-    },
-    {
-     "label": "46",
-     "ord": 46,
-     "isEnd": false,
-     "date": "2026-11-25",
-     "page": "A35",
-     "column": null,
-     "title": "[유재덕의 공유주방] [46] 神은 ‘과정’ 속에 있다",
-     "url": "https://n.news.naver.com/article/023/0004011490",
-     "articleId": "0004011490"
-    },
-    {
-     "label": "48",
-     "ord": 48,
-     "isEnd": false,
-     "date": "2026-12-09",
-     "page": "A31",
-     "column": null,
-     "title": "[유재덕의 공유주방] [48] 새벽밥 함께한 기억의 온기",
-     "url": "https://n.news.naver.com/article/023/0004014182",
-     "articleId": "0004014182"
-    },
-    {
-     "label": "49",
-     "ord": 49,
-     "isEnd": false,
-     "date": "2026-12-16",
-     "page": "A35",
-     "column": null,
-     "title": "[유재덕의 공유주방] [49] 탐식과 미식의 경계",
-     "url": "https://n.news.naver.com/article/023/0004015555",
-     "articleId": "0004015555"
-    }
-   ],
-   "firstDate": "2026-01-07",
-   "lastDate": "2026-12-16"
-  },
-  {
    "seriesKey": "020:서광원의자연과삶",
    "press": "020",
    "pressName": "동아일보",
@@ -4481,40 +4604,6 @@
    "lastDate": "2026-11-26"
   },
   {
-   "seriesKey": "023:조수빈의말로사람읽기",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "조수빈의 말로 사람 읽기",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "12",
-     "ord": 12,
-     "isEnd": false,
-     "date": "2026-10-28",
-     "page": "A33",
-     "column": null,
-     "title": "[조수빈의 말로 사람 읽기] [12] ‘한미 동맹 70년’이라는 장미 한 송이",
-     "url": "https://n.news.naver.com/article/023/0004006258",
-     "articleId": "0004006258"
-    },
-    {
-     "label": "13",
-     "ord": 13,
-     "isEnd": false,
-     "date": "2026-11-25",
-     "page": "A33",
-     "column": null,
-     "title": "[조수빈의 말로 사람 읽기] [13] “자유는 갚아야 할 빚” 지오다노 창업주의 삶",
-     "url": "https://n.news.naver.com/article/023/0004011488",
-     "articleId": "0004011488"
-    }
-   ],
-   "firstDate": "2026-10-28",
-   "lastDate": "2026-11-25"
-  },
-  {
    "seriesKey": "025:2026대학평가",
    "press": "025",
    "pressName": "중앙일보",
@@ -4760,40 +4849,6 @@
    ],
    "firstDate": "2026-11-12",
    "lastDate": "2026-11-12"
-  },
-  {
-   "seriesKey": "020:김창일의갯마을탐구",
-   "press": "020",
-   "pressName": "동아일보",
-   "name": "김창일의 갯마을 탐구",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "153",
-     "ord": 153,
-     "isEnd": false,
-     "date": "2026-10-21",
-     "page": "A24",
-     "column": null,
-     "title": "‘부캉이’가 깨운 상어에 대한 오랜 기억[김창일의 갯마을 탐구]〈153〉",
-     "url": "https://n.news.naver.com/article/020/0003756368",
-     "articleId": "0003756368"
-    },
-    {
-     "label": "154",
-     "ord": 154,
-     "isEnd": false,
-     "date": "2026-11-11",
-     "page": "A28",
-     "column": null,
-     "title": "우리 강을 찾는 연어[김창일의 갯마을 탐구]〈154〉",
-     "url": "https://n.news.naver.com/article/020/0003761472",
-     "articleId": "0003761472"
-    }
-   ],
-   "firstDate": "2026-10-21",
-   "lastDate": "2026-11-11"
   },
   {
    "seriesKey": "023:신문속작은창문",
