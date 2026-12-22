@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "collectedAt": "2026-12-22T02:03:01",
+ "collectedAt": "2026-12-22T02:27:01",
  "articles": [
   {
    "press": "009",
@@ -17,8 +17,8 @@
    "articleId": "0005780920",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1383,7 +1383,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[매경 선정 국내 10대 뉴스] 검찰청 78년 만에 폐지 … 중동 전쟁에 세계 경제 쇼크",
+   "title": "[매경 선정 국제 10대 뉴스] 검찰청 78년 만에 폐지 … 중동 전쟁에 세계 경제 쇼크",
    "url": "https://n.news.naver.com/article/009/0005780820",
    "articleId": "0005780820",
    "seriesKey": null,
@@ -4135,7 +4135,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "철근 2개를 1개로…GTX 삼성역, 기둥 주철근 절반 178t 누락",
+   "title": "철근 2개를 1개로… GTX 삼성역 도면-시공 부실",
    "url": "https://n.news.naver.com/article/020/0003771504",
    "articleId": "0003771504",
    "seriesKey": null,
@@ -4433,7 +4433,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/22/3771506.jpg?type=nf264_176",
    "column": null,
-   "title": "AI 커닝 ‘함정문제’에 기말고사 120명 부정행위 딱 걸렸다",
+   "title": "AI 커닝 ‘함정문제’에 기말고사 120명 덜미",
    "url": "https://n.news.naver.com/article/020/0003771506",
    "articleId": "0003771506",
    "seriesKey": null,
@@ -6248,11 +6248,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/22/4016798.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/22/4016801.jpg?type=nf264_176",
    "column": null,
-   "title": "최민희 당원권 2년 정지에… 정청래 “그럼 金은 20년”",
-   "url": "https://n.news.naver.com/article/023/0004016798",
-   "articleId": "0004016798",
+   "title": "“불 났는데 물 가릴땐가”… 국힘 이번엔 ‘흙탕물’ 싸움",
+   "url": "https://n.news.naver.com/article/023/0004016801",
+   "articleId": "0004016801",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6266,9 +6266,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“불 났는데 물 가릴땐가”… 국힘 이번엔 ‘흙탕물’ 싸움",
-   "url": "https://n.news.naver.com/article/023/0004016801",
-   "articleId": "0004016801",
+   "title": "최민희 당원권 2년 정지에… 정청래 “그럼 金은 20년”",
+   "url": "https://n.news.naver.com/article/023/0004016798",
+   "articleId": "0004016798",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7192,11 +7192,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/22/4016746.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/22/4016748.jpg?type=nf264_176",
    "column": null,
-   "title": "코오롱 이웅열 장남 이규호 회장 선임… 4세 경영 돌입",
-   "url": "https://n.news.naver.com/article/023/0004016746",
-   "articleId": "0004016746",
+   "title": "“2주면 설치”… 컨테이너형 데이터센터 뜬다",
+   "url": "https://n.news.naver.com/article/023/0004016748",
+   "articleId": "0004016748",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7210,9 +7210,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "구광모 “AI 시대는 꼭 잡아야 할 기회… 손잡고, 먼저 부딪히고, 빨리 변하자”",
-   "url": "https://n.news.naver.com/article/023/0004016747",
-   "articleId": "0004016747",
+   "title": "코오롱 이웅열 장남 이규호 회장 선임… 4세 경영 돌입",
+   "url": "https://n.news.naver.com/article/023/0004016746",
+   "articleId": "0004016746",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7226,9 +7226,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“2주면 설치”… 컨테이너형 데이터센터 뜬다",
-   "url": "https://n.news.naver.com/article/023/0004016748",
-   "articleId": "0004016748",
+   "title": "구광모 “AI 시대는 꼭 잡아야 할 기회… 손잡고, 먼저 부딪히고, 빨리 변하자”",
+   "url": "https://n.news.naver.com/article/023/0004016747",
+   "articleId": "0004016747",
    "seriesKey": null,
    "seriesType": null
   },
@@ -8620,8 +8620,8 @@
    "articleId": "0002837929",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
