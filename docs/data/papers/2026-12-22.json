@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "collectedAt": "2026-12-22T02:51:27",
+ "collectedAt": "2026-12-22T03:21:01",
  "articles": [
   {
    "press": "009",
@@ -1987,7 +1987,8 @@
      "title": "AI 반도체 특수…韓, 올해 경제성적표 세계 2위",
      "url": "https://n.news.naver.com/article/015/0005368161"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
