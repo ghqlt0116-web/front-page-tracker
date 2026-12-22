@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "collectedAt": "2026-12-22T01:46:16",
+ "collectedAt": "2026-12-22T02:03:01",
  "articles": [
   {
    "press": "009",
@@ -16,7 +16,9 @@
    "url": "https://n.news.naver.com/article/009/0005780920",
    "articleId": "0005780920",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "009",
@@ -33,7 +35,8 @@
    "articleId": "0005780921",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -50,7 +53,6 @@
    "articleId": "0005780922",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005780912",
@@ -70,7 +72,8 @@
      "title": "내년 1분기 전기료 동결…한전 재무 부담 더 커져",
      "url": "https://n.news.naver.com/article/009/0005780887"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -87,8 +90,8 @@
    "articleId": "0005780923",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1897,8 +1900,8 @@
    "articleId": "0005368167",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1922,7 +1925,8 @@
      "title": "[단독] \"메모리 수요 여전히 강하다\"…삼성, AI 불확실성에도 HBM 증산",
      "url": "https://n.news.naver.com/article/015/0005368179"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1939,7 +1943,6 @@
    "articleId": "0005368166",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005368184",
@@ -1947,7 +1950,8 @@
      "title": "12월 수출 789억달러로 역대 최대",
      "url": "https://n.news.naver.com/article/015/0005368184"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2000,7 +2004,6 @@
    "articleId": "0005368221",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005368220",
@@ -2008,7 +2011,8 @@
      "title": "장기투자 배당소득 분리과세 확대하나",
      "url": "https://n.news.naver.com/article/015/0005368220"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4105,7 +4109,6 @@
    "articleId": "0003771524",
    "seriesKey": "020:히어로콘텐츠잠식2",
    "seriesType": "기획",
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003771507",
@@ -4119,7 +4122,8 @@
      "title": "SNS의 좀비 알고리즘, 지워도 또… “안전 기능은 연극이었다”[히어로콘텐츠/잠식②-下]",
      "url": "https://n.news.naver.com/article/020/0003771514"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4136,7 +4140,6 @@
    "articleId": "0003771504",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003771426",
@@ -4144,7 +4147,8 @@
      "title": "[사설]GTX 삼성역 철근 누락… 모르고 완공했으면 어쩔 뻔했나",
      "url": "https://n.news.naver.com/article/020/0003771426"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4161,8 +4165,8 @@
    "articleId": "0003771503",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4179,7 +4183,6 @@
    "articleId": "0003771502",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003771427",
@@ -4193,7 +4196,8 @@
      "title": "규제 피하려… 수도권 ‘미니 데이터센터’ 신청 급증",
      "url": "https://n.news.naver.com/article/020/0003771510"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6073,7 +6077,8 @@
      "title": "[사설] 계엄 때 親尹과 ‘판박이’ 빼닮은 민주당 요즘 모습",
      "url": "https://n.news.naver.com/article/023/0004016716"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6090,8 +6095,8 @@
    "articleId": "0004016807",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6108,7 +6113,6 @@
    "articleId": "0004016809",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004016797",
@@ -6116,7 +6120,8 @@
      "title": "“대법원장 권한대행, 전원합의체 심리 진행 가능”",
      "url": "https://n.news.naver.com/article/023/0004016797"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6133,7 +6138,6 @@
    "articleId": "0004016808",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004016805",
@@ -6153,7 +6157,8 @@
      "title": "구광모 “AI 시대는 꼭 잡아야 할 기회… 손잡고, 먼저 부딪히고, 빨리 변하자”",
      "url": "https://n.news.naver.com/article/023/0004016747"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -7434,8 +7439,8 @@
    "articleId": "0003574264",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7452,7 +7457,6 @@
    "articleId": "0003574266",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003574300",
@@ -7460,7 +7464,8 @@
      "title": "‘李 후배’ 중앙대생들 “탄핵 규탄”…전국 대학 ‘수퍼위크’ 됐다",
      "url": "https://n.news.naver.com/article/025/0003574300"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7477,8 +7482,8 @@
    "articleId": "0003574272",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8614,7 +8619,9 @@
    "url": "https://n.news.naver.com/article/028/0002837929",
    "articleId": "0002837929",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "028",
@@ -8631,8 +8638,8 @@
    "articleId": "0002837914",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8649,7 +8656,6 @@
    "articleId": "0002837879",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002837783",
@@ -8657,7 +8663,8 @@
      "title": "서울시, 마곡·방배 등 ‘미리내집’ 역대 최대 모집…내년 1월4일부터 청약",
      "url": "https://n.news.naver.com/article/028/0002837783"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8674,8 +8681,8 @@
    "articleId": "0002837921",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9652,8 +9659,8 @@
    "articleId": "0003490410",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9670,7 +9677,6 @@
    "articleId": "0003490412",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003490397",
@@ -9684,7 +9690,8 @@
      "title": "조희대 탄핵 국면에 ‘윤석열·박근혜 파면 불복’ 끼워넣는 국힘",
      "url": "https://n.news.naver.com/article/032/0003490398"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9701,7 +9708,8 @@
    "articleId": "0003490411",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9718,7 +9726,6 @@
    "articleId": "0003490409",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003490321",
@@ -9726,7 +9733,8 @@
      "title": "[사설]윤곽 드러낸 선택적 모병제, 군 구조개혁에도 박차 가해야",
      "url": "https://n.news.naver.com/article/032/0003490321"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
