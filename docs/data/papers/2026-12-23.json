@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "collectedAt": "2026-12-22T23:56:20",
+ "collectedAt": "2026-12-23T00:20:21",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005781474",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005781388",
@@ -25,7 +24,8 @@
      "title": "50조 투입해 민생살리기, 청년 일자리 증가가 관건 [사설]",
      "url": "https://n.news.naver.com/article/009/0005781388"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -49,7 +49,8 @@
      "title": "들불처럼 번지는 탄핵 규탄 … 시민도 국회로",
      "url": "https://n.news.naver.com/article/009/0005781449"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -4354,7 +4355,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/23/3771859.jpg?type=nf600_340",
    "column": null,
-   "title": "공공근로 150만개중 130만개 노인 “29만원 ‘세금 일자리’만 늘어”",
+   "title": "돈 풀어 양극화 해소… ‘3대 민생’ 50조 투입",
    "url": "https://n.news.naver.com/article/020/0003771859",
    "articleId": "0003771859",
    "seriesKey": null,
