@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "collectedAt": "2026-12-23T00:20:21",
+ "collectedAt": "2026-12-23T00:48:14",
  "articles": [
   {
    "press": "009",
@@ -67,7 +67,8 @@
    "articleId": "0005781481",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -108,7 +109,8 @@
    "articleId": "0005781473",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2141,7 +2143,8 @@
    "articleId": "0005368628",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2165,7 +2168,8 @@
      "title": "환자가 의식 있을때 스스로 연명의료 중단 결정",
      "url": "https://n.news.naver.com/article/015/0005368721"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2189,7 +2193,8 @@
      "title": "월소득 1299만원도 공공임대 입주…중산층에 문턱 낮춘다",
      "url": "https://n.news.naver.com/article/015/0005368636"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2206,7 +2211,8 @@
    "articleId": "0005368664",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2247,7 +2253,8 @@
      "title": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
      "url": "https://n.news.naver.com/article/015/0005368690"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2352,12 +2359,12 @@
    "page": "A4",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/22/5368670.jpg?type=nf264_176",
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
-   "title": "노인일자리 130만개로 늘린다…청년구직수당은 월 65만원 지급",
-   "url": "https://n.news.naver.com/article/015/0005368670",
-   "articleId": "0005368670",
+   "title": "저신용자 '月 1만원 갚는 대출' 나온다",
+   "url": "https://n.news.naver.com/article/015/0005368677",
+   "articleId": "0005368677",
    "seriesKey": null,
    "seriesType": null
   },
@@ -2387,9 +2394,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "저신용자 '月 1만원 갚는 대출' 나온다",
-   "url": "https://n.news.naver.com/article/015/0005368677",
-   "articleId": "0005368677",
+   "title": "노인일자리 130만개로 늘린다…청년구직수당은 월 65만원 지급",
+   "url": "https://n.news.naver.com/article/015/0005368670",
+   "articleId": "0005368670",
    "seriesKey": null,
    "seriesType": null
   },
@@ -2400,22 +2407,6 @@
    "page": "A5",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/22/5368674.jpg?type=nf264_176",
-   "column": null,
-   "title": "반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수",
-   "url": "https://n.news.naver.com/article/015/0005368674",
-   "articleId": "0005368674",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "015",
-   "pressName": "한국경제",
-   "date": "2026-12-23",
-   "page": "A5",
-   "pageOrder": 2,
-   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -2430,7 +2421,7 @@
    "pressName": "한국경제",
    "date": "2026-12-23",
    "page": "A5",
-   "pageOrder": 3,
+   "pageOrder": 2,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -2438,6 +2429,22 @@
    "title": "새 성장축 서비스업, R&D 稅혜택 늘린다",
    "url": "https://n.news.naver.com/article/015/0005368679",
    "articleId": "0005368679",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-23",
+   "page": "A5",
+   "pageOrder": 3,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수",
+   "url": "https://n.news.naver.com/article/015/0005368674",
+   "articleId": "0005368674",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4391,7 +4398,8 @@
      "title": "[사설]“연합 作計 방어 중심 수정”… 韓美동맹 ‘거대한 변화’ 준비됐나",
      "url": "https://n.news.naver.com/article/020/0003771735"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4421,7 +4429,8 @@
      "title": "11살 두 학생 뇌 관찰하니… 숏폼 많이 본 아이 뇌 반응속도 느려[히어로콘텐츠/잠식➂-下]",
      "url": "https://n.news.naver.com/article/020/0003771882"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4438,7 +4447,8 @@
    "articleId": "0003771863",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6974,7 +6984,8 @@
      "title": "與가 47분 만에 통과시킨 탄핵, 학생들은 6시간 토론 끝에 ‘규탄’",
      "url": "https://n.news.naver.com/article/023/0004017023"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -7021,7 +7032,8 @@
    "articleId": "0004017029",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -8071,7 +8083,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/23/4016982.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/23/4017033.jpg?type=nf264_176",
+   "column": null,
+   "title": "[단독] 에이닷올 -31%, 이음큐브 -75% ‘모두의 AI’ 이용자 수 큰 폭 감소",
+   "url": "https://n.news.naver.com/article/023/0004017033",
+   "articleId": "0004017033",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-23",
+   "page": "B4",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "‘개당 3원’ 약 캡슐로 작년 매출 2314억원",
    "url": "https://n.news.naver.com/article/023/0004016982",
@@ -8084,7 +8112,7 @@
    "pressName": "조선일보",
    "date": "2026-12-23",
    "page": "B4",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -8100,7 +8128,7 @@
    "pressName": "조선일보",
    "date": "2026-12-23",
    "page": "B4",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -8116,7 +8144,7 @@
    "pressName": "조선일보",
    "date": "2026-12-23",
    "page": "B4",
-   "pageOrder": 4,
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -8124,22 +8152,6 @@
    "title": "앤스로픽 ‘클로드 오퍼스 5.6’… 성능 높이고 가격 유지",
    "url": "https://n.news.naver.com/article/023/0004016983",
    "articleId": "0004016983",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-23",
-   "page": "B4",
-   "pageOrder": 5,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "[단독] 에이닷올 -31%, 이음큐브 -75% ‘모두의 AI’ 이용자 수 큰 폭 감소",
-   "url": "https://n.news.naver.com/article/023/0004017033",
-   "articleId": "0004017033",
    "seriesKey": null,
    "seriesType": null
   },
@@ -8230,7 +8242,8 @@
      "title": "탄핵 규탄한 서울대, 86세대 비판하며 86 상징곡 불렀다",
      "url": "https://n.news.naver.com/article/025/0003574551"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -9370,7 +9383,8 @@
      "title": "‘성장→민생’, 경제정책 무게추 옮긴다…“국민 삶 나아졌나 돌아봐야”",
      "url": "https://n.news.naver.com/article/028/0002838038"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9394,7 +9408,8 @@
      "title": "대입 정시 원서접수 수험번호, 무작위 부여…서버도 추가 증설",
      "url": "https://n.news.naver.com/article/028/0002837982"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9418,7 +9433,8 @@
      "title": "“대학 담장 너머 거리로”…서울대·서강대 등 총궐기 앞 총회 잇달아 개의",
      "url": "https://n.news.naver.com/article/028/0002838114"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9435,7 +9451,8 @@
    "articleId": "0002838124",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -10348,7 +10365,8 @@
    "articleId": "0003490669",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10384,7 +10402,8 @@
      "title": "평년보다 포근…수도권 미세먼지 ‘나쁨’[2026년 12월 23일 날씨]",
      "url": "https://n.news.naver.com/article/032/0003490651"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10414,7 +10433,8 @@
      "title": "울릉도 겨울 뱃길, 또 끊겼는데…정부는 또 소형 대체선만 투입",
      "url": "https://n.news.naver.com/article/032/0003490644"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10438,7 +10458,8 @@
      "title": "‘지역·응급의료 공로’ 안종화 교수, 복지부 장관 표창",
      "url": "https://n.news.naver.com/article/032/0003490608"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10527,8 +10548,8 @@
    "page": "A4",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": false,
-   "thumb": null,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/22/3490664.jpg?type=nf264_176",
    "column": null,
    "title": "‘전례 드문’ 효력정지 가처분·재판관 기피…헌재 선택은",
    "url": "https://n.news.naver.com/article/032/0003490664",
@@ -10636,9 +10657,41 @@
    "press": "032",
    "pressName": "경향신문",
    "date": "2026-12-23",
+   "page": "A8",
+   "pageOrder": 1,
+   "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/23/3490687.jpg?type=nf264_176",
+   "column": null,
+   "title": "10명 중 7명, 53세 ‘중도 퇴사’ 60세 정년도 ‘사각지대’···정년제 시행 업체 23% 뿐 [‘정년 65세 시대’의 과제②]",
+   "url": "https://n.news.naver.com/article/032/0003490687",
+   "articleId": "0003490687",
+   "seriesKey": "032:정년65세시대의과제2",
+   "seriesType": "기획"
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-23",
    "page": "A10",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/23/3490689.jpg?type=nf264_176",
+   "column": null,
+   "title": "‘짠물’에 섬진강 재첩 위협···호남 반도체 물 공급에 세계유산 위기[현장]",
+   "url": "https://n.news.naver.com/article/032/0003490689",
+   "articleId": "0003490689",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-23",
+   "page": "A10",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -10653,7 +10706,7 @@
    "pressName": "경향신문",
    "date": "2026-12-23",
    "page": "A10",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10669,7 +10722,7 @@
    "pressName": "경향신문",
    "date": "2026-12-23",
    "page": "A10",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10677,6 +10730,22 @@
    "title": "줄줄이…국내 송환된 ‘초국가범죄’ 피의자 46명[포토뉴스]",
    "url": "https://n.news.naver.com/article/032/0003490656",
    "articleId": "0003490656",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-23",
+   "page": "A10",
+   "pageOrder": 5,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "[단독]상급종합병원 심사 한창인데…복지부 차관 자녀 결혼식에 병원장 참석·화환 부적절 논란",
+   "url": "https://n.news.naver.com/article/032/0003490686",
+   "articleId": "0003490686",
    "seriesKey": null,
    "seriesType": null
   },
@@ -10880,7 +10949,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/22/3490633.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/23/3490691.jpg?type=nf264_176",
+   "column": null,
+   "title": "임신한 열일곱, 아이 아빠인 담임은 사라졌다…그런데 이 영화, 뜻밖에 유쾌하다",
+   "url": "https://n.news.naver.com/article/032/0003490691",
+   "articleId": "0003490691",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-23",
+   "page": "A16",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "왕비는 갔어도 ‘마리 앙투아네트 스타일’은 영원하다",
    "url": "https://n.news.naver.com/article/032/0003490633",
@@ -10893,7 +10978,7 @@
    "pressName": "경향신문",
    "date": "2026-12-23",
    "page": "A16",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10909,7 +10994,7 @@
    "pressName": "경향신문",
    "date": "2026-12-23",
    "page": "A16",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -11168,7 +11253,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/22/3490616.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/23/3490693.jpg?type=nf264_176",
+   "column": null,
+   "title": "건설업 9명 고용할 때 반도체 업계는 1.5명 채용···반도체가 성장 이끌어도 일자리는 늘지 않는 이유[경제밥도둑]",
+   "url": "https://n.news.naver.com/article/032/0003490693",
+   "articleId": "0003490693",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-23",
+   "page": "A21",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "자가점유율이 가린 주거 위기, 스페인의 교훈[정준호의 부동산과 사회경제]",
    "url": "https://n.news.naver.com/article/032/0003490616",

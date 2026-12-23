@@ -556,6 +556,29 @@
    "lastDate": "2026-12-23"
   },
   {
+   "seriesKey": "032:정년65세시대의과제2",
+   "press": "032",
+   "pressName": "경향신문",
+   "name": "‘정년 65세 시대’의 과제②",
+   "seriesType": "기획",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "②",
+     "ord": 2,
+     "isEnd": false,
+     "date": "2026-12-23",
+     "page": "A8",
+     "column": null,
+     "title": "10명 중 7명, 53세 ‘중도 퇴사’ 60세 정년도 ‘사각지대’···정년제 시행 업체 23% 뿐 [‘정년 65세 시대’의 과제②]",
+     "url": "https://n.news.naver.com/article/032/0003490687",
+     "articleId": "0003490687"
+    }
+   ],
+   "firstDate": "2026-12-23",
+   "lastDate": "2026-12-23"
+  },
+  {
    "seriesKey": "020:임용한의전쟁사",
    "press": "020",
    "pressName": "동아일보",
