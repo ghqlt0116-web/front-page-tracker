@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "collectedAt": "2026-12-23T23:50:06",
+ "collectedAt": "2026-12-24T00:10:07",
  "articles": [
   {
    "press": "009",
@@ -34,7 +34,6 @@
    "articleId": "0005782012",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005781943",
@@ -48,7 +47,8 @@
      "title": "BNK부산은행, '2조 특별대출'로 지역기업 육성 … 조선·AI·로봇 생태계 마중물",
      "url": "https://n.news.naver.com/article/009/0005781857"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -65,7 +65,8 @@
    "articleId": "0005782011",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -89,7 +90,8 @@
      "title": "산은·수은은 서울, 한은은 세종 … 기준 알 수 없는 공공기관 이전 [사설]",
      "url": "https://n.news.naver.com/article/009/0005781915"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1965,7 +1967,8 @@
      "title": "지방中企 직원이면 청년적금 추가 지원",
      "url": "https://n.news.naver.com/article/015/0005369099"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1981,7 +1984,22 @@
    "url": "https://n.news.naver.com/article/015/0005369103",
    "articleId": "0005369103",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0005369102",
+     "page": "A27",
+     "title": "기각 사유 안밝히고 재판 끝내는 대법 관행에 '제동'",
+     "url": "https://n.news.naver.com/article/015/0005369102"
+    },
+    {
+     "articleId": "0005369152",
+     "page": "A27",
+     "title": "헌재 \"참고인에게도 압수수색 영장 사본 줘야\"",
+     "url": "https://n.news.naver.com/article/015/0005369152"
+    }
+   ]
   },
   {
    "press": "015",
@@ -1998,7 +2016,8 @@
    "articleId": "0005369105",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2015,8 +2034,8 @@
    "articleId": "0005369107",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2033,7 +2052,6 @@
    "articleId": "0005369253",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005369154",
@@ -2041,7 +2059,8 @@
      "title": "전국 대학생 '탄핵 규탄' 목소리, 여의도 집어삼켰다",
      "url": "https://n.news.naver.com/article/015/0005369154"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4055,7 +4074,8 @@
      "title": "가면 뒤 얼굴, 어느 것이 참이고 거짓일까",
      "url": "https://n.news.naver.com/article/020/0003772227"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4072,7 +4092,6 @@
    "articleId": "0003772201",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003772223",
@@ -4092,7 +4111,8 @@
      "title": "“경제수도 육성” 산은-금감원 서울 남고 한은 이전… 기준 논란",
      "url": "https://n.news.naver.com/article/020/0003772224"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4108,7 +4128,22 @@
    "url": "https://n.news.naver.com/article/020/0003772202",
    "articleId": "0003772202",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003772085",
+     "page": "A31",
+     "title": "[사설]재판소원 첫 인용… 헌재에서 뒤집힌 대법 판결",
+     "url": "https://n.news.naver.com/article/020/0003772085"
+    },
+    {
+     "articleId": "0003772222",
+     "page": "A12",
+     "title": "헌재, ‘대법관 재제청 요구 무효’ 국힘 권한쟁의 각하",
+     "url": "https://n.news.naver.com/article/020/0003772222"
+    }
+   ]
   },
   {
    "press": "020",
@@ -5448,7 +5483,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/23/3772083.jpg?type=nf264_176",
    "column": null,
-   "title": "[횡설수설/이진영]알고리즘서 벗어날 자유를",
+   "title": "알고리즘서 벗어날 자유를[횡설수설/이진영]",
    "url": "https://n.news.naver.com/article/020/0003772083",
    "articleId": "0003772083",
    "seriesKey": null,
@@ -6621,7 +6656,6 @@
    "articleId": "0004017290",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004017284",
@@ -6629,7 +6663,8 @@
      "title": "9조 들인 지방 혁신도시 ‘참담한 성적표’… 수도권 인구분산·지역산업 육성 다 놓쳐",
      "url": "https://n.news.naver.com/article/023/0004017284"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6646,8 +6681,8 @@
    "articleId": "0004017291",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6849,11 +6884,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/24/4017276.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/24/4017297.jpg?type=nf264_176",
    "column": null,
-   "title": "국회, ‘李 선거법 파기환송’ 관련 전현직 법관 15명 ‘曺탄핵’ 증인 신청",
-   "url": "https://n.news.naver.com/article/023/0004017276",
-   "articleId": "0004017276",
+   "title": "[단독] 서울대, 내년 상반기 중 반도체 계약학과 신설 결정",
+   "url": "https://n.news.naver.com/article/023/0004017297",
+   "articleId": "0004017297",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6867,9 +6902,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "1년새 자격시험 6차례 합격점… 알고보니 ‘AI 안경’",
-   "url": "https://n.news.naver.com/article/023/0004017274",
-   "articleId": "0004017274",
+   "title": "국회, ‘李 선거법 파기환송’ 관련 전현직 법관 15명 ‘曺탄핵’ 증인 신청",
+   "url": "https://n.news.naver.com/article/023/0004017276",
+   "articleId": "0004017276",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6883,9 +6918,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[단독] 서울대, 내년 상반기 중 반도체 계약학과 신설 결정",
-   "url": "https://n.news.naver.com/article/023/0004017297",
-   "articleId": "0004017297",
+   "title": "1년새 자격시험 6차례 합격점… 알고보니 ‘AI 안경’",
+   "url": "https://n.news.naver.com/article/023/0004017274",
+   "articleId": "0004017274",
    "seriesKey": null,
    "seriesType": null
   },
@@ -8056,7 +8091,6 @@
    "articleId": "0003574881",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003574859",
@@ -8064,7 +8098,8 @@
      "title": "[사설] 한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
      "url": "https://n.news.naver.com/article/025/0003574859"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8080,7 +8115,9 @@
    "url": "https://n.news.naver.com/article/025/0003574862",
    "articleId": "0003574862",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "025",
@@ -8096,7 +8133,9 @@
    "url": "https://n.news.naver.com/article/025/0003574861",
    "articleId": "0003574861",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "025",
@@ -9248,7 +9287,28 @@
    "url": "https://n.news.naver.com/article/028/0002838319",
    "articleId": "0002838319",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0002838313",
+     "page": "2",
+     "title": "‘내란 규탄’ 울렸던 국회 앞에서 ‘탄핵 규탄’…착잡한 민주당",
+     "url": "https://n.news.naver.com/article/028/0002838313"
+    },
+    {
+     "articleId": "0002838320",
+     "page": "3",
+     "title": "국회 앞 청년이 전한 민주주의…“대화·타협 회복하고 숙의를”",
+     "url": "https://n.news.naver.com/article/028/0002838320"
+    },
+    {
+     "articleId": "0002838275",
+     "page": "4",
+     "title": "조희대 탄핵 뒤 서울고법 판사 첫 사직…정기 인사 앞두고 법관 이탈 조짐",
+     "url": "https://n.news.naver.com/article/028/0002838275"
+    }
+   ]
   },
   {
    "press": "028",
@@ -9284,7 +9344,8 @@
      "title": "한은 “금리 인상 3년 차에 집값 하락 효과 극대화”",
      "url": "https://n.news.naver.com/article/028/0002838163"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9314,7 +9375,8 @@
      "title": "헌재 첫 확정판결 취소…대법, 구체적 재판재개 절차·기준 마련 나서",
      "url": "https://n.news.naver.com/article/028/0002838303"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9356,7 +9418,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/23/2838317.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/23/2838320.jpg?type=nf264_176",
+   "column": null,
+   "title": "국회 앞 청년이 전한 민주주의…“대화·타협 회복하고 숙의를”",
+   "url": "https://n.news.naver.com/article/028/0002838320",
+   "articleId": "0002838320",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "028",
+   "pressName": "한겨레",
+   "date": "2026-12-24",
+   "page": "3",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "“야유 말고 끝까지 듣자” 찬성 90% 넘어도 9시간 토론…대학가 ‘숙의 문화’",
    "url": "https://n.news.naver.com/article/028/0002838317",
@@ -9369,7 +9447,7 @@
    "pressName": "한겨레",
    "date": "2026-12-24",
    "page": "3",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -9384,31 +9462,15 @@
    "press": "028",
    "pressName": "한겨레",
    "date": "2026-12-24",
-   "page": "3",
-   "pageOrder": 3,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "국회 앞 청년이 전한 민주주의…“대화·타협 회복하고 숙의를”",
-   "url": "https://n.news.naver.com/article/028/0002838320",
-   "articleId": "0002838320",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "028",
-   "pressName": "한겨레",
-   "date": "2026-12-24",
    "page": "4",
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/23/2838275.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/23/2838277.jpg?type=nf264_176",
    "column": null,
-   "title": "조희대 탄핵 뒤 서울고법 판사 첫 사직…정기 인사 앞두고 법관 이탈 조짐",
-   "url": "https://n.news.naver.com/article/028/0002838275",
-   "articleId": "0002838275",
+   "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기",
+   "url": "https://n.news.naver.com/article/028/0002838277",
+   "articleId": "0002838277",
    "seriesKey": null,
    "seriesType": null
   },
@@ -9422,9 +9484,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기",
-   "url": "https://n.news.naver.com/article/028/0002838277",
-   "articleId": "0002838277",
+   "title": "조희대 탄핵 뒤 서울고법 판사 첫 사직…정기 인사 앞두고 법관 이탈 조짐",
+   "url": "https://n.news.naver.com/article/028/0002838275",
+   "articleId": "0002838275",
    "seriesKey": null,
    "seriesType": null
   },
@@ -10243,8 +10305,8 @@
    "articleId": "0003490967",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10261,7 +10323,6 @@
    "articleId": "0003490965",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003490954",
@@ -10275,7 +10336,8 @@
      "title": "[사설]공공기관 2차 이전, 지역 성장 생태계 조성이 관건",
      "url": "https://n.news.naver.com/article/032/0003490876"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10292,8 +10354,8 @@
    "articleId": "0003490966",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
