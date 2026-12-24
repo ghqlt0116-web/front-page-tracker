@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "collectedAt": "2026-12-24T00:10:07",
+ "collectedAt": "2026-12-24T00:55:55",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,8 @@
    "articleId": "0005782075",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1985,7 +1986,6 @@
    "articleId": "0005369103",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005369102",
@@ -1999,7 +1999,8 @@
      "title": "헌재 \"참고인에게도 압수수색 영장 사본 줘야\"",
      "url": "https://n.news.naver.com/article/015/0005369152"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2918,11 +2919,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/23/5369060.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/23/5369055.jpg?type=nf264_176",
    "column": null,
-   "title": "[포토] ‘코리아그랜드세일’ 개막",
-   "url": "https://n.news.naver.com/article/015/0005369060",
-   "articleId": "0005369060",
+   "title": "수출 날개 단 미용의료 기업 M&A 활기",
+   "url": "https://n.news.naver.com/article/015/0005369055",
+   "articleId": "0005369055",
    "seriesKey": null,
    "seriesType": null
   },
@@ -2936,9 +2937,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "\"올영서 갈아타라\"…무신사의 도발",
-   "url": "https://n.news.naver.com/article/015/0005369057",
-   "articleId": "0005369057",
+   "title": "[포토] ‘코리아그랜드세일’ 개막",
+   "url": "https://n.news.naver.com/article/015/0005369060",
+   "articleId": "0005369060",
    "seriesKey": null,
    "seriesType": null
   },
@@ -2952,9 +2953,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "수출 날개 단 미용의료 기업 M&A 활기",
-   "url": "https://n.news.naver.com/article/015/0005369055",
-   "articleId": "0005369055",
+   "title": "\"올영서 갈아타라\"…무신사의 도발",
+   "url": "https://n.news.naver.com/article/015/0005369057",
+   "articleId": "0005369057",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4129,7 +4130,6 @@
    "articleId": "0003772202",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003772085",
@@ -4143,7 +4143,8 @@
      "title": "헌재, ‘대법관 재제청 요구 무효’ 국힘 권한쟁의 각하",
      "url": "https://n.news.naver.com/article/020/0003772222"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -8116,8 +8117,8 @@
    "articleId": "0003574862",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8134,8 +8135,8 @@
    "articleId": "0003574861",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -9288,7 +9289,6 @@
    "articleId": "0002838319",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002838313",
@@ -9308,7 +9308,8 @@
      "title": "조희대 탄핵 뒤 서울고법 판사 첫 사직…정기 인사 앞두고 법관 이탈 조짐",
      "url": "https://n.news.naver.com/article/028/0002838275"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -10365,7 +10366,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/23/3490963.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/24/3490984.jpg?type=nf264_176",
+   "column": null,
+   "title": "응원봉으로 탄생한 정권, 대학가 집회로 ‘흔들’…침묵 길어지는 청와대",
+   "url": "https://n.news.naver.com/article/032/0003490984",
+   "articleId": "0003490984",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-24",
+   "page": "A2",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "민주화 주도한 민주당 ‘시위 대상’으로…당 지도부 ‘설명하면 된다’식 입장 여전",
    "url": "https://n.news.naver.com/article/032/0003490963",
@@ -10378,7 +10395,7 @@
    "pressName": "경향신문",
    "date": "2026-12-24",
    "page": "A2",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10620,6 +10637,22 @@
    "page": "A10",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/24/3490977.jpg?type=nf264_176",
+   "column": null,
+   "title": "[단독]야생동물 다니라고 만든 ‘생태통로’인데···관리 부실로 사람 보행로 됐다",
+   "url": "https://n.news.naver.com/article/032/0003490977",
+   "articleId": "0003490977",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-24",
+   "page": "A10",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -10634,7 +10667,7 @@
    "pressName": "경향신문",
    "date": "2026-12-24",
    "page": "A10",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10649,9 +10682,41 @@
    "press": "032",
    "pressName": "경향신문",
    "date": "2026-12-24",
+   "page": "A10",
+   "pageOrder": 4,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "배달노동자는 왜 ‘천룡인 아파트’서 분신 시도했나···“수락률 맞추려니 배달 거부 못해, 눈·비 때만이라도 압박 말았으면”[인터뷰]",
+   "url": "https://n.news.naver.com/article/032/0003490981",
+   "articleId": "0003490981",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-24",
    "page": "A11",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/24/3490978.jpg?type=nf264_176",
+   "column": null,
+   "title": "[단독] 인천공항 이용 차량 절반이 ‘반값 주차’…“요금 인상·친환경차 할인 폐지 검토”",
+   "url": "https://n.news.naver.com/article/032/0003490978",
+   "articleId": "0003490978",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-24",
+   "page": "A11",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -10666,7 +10731,7 @@
    "pressName": "경향신문",
    "date": "2026-12-24",
    "page": "A11",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10682,7 +10747,7 @@
    "pressName": "경향신문",
    "date": "2026-12-24",
    "page": "A11",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10698,7 +10763,7 @@
    "pressName": "경향신문",
    "date": "2026-12-24",
    "page": "A11",
-   "pageOrder": 4,
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10717,11 +10782,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/23/3490937.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/23/3490939.jpg?type=nf264_176",
    "column": null,
-   "title": "길어진 ‘서울의 밤’ 더 안전하게 즐긴다",
-   "url": "https://n.news.naver.com/article/032/0003490937",
-   "articleId": "0003490937",
+   "title": "인천대 학생·시민단체, 이사회에 ‘유승민 딸 교수 임용 유지’ 재심의 촉구",
+   "url": "https://n.news.naver.com/article/032/0003490939",
+   "articleId": "0003490939",
    "seriesKey": null,
    "seriesType": null
   },
@@ -10735,9 +10800,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘교사 피살’ 세종시, 학교 안전 강화…방문 예약제·금속탐지기 등 도입",
-   "url": "https://n.news.naver.com/article/032/0003490938",
-   "articleId": "0003490938",
+   "title": "길어진 ‘서울의 밤’ 더 안전하게 즐긴다",
+   "url": "https://n.news.naver.com/article/032/0003490937",
+   "articleId": "0003490937",
    "seriesKey": null,
    "seriesType": null
   },
@@ -10751,9 +10816,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "인천대 학생·시민단체, 이사회에 ‘유승민 딸 교수 임용 유지’ 재심의 촉구",
-   "url": "https://n.news.naver.com/article/032/0003490939",
-   "articleId": "0003490939",
+   "title": "‘교사 피살’ 세종시, 학교 안전 강화…방문 예약제·금속탐지기 등 도입",
+   "url": "https://n.news.naver.com/article/032/0003490938",
+   "articleId": "0003490938",
    "seriesKey": null,
    "seriesType": null
   },
