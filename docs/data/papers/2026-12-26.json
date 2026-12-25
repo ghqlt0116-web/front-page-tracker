@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "collectedAt": "2026-12-25T23:31:33",
+ "collectedAt": "2026-12-25T23:51:09",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,8 @@
    "articleId": "0005782827",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -34,7 +35,8 @@
    "articleId": "0005782825",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -51,7 +53,8 @@
    "articleId": "0005782828",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -81,7 +84,8 @@
      "title": "[단독] \"반도체 소재 승부수\" … OCI, 인산설비 증설",
      "url": "https://n.news.naver.com/article/009/0005782803"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -97,7 +101,9 @@
    "url": "https://n.news.naver.com/article/009/0005782826",
    "articleId": "0005782826",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "009",
@@ -1493,7 +1499,8 @@
      "title": "박세준 대표 \"해킹 신고 100건이라면, 실제 피해는 1000건 이상\"",
      "url": "https://n.news.naver.com/article/015/0005369816"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1540,7 +1547,8 @@
      "title": "\"충분한 소통 없었다\"…LH 노사 모두 반발",
      "url": "https://n.news.naver.com/article/015/0005369849"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1557,7 +1565,8 @@
    "articleId": "0005369798",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2653,7 +2662,8 @@
      "title": "[사설]‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야",
      "url": "https://n.news.naver.com/article/020/0003772566"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -2665,31 +2675,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "전기차 ‘캐즘’ 딛고 반등… 국내 신차 4대 중 1대꼴",
-   "url": "https://n.news.naver.com/article/020/0003772581",
-   "articleId": "0003772581",
-   "seriesKey": null,
-   "seriesType": null,
-   "related": [
-    {
-     "articleId": "0003772564",
-     "page": "A27",
-     "title": "[사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움",
-     "url": "https://n.news.naver.com/article/020/0003772564"
-    }
-   ]
-  },
-  {
-   "press": "020",
-   "pressName": "동아일보",
-   "date": "2026-12-26",
-   "page": "A1",
-   "pageOrder": 3,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 조희대",
+   "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 與",
    "url": "https://n.news.naver.com/article/020/0003772580",
    "articleId": "0003772580",
    "seriesKey": null,
@@ -2707,7 +2693,33 @@
      "title": "당내 잇단 ‘탄핵 철회론’에, 與 “이해 못할 정치 공세” 일축",
      "url": "https://n.news.naver.com/article/020/0003772603"
     }
-   ]
+   ],
+   "searchDone": true
+  },
+  {
+   "press": "020",
+   "pressName": "동아일보",
+   "date": "2026-12-26",
+   "page": "A1",
+   "pageOrder": 3,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "전기차 ‘캐즘’ 딛고 반등… 국내 신차 4대 중 1대꼴",
+   "url": "https://n.news.naver.com/article/020/0003772581",
+   "articleId": "0003772581",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003772564",
+     "page": "A27",
+     "title": "[사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움",
+     "url": "https://n.news.naver.com/article/020/0003772564"
+    }
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -2731,7 +2743,8 @@
      "title": "진도 해상서 화물선끼리 충돌, 벙커C유 유출",
      "url": "https://n.news.naver.com/article/020/0003772577"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3475,7 +3488,8 @@
      "title": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
      "url": "https://n.news.naver.com/article/023/0004017613"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -3492,7 +3506,8 @@
    "articleId": "0004017636",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -3509,7 +3524,8 @@
    "articleId": "0004017637",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -3526,7 +3542,8 @@
    "articleId": "0004017638",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4727,7 +4744,8 @@
    "articleId": "0000057779",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "353",
@@ -4751,7 +4769,8 @@
      "title": "칩피크설·금리…주가는 앞당겨 반영했다",
      "url": "https://n.news.naver.com/article/353/0000057771"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "353",
@@ -4768,7 +4787,8 @@
    "articleId": "0000057780",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "353",
@@ -4785,7 +4805,8 @@
    "articleId": "0000057781",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "353",
