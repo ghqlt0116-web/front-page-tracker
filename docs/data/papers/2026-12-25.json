@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "collectedAt": "2026-12-25T00:02:12",
+ "collectedAt": "2026-12-25T00:52:58",
  "articles": [
   {
    "press": "009",
@@ -4379,7 +4379,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/24/3772420.jpg?type=nf264_176",
    "column": null,
-   "title": "AI 안경 쓰고 6번 합격[횡설수설/장원재]",
+   "title": "[횡설수설/장원재]AI 안경 쓰고 6번 합격",
    "url": "https://n.news.naver.com/article/020/0003772420",
    "articleId": "0003772420",
    "seriesKey": null,
@@ -4961,12 +4961,12 @@
    "page": "A16",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/25/4017459.jpg?type=nf264_176",
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
-   "title": "물폭탄 몰고 온 ‘아기 예수’… 남미를 울리다",
-   "url": "https://n.news.naver.com/article/023/0004017459",
-   "articleId": "0004017459",
+   "title": "네타냐후 사라지자… 이스라엘, 외교 해빙 무드",
+   "url": "https://n.news.naver.com/article/023/0004017458",
+   "articleId": "0004017458",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4980,9 +4980,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "네타냐후 사라지자… 이스라엘, 외교 해빙 무드",
-   "url": "https://n.news.naver.com/article/023/0004017458",
-   "articleId": "0004017458",
+   "title": "물폭탄 몰고 온 ‘아기 예수’… 남미를 울리다",
+   "url": "https://n.news.naver.com/article/023/0004017459",
+   "articleId": "0004017459",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5577,8 +5577,8 @@
    "articleId": "0003575181",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -5706,7 +5706,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/025/2026/12/25/3575180.jpg?type=nf264_176",
    "column": null,
-   "title": "“우리가 떠날 때 됐다”…대학생 총궐기에 놀란 민주당 86세대",
+   "title": "운동권 여당 의원들 “86세대 낡은정치, 떠날 때 됐다”",
    "url": "https://n.news.naver.com/article/025/0003575180",
    "articleId": "0003575180",
    "seriesKey": null,
@@ -6513,7 +6513,6 @@
    "articleId": "0002838394",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002838453",
@@ -6527,7 +6526,8 @@
      "title": "미 ‘매치법’에 중 ‘희토류’ 맞불 놓나…또 낀 신세 한국·유럽·일본",
      "url": "https://n.news.naver.com/article/028/0002838434"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -6603,11 +6603,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/24/2838441.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/24/2838490.jpg?type=nf264_176",
    "column": null,
-   "title": "총학생회 공동행동, 조희대 탄핵 관련 민주당 등 정치권에 면담 제안 검토",
-   "url": "https://n.news.naver.com/article/028/0002838441",
-   "articleId": "0002838441",
+   "title": "‘탄핵 찬성’ 대학생들, 국회서 “조희대 대법원장 파면” 촉구",
+   "url": "https://n.news.naver.com/article/028/0002838490",
+   "articleId": "0002838490",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6621,9 +6621,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘탄핵 찬성’ 대학생들, 국회서 “조희대 대법원장 파면” 촉구",
-   "url": "https://n.news.naver.com/article/028/0002838490",
-   "articleId": "0002838490",
+   "title": "총학생회 공동행동, 조희대 탄핵 관련 민주당 등 정치권에 면담 제안 검토",
+   "url": "https://n.news.naver.com/article/028/0002838441",
+   "articleId": "0002838441",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7051,11 +7051,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/24/2838437.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/24/2838492.jpg?type=nf264_176",
    "column": null,
-   "title": "사발렌카·오사카가 여는 성탄절…인천서 여자 테니스 별들의 대결",
-   "url": "https://n.news.naver.com/article/028/0002838437",
-   "articleId": "0002838437",
+   "title": "여자배구, 샐러리캡 줄이고 FA 자격 강화…“누가 배구 하겠나”",
+   "url": "https://n.news.naver.com/article/028/0002838492",
+   "articleId": "0002838492",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7069,9 +7069,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "여자배구, 샐러리캡 줄이고 FA 자격 강화…“누가 배구 하겠나”",
-   "url": "https://n.news.naver.com/article/028/0002838492",
-   "articleId": "0002838492",
+   "title": "사발렌카·오사카가 여는 성탄절…인천서 여자 테니스 별들의 대결",
+   "url": "https://n.news.naver.com/article/028/0002838437",
+   "articleId": "0002838437",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7354,6 +7354,24 @@
    "page": "A1",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/25/3491233.jpg?type=nf600_340",
+   "column": null,
+   "title": "‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유[뉴스분석]",
+   "url": "https://n.news.naver.com/article/032/0003491233",
+   "articleId": "0003491233",
+   "seriesKey": null,
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-25",
+   "page": "A1",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -7377,7 +7395,7 @@
    "pressName": "경향신문",
    "date": "2026-12-25",
    "page": "A1",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7402,7 +7420,7 @@
    "pressName": "경향신문",
    "date": "2026-12-25",
    "page": "A1",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7412,7 +7430,6 @@
    "articleId": "0003491231",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003491158",
@@ -7432,7 +7449,8 @@
      "title": "AI 시대 달라질 일자리, 국민 궁금증 1위는…“직무전환 교육 보장됩니까?”",
      "url": "https://n.news.naver.com/article/032/0003491222"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
