@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "collectedAt": "2026-12-24T23:42:44",
+ "collectedAt": "2026-12-25T00:02:12",
  "articles": [
   {
    "press": "009",
@@ -17,8 +17,8 @@
    "articleId": "0005782554",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -35,7 +35,6 @@
    "articleId": "0005782550",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005782516",
@@ -55,7 +54,8 @@
      "title": "반도체 계약학과 서울대도 만든다",
      "url": "https://n.news.naver.com/article/009/0005782541"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -72,8 +72,8 @@
    "articleId": "0005782586",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -90,8 +90,8 @@
    "articleId": "0005782553",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -108,7 +108,6 @@
    "articleId": "0005782552",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005782536",
@@ -116,7 +115,8 @@
      "title": "與, 한은·농협 소재지 법개정 착수 … 野 '이전 금지법'으로 맞불",
      "url": "https://n.news.naver.com/article/009/0005782536"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1717,8 +1717,8 @@
    "articleId": "0005369558",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1735,7 +1735,6 @@
    "articleId": "0005369568",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005369607",
@@ -1755,7 +1754,8 @@
      "title": "[김정태 칼럼] 청년이 받아야 할 선물",
      "url": "https://n.news.naver.com/article/015/0005369680"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1772,8 +1772,8 @@
    "articleId": "0005369572",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1797,7 +1797,8 @@
      "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
      "url": "https://n.news.naver.com/article/015/0005369660"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1814,7 +1815,6 @@
    "articleId": "0005369571",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005369621",
@@ -1822,7 +1822,8 @@
      "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
      "url": "https://n.news.naver.com/article/015/0005369621"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1839,8 +1840,8 @@
    "articleId": "0005369581",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3153,7 +3154,6 @@
    "articleId": "0003772472",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003772469",
@@ -3173,7 +3173,8 @@
      "title": "여야 ‘조희대 탄핵’ 대치에… 예금자보호법-지방세법 등 8개 일몰법안 연장 불투명",
      "url": "https://n.news.naver.com/article/020/0003772481"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3190,7 +3191,6 @@
    "articleId": "0003772474",
    "seriesKey": "020:히어로콘텐츠잠식4끝",
    "seriesType": "기획",
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003772445",
@@ -3198,7 +3198,8 @@
      "title": "韓, 호주보다 먼저 SNS 제한법 발의하고도 국회 문턱 못 넘어[히어로콘텐츠/잠식④·끝]",
      "url": "https://n.news.naver.com/article/020/0003772445"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3222,7 +3223,8 @@
      "title": "‘AI 커닝 의심’ 세무사-변리사 등 합격자 738명 추가 검증",
      "url": "https://n.news.naver.com/article/020/0003772491"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3258,7 +3260,8 @@
      "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음",
      "url": "https://n.news.naver.com/article/020/0003772441"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3275,8 +3278,8 @@
    "articleId": "0003772475",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4525,8 +4528,8 @@
    "articleId": "0004017482",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4543,7 +4546,6 @@
    "articleId": "0004017481",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004017478",
@@ -4557,7 +4559,8 @@
      "title": "[사설] 시대 못 읽고 오작동하는 86세대, 퇴장이 멀지 않은 건가",
      "url": "https://n.news.naver.com/article/023/0004017428"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4574,7 +4577,6 @@
    "articleId": "0004017484",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004017469",
@@ -4588,7 +4590,8 @@
      "title": "[사설] 김명수 전 합참 무죄, 억지 ‘내란 몰이’ 역풍이 분다",
      "url": "https://n.news.naver.com/article/023/0004017426"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -4605,7 +4608,6 @@
    "articleId": "0004017483",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004017477",
@@ -4613,7 +4615,8 @@
      "title": "靑, 트럼프 연이은 무역 압박에 대책회의",
      "url": "https://n.news.naver.com/article/023/0004017477"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5573,7 +5576,9 @@
    "url": "https://n.news.naver.com/article/025/0003575181",
    "articleId": "0003575181",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "025",
@@ -5590,8 +5595,8 @@
    "articleId": "0003575167",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -5608,8 +5613,8 @@
    "articleId": "0003575088",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -6490,8 +6495,8 @@
    "articleId": "0002838480",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -6507,7 +6512,22 @@
    "url": "https://n.news.naver.com/article/028/0002838394",
    "articleId": "0002838394",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0002838453",
+     "page": "23",
+     "title": "[사설] 불안한 미-중 ‘무역 휴전’, 반도체·희토류 충돌 대비를",
+     "url": "https://n.news.naver.com/article/028/0002838453"
+    },
+    {
+     "articleId": "0002838434",
+     "page": "6",
+     "title": "미 ‘매치법’에 중 ‘희토류’ 맞불 놓나…또 낀 신세 한국·유럽·일본",
+     "url": "https://n.news.naver.com/article/028/0002838434"
+    }
+   ]
   },
   {
    "press": "028",
@@ -6524,8 +6544,8 @@
    "articleId": "0002838446",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -7342,7 +7362,6 @@
    "articleId": "0003491224",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003491130",
@@ -7350,7 +7369,8 @@
      "title": "[사설]‘트럼프 청구서’에 대응회의, 안보·통상 파고 슬기롭게 넘길",
      "url": "https://n.news.naver.com/article/032/0003491130"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -7367,7 +7387,6 @@
    "articleId": "0003491223",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003491188",
@@ -7375,7 +7394,8 @@
      "title": "폭탄·드론 주고받고…러·우크라, 48시간 ‘성탄 휴전’",
      "url": "https://n.news.naver.com/article/032/0003491188"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -7391,7 +7411,28 @@
    "url": "https://n.news.naver.com/article/032/0003491231",
    "articleId": "0003491231",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003491158",
+     "page": "A27",
+     "title": "금속 3D 프린팅·AI 활용 ‘고강도 합금’ 개발",
+     "url": "https://n.news.naver.com/article/032/0003491158"
+    },
+    {
+     "articleId": "0003491221",
+     "page": "A2",
+     "title": "논문 ‘AI 가짜 출처’ 인용, 2025년에만 12만8000건",
+     "url": "https://n.news.naver.com/article/032/0003491221"
+    },
+    {
+     "articleId": "0003491222",
+     "page": "A2",
+     "title": "AI 시대 달라질 일자리, 국민 궁금증 1위는…“직무전환 교육 보장됩니까?”",
+     "url": "https://n.news.naver.com/article/032/0003491222"
+    }
+   ]
   },
   {
    "press": "032",
