@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "collectedAt": "2026-12-26T00:40:01",
+ "collectedAt": "2026-12-26T01:43:05",
  "articles": [
   {
    "press": "009",
@@ -3333,7 +3333,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/25/3772563.jpg?type=nf264_176",
    "column": null,
-   "title": "“엄마 SNS에 올린 내 사진 내려줘”[횡설수설/신광영]",
+   "title": "[횡설수설/신광영]“엄마 SNS에 올린 내 사진 내려줘”",
    "url": "https://n.news.naver.com/article/020/0003772563",
    "articleId": "0003772563",
    "seriesKey": null,
@@ -4690,11 +4690,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/26/4017578.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/26/4017574.jpg?type=nf264_176",
    "column": null,
-   "title": "“산을 만나면 길을 낸다”",
-   "url": "https://n.news.naver.com/article/023/0004017578",
-   "articleId": "0004017578",
+   "title": "‘영수·미숙’에서 ’서윤·도윤‘으로… 바뀌는 신생아 작명법",
+   "url": "https://n.news.naver.com/article/023/0004017574",
+   "articleId": "0004017574",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4708,9 +4708,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "당선의 대가",
-   "url": "https://n.news.naver.com/article/023/0004017567",
-   "articleId": "0004017567",
+   "title": "“산을 만나면 길을 낸다”",
+   "url": "https://n.news.naver.com/article/023/0004017578",
+   "articleId": "0004017578",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4724,9 +4724,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "지혜·지훈→유진·민준→서윤·도윤… 그 다음은?",
-   "url": "https://n.news.naver.com/article/023/0004017574",
-   "articleId": "0004017574",
+   "title": "당선의 대가",
+   "url": "https://n.news.naver.com/article/023/0004017567",
+   "articleId": "0004017567",
    "seriesKey": null,
    "seriesType": null
   },
