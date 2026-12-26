@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "collectedAt": "2026-12-25T23:51:09",
+ "collectedAt": "2026-12-26T00:40:01",
  "articles": [
   {
    "press": "009",
@@ -102,8 +102,8 @@
    "articleId": "0005782826",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1517,7 +1517,8 @@
    "articleId": "0005369804",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3474,7 +3475,25 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/26/4017635.jpg?type=nf600_340",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/26/4017636.jpg?type=nf600_340",
+   "column": null,
+   "title": "자택 가족장·무빈소·1일장... ‘작은 장례식’ 치르는 사람들",
+   "url": "https://n.news.naver.com/article/023/0004017636",
+   "articleId": "0004017636",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": [],
+   "searchDone": true
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-26",
+   "page": "A1",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "올해 과징금 4.7조 때린 공정위… 8년치보다 많아",
    "url": "https://n.news.naver.com/article/023/0004017635",
@@ -3489,24 +3508,6 @@
      "url": "https://n.news.naver.com/article/023/0004017613"
     }
    ],
-   "searchDone": true
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-26",
-   "page": "A1",
-   "pageOrder": 2,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "자택 가족장·무빈소·1일장... ‘작은 장례식’ 치르는 사람들",
-   "url": "https://n.news.naver.com/article/023/0004017636",
-   "articleId": "0004017636",
-   "seriesKey": null,
-   "seriesType": null,
-   "related": [],
    "searchDone": true
   },
   {
@@ -4081,11 +4082,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/26/4017595.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/26/4017583.jpg?type=nf264_176",
    "column": null,
-   "title": "[편집자 레터] 23학번이 읊은 ‘타는 목마름으로’... 젊음이 곧 진보다",
-   "url": "https://n.news.naver.com/article/023/0004017595",
-   "articleId": "0004017595",
+   "title": "[요즘 서점가] 영화 마지막 편 개봉에 ‘듄 1부’도 전자책 2위로",
+   "url": "https://n.news.naver.com/article/023/0004017583",
+   "articleId": "0004017583",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4099,9 +4100,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘K방산’ 원조는 태종·세종·문종… 火車 만들고 화약 무기 체계화",
-   "url": "https://n.news.naver.com/article/023/0004017590",
-   "articleId": "0004017590",
+   "title": "[편집자 레터] 23학번이 읊은 ‘타는 목마름으로’... 젊음이 곧 진보다",
+   "url": "https://n.news.naver.com/article/023/0004017595",
+   "articleId": "0004017595",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4115,9 +4116,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[요즘 서점가] 영화 마지막 편 개봉에 ‘듄 1부’도 전자책 2위로",
-   "url": "https://n.news.naver.com/article/023/0004017583",
-   "articleId": "0004017583",
+   "title": "‘K방산’ 원조는 태종·세종·문종… 火車 만들고 화약 무기 체계화",
+   "url": "https://n.news.naver.com/article/023/0004017590",
+   "articleId": "0004017590",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4467,7 +4468,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/26/4017576.jpg?type=nf264_176",
    "column": null,
-   "title": "“연기는 나를 뜨겁게 하고, 요리는 나를 쓸모 있게 해… 누구나 냉장고 열게 만들고파”",
+   "title": "K푸드 알리는 ‘어남선생’ 류수영 “누구나 냉장고 열게 만들고파”",
    "url": "https://n.news.naver.com/article/023/0004017576",
    "articleId": "0004017576",
    "seriesKey": null,
