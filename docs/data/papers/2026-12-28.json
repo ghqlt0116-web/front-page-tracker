@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "collectedAt": "2026-12-27T23:10:20",
+ "collectedAt": "2026-12-27T23:40:46",
  "articles": [
   {
    "press": "009",
@@ -30,7 +30,8 @@
      "title": "[2027 신년기획] 세수 감소 감내한 日…'완전 비과세' 증권계좌로 평생 투자자 키워",
      "url": "https://n.news.naver.com/article/009/0005783268"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -47,7 +48,6 @@
    "articleId": "0005783311",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005783305",
@@ -55,7 +55,8 @@
      "title": "[단독] HD 변압기·두산 터빈…텍사스서 일감 챙긴다",
      "url": "https://n.news.naver.com/article/009/0005783305"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -72,8 +73,8 @@
    "articleId": "0005783310",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -90,8 +91,8 @@
    "articleId": "0005783309",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -108,8 +109,8 @@
    "articleId": "0005783317",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1886,7 +1887,8 @@
    "articleId": "0005370161",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1903,8 +1905,8 @@
    "articleId": "0005370160",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1940,7 +1942,8 @@
      "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
      "url": "https://n.news.naver.com/article/015/0005370182"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1957,8 +1960,8 @@
    "articleId": "0005370157",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1975,8 +1978,8 @@
    "articleId": "0005370148",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3225,8 +3228,8 @@
    "articleId": "0003772806",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3243,8 +3246,8 @@
    "articleId": "0003772808",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3261,8 +3264,8 @@
    "articleId": "0003772777",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3279,8 +3282,8 @@
    "articleId": "0003772778",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3304,7 +3307,8 @@
      "title": "[사설]李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말",
      "url": "https://n.news.naver.com/article/020/0003772715"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3652,7 +3656,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/28/3772745.jpg?type=nf264_176",
    "column": null,
-   "title": "암환자 4명중 3명은 5년이상 산다…‘난치’ 폐암도 44% 생존",
+   "title": "암환자 4명중 3명은 5년이상 산다",
    "url": "https://n.news.naver.com/article/020/0003772745",
    "articleId": "0003772745",
    "seriesKey": null,
@@ -4985,7 +4989,6 @@
    "articleId": "0004017842",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004017834",
@@ -4993,7 +4996,8 @@
      "title": "‘조희대 탄핵 규탄’ 80여 대학서 총회 예고",
      "url": "https://n.news.naver.com/article/023/0004017834"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5010,8 +5014,8 @@
    "articleId": "0004017840",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5028,8 +5032,8 @@
    "articleId": "0004017841",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5046,7 +5050,6 @@
    "articleId": "0004017843",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004017834",
@@ -5054,7 +5057,8 @@
      "title": "‘조희대 탄핵 규탄’ 80여 대학서 총회 예고",
      "url": "https://n.news.naver.com/article/023/0004017834"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5178,7 +5182,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/28/4017828.jpg?type=nf264_176",
    "column": null,
-   "title": "백설공주 옷까지… 전투기 부대원들 분장시킨 비행단장",
+   "title": "백설공주 옷까지… 최정예 F-35 조종사들 분장시킨 비행단장",
    "url": "https://n.news.naver.com/article/023/0004017828",
    "articleId": "0004017828",
    "seriesKey": null,
@@ -5927,6 +5931,22 @@
    "page": "B2",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/28/4017788.jpg?type=nf264_176",
+   "column": null,
+   "title": "모더나 8배 폭등… BYD·LVMH는 반토막",
+   "url": "https://n.news.naver.com/article/023/0004017788",
+   "articleId": "0004017788",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-28",
+   "page": "B2",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -5941,7 +5961,7 @@
    "pressName": "조선일보",
    "date": "2026-12-28",
    "page": "B2",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -5957,7 +5977,7 @@
    "pressName": "조선일보",
    "date": "2026-12-28",
    "page": "B2",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -5965,22 +5985,6 @@
    "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
    "url": "https://n.news.naver.com/article/023/0004017787",
    "articleId": "0004017787",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-28",
-   "page": "B2",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "모더나 8배 폭등… BYD·LVMH는 반토막",
-   "url": "https://n.news.naver.com/article/023/0004017788",
-   "articleId": "0004017788",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6207,7 +6211,6 @@
    "articleId": "0003575526",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003575520",
@@ -6227,7 +6230,8 @@
      "title": "[국민의 기업] 통합돌봄 시행 원년, 지역 맞춤 해법으로 실행력 높이다",
      "url": "https://n.news.naver.com/article/025/0003575536"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -6244,8 +6248,8 @@
    "articleId": "0003575514",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -6279,8 +6283,8 @@
    "articleId": "0003575524",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7625,8 +7629,8 @@
    "articleId": "0002838754",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -7643,7 +7647,8 @@
    "articleId": "0002838751",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8540,8 +8545,8 @@
    "articleId": "0003491548",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -8575,7 +8580,6 @@
    "articleId": "0003491549",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003491546",
@@ -8583,7 +8587,8 @@
      "title": "세종 가는 한은·예보, 직원 이탈 ‘우려’…이때다! 금융권은 젊은 인재에 ‘눈독’",
      "url": "https://n.news.naver.com/article/032/0003491546"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -8600,8 +8605,8 @@
    "articleId": "0003491547",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
