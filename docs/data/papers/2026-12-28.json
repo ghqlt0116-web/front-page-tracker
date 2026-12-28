@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "collectedAt": "2026-12-27T23:40:46",
+ "collectedAt": "2026-12-28T00:19:43",
  "articles": [
   {
    "press": "009",
@@ -426,7 +426,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/009/2026/12/27/5783305.jpg?type=nf264_176",
    "column": null,
-   "title": "[단독] HD 변압기·두산 터빈…텍사스서 일감 챙긴다",
+   "title": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
    "url": "https://n.news.naver.com/article/009/0005783305",
    "articleId": "0005783305",
    "seriesKey": null,
@@ -6266,7 +6266,8 @@
    "articleId": "0003575523",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7706,11 +7707,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/27/2838705.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/27/2838740.jpg?type=nf264_176",
    "column": null,
-   "title": "“교과서 속 삼권분립 지키자”…중고생 국회 앞 교복행진",
-   "url": "https://n.news.naver.com/article/028/0002838705",
-   "articleId": "0002838705",
+   "title": "김민석 “조희대 탄핵은 시대적 책무”…여론전 강화하며 전열 정비",
+   "url": "https://n.news.naver.com/article/028/0002838740",
+   "articleId": "0002838740",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7724,9 +7725,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "김민석 “조희대 탄핵은 시대적 책무”…여론전 강화하며 전열 정비",
-   "url": "https://n.news.naver.com/article/028/0002838740",
-   "articleId": "0002838740",
+   "title": "“교과서 속 삼권분립 지키자”…중고생 국회 앞 교복행진",
+   "url": "https://n.news.naver.com/article/028/0002838705",
+   "articleId": "0002838705",
    "seriesKey": null,
    "seriesType": null
   },
@@ -8563,7 +8564,8 @@
    "articleId": "0003491562",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
