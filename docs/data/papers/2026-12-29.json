@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "collectedAt": "2026-12-29T02:35:08",
+ "collectedAt": "2026-12-29T02:52:57",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005783801",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005783795",
@@ -25,7 +24,8 @@
      "title": "교섭 대상된 AI … 상담사 노조 \"AI비서 대응책 마련을\" 중노위 제소",
      "url": "https://n.news.naver.com/article/009/0005783795"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -49,7 +49,8 @@
      "title": "트럼프, MAGA도 무시 … 끝내 공습 강행",
      "url": "https://n.news.naver.com/article/009/0005783784"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
