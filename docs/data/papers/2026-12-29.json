@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "collectedAt": "2026-12-29T02:52:57",
+ "collectedAt": "2026-12-29T03:16:39",
  "articles": [
   {
    "press": "009",
@@ -91,7 +91,8 @@
    "articleId": "0005783800",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
