@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "collectedAt": "2026-12-29T03:58:18",
+ "collectedAt": "2026-12-29T04:14:18",
  "articles": [
   {
    "press": "009",
@@ -74,7 +74,8 @@
      "title": "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아",
      "url": "https://n.news.naver.com/article/009/0005783793"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -2194,7 +2195,8 @@
      "title": "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보",
      "url": "https://n.news.naver.com/article/015/0005370700"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2254,7 +2256,8 @@
      "title": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도",
      "url": "https://n.news.naver.com/article/015/0005370535"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2290,7 +2293,8 @@
      "title": "반도체 초호황·해킹·커닝·롤러코스피…AI에 울고 웃었다",
      "url": "https://n.news.naver.com/article/015/0005370642"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4310,7 +4314,8 @@
      "title": "새벽 2시 F35 띄운 美… 쿠바 드론-미사일 창고 4곳에 폭탄 32발",
      "url": "https://n.news.naver.com/article/020/0003773071"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4334,7 +4339,8 @@
      "title": "[사설]대입-내신 빠진 ‘맹탕’ 백년대계… 4년 허송한 ‘옥상옥’ 국교위",
      "url": "https://n.news.naver.com/article/020/0003772980"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4351,7 +4357,8 @@
    "articleId": "0003773066",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4387,7 +4394,8 @@
      "title": "美中 기술 전쟁, AI 연구-활용까지 확전… 中기업들, 앤스로픽에 “데이터 이용 말라”",
      "url": "https://n.news.naver.com/article/020/0003773082"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -6289,7 +6297,8 @@
      "title": "‘탄핵 책임’에 등 돌리는 김민석… 친형 김민웅은 학생 집회 음모론",
      "url": "https://n.news.naver.com/article/023/0004018045"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6713,12 +6722,12 @@
    "page": "A16",
    "pageOrder": 1,
    "isTop": true,
-   "hasThumbnail": false,
-   "thumb": null,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/29/4018012.jpg?type=nf264_176",
    "column": null,
-   "title": "올해 국민 3명 중 2명이 영화관·공연장 찾았다",
-   "url": "https://n.news.naver.com/article/023/0004018014",
-   "articleId": "0004018014",
+   "title": "가즈오 이시구로·권여선·신경숙… 내년 문학계는 ‘장편’이 대세",
+   "url": "https://n.news.naver.com/article/023/0004018012",
+   "articleId": "0004018012",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6732,9 +6741,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "가즈오 이시구로·권여선·신경숙… 내년 문학계는 ‘장편’이 대세",
-   "url": "https://n.news.naver.com/article/023/0004018012",
-   "articleId": "0004018012",
+   "title": "올해 국민 3명 중 2명이 영화관·공연장 찾았다",
+   "url": "https://n.news.naver.com/article/023/0004018014",
+   "articleId": "0004018014",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6922,11 +6931,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/29/4018062.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/29/4018030.jpg?type=nf264_176",
    "column": null,
-   "title": "골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나",
-   "url": "https://n.news.naver.com/article/023/0004018062",
-   "articleId": "0004018062",
+   "title": "래시퍼드 쐐기골… 맨유 강등권 벗어나",
+   "url": "https://n.news.naver.com/article/023/0004018030",
+   "articleId": "0004018030",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6936,22 +6945,6 @@
    "date": "2026-12-29",
    "page": "A23",
    "pageOrder": 2,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "美 스크린 골프 인구 1060만명… 80%가 40대 이하",
-   "url": "https://n.news.naver.com/article/023/0004018027",
-   "articleId": "0004018027",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-29",
-   "page": "A23",
-   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -6967,14 +6960,30 @@
    "pressName": "조선일보",
    "date": "2026-12-29",
    "page": "A23",
+   "pageOrder": 3,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나",
+   "url": "https://n.news.naver.com/article/023/0004018062",
+   "articleId": "0004018062",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-29",
+   "page": "A23",
    "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "래시퍼드 쐐기골… 맨유 강등권 벗어나",
-   "url": "https://n.news.naver.com/article/023/0004018030",
-   "articleId": "0004018030",
+   "title": "美 스크린 골프 인구 1060만명… 80%가 40대 이하",
+   "url": "https://n.news.naver.com/article/023/0004018027",
+   "articleId": "0004018027",
    "seriesKey": null,
    "seriesType": null
   },
