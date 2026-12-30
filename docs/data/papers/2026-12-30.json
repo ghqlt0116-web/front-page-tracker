@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "collectedAt": "2026-12-30T02:11:29",
+ "collectedAt": "2026-12-30T02:43:49",
  "articles": [
   {
    "press": "009",
@@ -222,7 +222,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "자율주행 사고대비 車보험도 변화 … SW 안전성·운행 환경까지 따진다",
+   "title": "자율주행 사고대비 車보험도 변화…SW 안전성·운행 환경까지 따진다",
    "url": "https://n.news.naver.com/article/009/0005784282",
    "articleId": "0005784282",
    "seriesKey": null,
@@ -7399,13 +7399,13 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/29/4018202.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/29/4018201.jpg?type=nf264_176",
    "column": null,
-   "title": "[유재덕의 공유주방] [51] 기다림이 곧 인생",
-   "url": "https://n.news.naver.com/article/023/0004018202",
-   "articleId": "0004018202",
-   "seriesKey": "023:유재덕의공유주방",
-   "seriesType": "연재칼럼"
+   "title": "[태평로] 떠나길 거부하는 86세대의 마지막 추태",
+   "url": "https://n.news.naver.com/article/023/0004018201",
+   "articleId": "0004018201",
+   "seriesKey": null,
+   "seriesType": null
   },
   {
    "press": "023",
@@ -7417,11 +7417,11 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[태평로] 떠나길 거부하는 86세대의 마지막 추태",
-   "url": "https://n.news.naver.com/article/023/0004018201",
-   "articleId": "0004018201",
-   "seriesKey": null,
-   "seriesType": null
+   "title": "[유재덕의 공유주방] [51] 기다림이 곧 인생",
+   "url": "https://n.news.naver.com/article/023/0004018202",
+   "articleId": "0004018202",
+   "seriesKey": "023:유재덕의공유주방",
+   "seriesType": "연재칼럼"
   },
   {
    "press": "023",
