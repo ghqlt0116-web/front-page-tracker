@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "collectedAt": "2026-12-30T00:56:43",
+ "collectedAt": "2026-12-30T01:16:46",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005784353",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005784400",
@@ -25,7 +24,8 @@
      "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
      "url": "https://n.news.naver.com/article/009/0005784400"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -42,7 +42,6 @@
    "articleId": "0005784352",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005784295",
@@ -62,7 +61,8 @@
      "title": "\"국제법 위반\" \"독재 종식\"… 쿠바 공습에 갈라진 세계",
      "url": "https://n.news.naver.com/article/009/0005784270"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -79,8 +79,8 @@
    "articleId": "0005784354",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -97,7 +97,8 @@
    "articleId": "0005784355",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1970,8 +1971,8 @@
    "articleId": "0005371099",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1988,7 +1989,8 @@
    "articleId": "0005371079",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2005,8 +2007,8 @@
    "articleId": "0005371100",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2023,7 +2025,6 @@
    "articleId": "0005371097",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005371127",
@@ -2043,7 +2044,8 @@
      "title": "쿠바 공습에 방산주 담았다간… [한경 프리미엄9 TODAY]",
      "url": "https://n.news.naver.com/article/015/0005371104"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -2060,7 +2062,6 @@
    "articleId": "0005371093",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005371116",
@@ -2080,7 +2081,8 @@
      "title": "점심값 부담 던다…식대 비과세 月25만원으로",
      "url": "https://n.news.naver.com/article/015/0005371114"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4032,7 +4034,9 @@
    "url": "https://n.news.naver.com/article/020/0003773361",
    "articleId": "0003773361",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "020",
@@ -4049,8 +4053,8 @@
    "articleId": "0003773410",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4067,8 +4071,8 @@
    "articleId": "0003773408",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4084,7 +4088,27 @@
    "url": "https://n.news.naver.com/article/020/0003773409",
    "articleId": "0003773409",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0003773423",
+     "page": "A8",
+     "title": "트럼프 공습 지시 32분만에 타격 완료… 악천후 속 작전",
+     "url": "https://n.news.naver.com/article/020/0003773423"
+    },
+    {
+     "articleId": "0003773369",
+     "page": "A18",
+     "title": "‘노벨평화상’ 마차도, 트럼프의 쿠바 공습 지지",
+     "url": "https://n.news.naver.com/article/020/0003773369"
+    },
+    {
+     "articleId": "0003773412",
+     "page": "A6",
+     "title": "군복 입은 쿠바 대통령, 美대사관 앞서 “항복 않겠다”",
+     "url": "https://n.news.naver.com/article/020/0003773412"
+    }
+   ]
   },
   {
    "press": "020",
@@ -5440,7 +5464,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "집권당 대표가 참모장일 수는 없다[오늘과 내일/윤완준]",
+   "title": "[오늘과 내일/윤완준]집권당 대표가 참모장일 수는 없다",
    "url": "https://n.news.naver.com/article/020/0003773276",
    "articleId": "0003773276",
    "seriesKey": null,
@@ -6542,21 +6566,22 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018276.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018277.jpg?type=nf600_340",
    "column": null,
-   "title": "연봉 8000만원 소득세, 10만원 줄어든다",
-   "url": "https://n.news.naver.com/article/023/0004018276",
-   "articleId": "0004018276",
+   "title": "“대법원장만 계엄 위헌 공표 의무 있나”... 헌재, 국회 소추단에 추가 설명 요구",
+   "url": "https://n.news.naver.com/article/023/0004018277",
+   "articleId": "0004018277",
    "seriesKey": null,
    "seriesType": null,
    "related": [
     {
-     "articleId": "0004018265",
-     "page": "A6",
-     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
-     "url": "https://n.news.naver.com/article/023/0004018265"
+     "articleId": "0004018215",
+     "page": "B2",
+     "title": "주택임대인협 “등록임대 양도세 중과는 위헌”",
+     "url": "https://n.news.naver.com/article/023/0004018215"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6568,20 +6593,20 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“대법원장만 계엄 위헌 공표 의무 있나”... 헌재, 국회 소추단에 추가 설명 요구",
-   "url": "https://n.news.naver.com/article/023/0004018277",
-   "articleId": "0004018277",
+   "title": "민심 대신 ‘내 편’에 SOS 친 대통령",
+   "url": "https://n.news.naver.com/article/023/0004018279",
+   "articleId": "0004018279",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
-     "articleId": "0004018215",
-     "page": "B2",
-     "title": "주택임대인협 “등록임대 양도세 중과는 위헌”",
-     "url": "https://n.news.naver.com/article/023/0004018215"
+     "articleId": "0004018263",
+     "page": "A8",
+     "title": "“추모는 없고 육개장만 있는 장례식… 빈소 대신 고인 기억하는 1시간 갖자”",
+     "url": "https://n.news.naver.com/article/023/0004018263"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6593,37 +6618,11 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "민심 대신 ‘내 편’에 SOS 친 대통령",
-   "url": "https://n.news.naver.com/article/023/0004018279",
-   "articleId": "0004018279",
-   "seriesKey": null,
-   "seriesType": null,
-   "searchDone": true,
-   "related": [
-    {
-     "articleId": "0004018263",
-     "page": "A8",
-     "title": "“추모는 없고 육개장만 있는 장례식… 빈소 대신 고인 기억하는 1시간 갖자”",
-     "url": "https://n.news.naver.com/article/023/0004018263"
-    }
-   ]
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-30",
-   "page": "A1",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
    "title": "트럼프 “인내심 무한하지 않아” 쿠바 2차 공격 대신 외교 압박",
    "url": "https://n.news.naver.com/article/023/0004018278",
    "articleId": "0004018278",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004018274",
@@ -6643,7 +6642,33 @@
      "title": "트럼프, 시진핑이 대만 치고 푸틴이 EU 때려도 할 말 없어졌다",
      "url": "https://n.news.naver.com/article/023/0004018248"
     }
-   ]
+   ],
+   "searchDone": true
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-30",
+   "page": "A1",
+   "pageOrder": 4,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "연봉 8000만원 소득세, 10만원 줄어든다",
+   "url": "https://n.news.naver.com/article/023/0004018276",
+   "articleId": "0004018276",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": [
+    {
+     "articleId": "0004018265",
+     "page": "A6",
+     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
+     "url": "https://n.news.naver.com/article/023/0004018265"
+    }
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6653,11 +6678,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018274.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018275.jpg?type=nf264_176",
    "column": null,
-   "title": "쿠바 대통령 “항복 없다… 美 공격은 안할 것”",
-   "url": "https://n.news.naver.com/article/023/0004018274",
-   "articleId": "0004018274",
+   "title": "쿠바 드론이 美에 임박한 위협?  軍전문가 “조잡한 촬영용 수준”",
+   "url": "https://n.news.naver.com/article/023/0004018275",
+   "articleId": "0004018275",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6671,9 +6696,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "쿠바 드론이 美에 임박한 위협?  軍전문가 “조잡한 촬영용 수준”",
-   "url": "https://n.news.naver.com/article/023/0004018275",
-   "articleId": "0004018275",
+   "title": "쿠바 대통령 “항복 없다… 美 공격은 안할 것”",
+   "url": "https://n.news.naver.com/article/023/0004018274",
+   "articleId": "0004018274",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6735,9 +6760,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "임종석, 曺탄핵에 “단추 잘못 뀄다면 일단 풀어야”",
-   "url": "https://n.news.naver.com/article/023/0004018270",
-   "articleId": "0004018270",
+   "title": "김민석, 탄핵 반대 의원엔 “징계”… 앞장선 의원엔 “공천 가점”",
+   "url": "https://n.news.naver.com/article/023/0004018271",
+   "articleId": "0004018271",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6751,9 +6776,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "김민석, 탄핵 반대 의원엔 “징계”… 앞장선 의원엔 “공천 가점”",
-   "url": "https://n.news.naver.com/article/023/0004018271",
-   "articleId": "0004018271",
+   "title": "임종석, 曺탄핵에 “단추 잘못 뀄다면 일단 풀어야”",
+   "url": "https://n.news.naver.com/article/023/0004018270",
+   "articleId": "0004018270",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6829,11 +6854,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018263.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018264.jpg?type=nf264_176",
    "column": null,
-   "title": "“추모는 없고 육개장만 있는 장례식… 빈소 대신 고인 기억하는 1시간 갖자”",
-   "url": "https://n.news.naver.com/article/023/0004018263",
-   "articleId": "0004018263",
+   "title": "“내 장례는 이렇게” 뜻 알린건 4명 중 1명뿐",
+   "url": "https://n.news.naver.com/article/023/0004018264",
+   "articleId": "0004018264",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6847,9 +6872,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“내 장례는 이렇게” 뜻 알린건 4명 중 1명뿐",
-   "url": "https://n.news.naver.com/article/023/0004018264",
-   "articleId": "0004018264",
+   "title": "“추모는 없고 육개장만 있는 장례식… 빈소 대신 고인 기억하는 1시간 갖자”",
+   "url": "https://n.news.naver.com/article/023/0004018263",
+   "articleId": "0004018263",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6861,11 +6886,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018259.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018258.jpg?type=nf264_176",
    "column": null,
-   "title": "서울시, 국가유산청에 “개발 규제 안 풀면 한양도성 세계유산 철회”",
-   "url": "https://n.news.naver.com/article/023/0004018259",
-   "articleId": "0004018259",
+   "title": "‘홈플러스 수사’ 1년8개월 만에 마무리… MBK 김병주는 무혐의",
+   "url": "https://n.news.naver.com/article/023/0004018258",
+   "articleId": "0004018258",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6879,9 +6904,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "의성·보은·제천·정선에 새 교정시설 짓기로",
-   "url": "https://n.news.naver.com/article/023/0004018257",
-   "articleId": "0004018257",
+   "title": "서울시, 국가유산청에 “개발 규제 안 풀면 한양도성 세계유산 철회”",
+   "url": "https://n.news.naver.com/article/023/0004018259",
+   "articleId": "0004018259",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6895,9 +6920,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘홈플러스 수사’ 1년8개월 만에 마무리… MBK 김병주는 무혐의",
-   "url": "https://n.news.naver.com/article/023/0004018258",
-   "articleId": "0004018258",
+   "title": "의성·보은·제천·정선에 새 교정시설 짓기로",
+   "url": "https://n.news.naver.com/article/023/0004018257",
+   "articleId": "0004018257",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6924,6 +6949,22 @@
    "page": "A12",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018255.jpg?type=nf264_176",
+   "column": null,
+   "title": "네이처·석학 논문도 조작? AI, 1만편 의혹 제기",
+   "url": "https://n.news.naver.com/article/023/0004018255",
+   "articleId": "0004018255",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-30",
+   "page": "A12",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -6938,7 +6979,7 @@
    "pressName": "조선일보",
    "date": "2026-12-30",
    "page": "A12",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -6946,22 +6987,6 @@
    "title": "정부, 2030년까지 노인·장애인 113만명에 통합돌봄",
    "url": "https://n.news.naver.com/article/023/0004018253",
    "articleId": "0004018253",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-30",
-   "page": "A12",
-   "pageOrder": 3,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "네이처·석학 논문도 조작? AI, 1만편 의혹 제기",
-   "url": "https://n.news.naver.com/article/023/0004018255",
-   "articleId": "0004018255",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7055,9 +7080,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[부음] 김영준 별세 외",
-   "url": "https://n.news.naver.com/article/023/0004018240",
-   "articleId": "0004018240",
+   "title": "[인사] 더투데이 외",
+   "url": "https://n.news.naver.com/article/023/0004018241",
+   "articleId": "0004018241",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7071,9 +7096,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[인사] 더투데이 외",
-   "url": "https://n.news.naver.com/article/023/0004018241",
-   "articleId": "0004018241",
+   "title": "[부음] 김영준 별세 외",
+   "url": "https://n.news.naver.com/article/023/0004018240",
+   "articleId": "0004018240",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7083,6 +7108,22 @@
    "date": "2026-12-30",
    "page": "A18",
    "pageOrder": 4,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "심장혈관흉부외과학회 신임 이사장에 윤영남",
+   "url": "https://n.news.naver.com/article/023/0004018245",
+   "articleId": "0004018245",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-30",
+   "page": "A18",
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7098,7 +7139,7 @@
    "pressName": "조선일보",
    "date": "2026-12-30",
    "page": "A18",
-   "pageOrder": 5,
+   "pageOrder": 6,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7106,22 +7147,6 @@
    "title": "밥 나누며 쌓은 情… 쪽방촌 주민들 이젠 식구됐죠",
    "url": "https://n.news.naver.com/article/023/0004018243",
    "articleId": "0004018243",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-30",
-   "page": "A18",
-   "pageOrder": 6,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "심장혈관흉부외과학회 신임 이사장에 윤영남",
-   "url": "https://n.news.naver.com/article/023/0004018245",
-   "articleId": "0004018245",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7149,11 +7174,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018239.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018238.jpg?type=nf264_176",
    "column": null,
-   "title": "언제 도장 찍나… 소속팀 못 찾는 FA 7명",
-   "url": "https://n.news.naver.com/article/023/0004018239",
-   "articleId": "0004018239",
+   "title": "도박 광고 ‘꼼수’ 막는다… 英 “무허가 업체 후원 금지”",
+   "url": "https://n.news.naver.com/article/023/0004018238",
+   "articleId": "0004018238",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7167,9 +7192,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "도박 광고 ‘꼼수’ 막는다… 英 “무허가 업체 후원 금지”",
-   "url": "https://n.news.naver.com/article/023/0004018238",
-   "articleId": "0004018238",
+   "title": "언제 도장 찍나… 소속팀 못 찾는 FA 7명",
+   "url": "https://n.news.naver.com/article/023/0004018239",
+   "articleId": "0004018239",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7748,7 +7773,6 @@
    "articleId": "0003576078",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003576082",
@@ -7756,7 +7780,8 @@
      "title": "[사설] 공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
      "url": "https://n.news.naver.com/article/025/0003576082"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7802,7 +7827,9 @@
    "url": "https://n.news.naver.com/article/025/0003576106",
    "articleId": "0003576106",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": []
   },
   {
    "press": "025",
@@ -7819,8 +7846,8 @@
    "articleId": "0003576076",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -8960,7 +8987,8 @@
      "title": "미 민주, 쿠바 공습에 “트럼프 탄핵”…공화 “중국에 대만 침공 명분 줘”",
      "url": "https://n.news.naver.com/article/028/0002839060"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8977,7 +9005,6 @@
    "articleId": "0002839120",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002839123",
@@ -8991,7 +9018,8 @@
      "title": "[사설] 소득세 물가연동제 도입, 과세기반 약화는 어떡할 건가",
      "url": "https://n.news.naver.com/article/028/0002839104"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9008,8 +9036,8 @@
    "articleId": "0002839125",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9938,8 +9966,8 @@
    "articleId": "0003492065",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9956,8 +9984,8 @@
    "articleId": "0003492064",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9974,7 +10002,6 @@
    "articleId": "0003492062",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003492056",
@@ -9982,7 +10009,8 @@
      "title": "헌재 “이재명 사건 검토 누가 지시했나”…조희대 측 “답변 불가”",
      "url": "https://n.news.naver.com/article/032/0003492056"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9999,8 +10027,8 @@
    "articleId": "0003492063",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
