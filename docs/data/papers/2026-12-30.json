@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "collectedAt": "2026-12-30T01:40:51",
+ "collectedAt": "2026-12-30T02:11:29",
  "articles": [
   {
    "press": "009",
@@ -2764,7 +2764,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/29/5371029.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/015/2026/12/29/5371024.jpg?type=nf264_176",
+   "column": null,
+   "title": "\"식사는 하셨어요?\"…80세 독거노인에게 생긴 특별한 말벗",
+   "url": "https://n.news.naver.com/article/015/0005371024",
+   "articleId": "0005371024",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "015",
+   "pressName": "한국경제",
+   "date": "2026-12-30",
+   "page": "A15",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "오픈AI에 맞선 엔비디아, 내년 초대형 AI 출시",
    "url": "https://n.news.naver.com/article/015/0005371029",
@@ -2777,7 +2793,7 @@
    "pressName": "한국경제",
    "date": "2026-12-30",
    "page": "A15",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -2793,7 +2809,7 @@
    "pressName": "한국경제",
    "date": "2026-12-30",
    "page": "A15",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -2801,22 +2817,6 @@
    "title": "넷리스트 \"삼성·마이크론서 15억달러 특허료 수입\"",
    "url": "https://n.news.naver.com/article/015/0005371021",
    "articleId": "0005371021",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "015",
-   "pressName": "한국경제",
-   "date": "2026-12-30",
-   "page": "A15",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "\"식사는 하셨어요?\"…80세 독거노인에게 생긴 특별한 말벗",
-   "url": "https://n.news.naver.com/article/015/0005371024",
-   "articleId": "0005371024",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4377,7 +4377,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "강남 유학원, 억대 금품 받고 美대입시험 부정행위 주도",
+   "title": "美대입시험서도 무더기 부정행위… 문제 사전유출, 강사가 대리 응시도",
    "url": "https://n.news.naver.com/article/020/0003773374",
    "articleId": "0003773374",
    "seriesKey": null,
@@ -5049,9 +5049,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "왕실 우물, 제사에 쓰인 토기… 백제 한성 역사 한눈에",
-   "url": "https://n.news.naver.com/article/020/0003773388",
-   "articleId": "0003773388",
+   "title": "수지가 제안해 만든 영화…“모순 드러나는 인물에 끌려”",
+   "url": "https://n.news.naver.com/article/020/0003773390",
+   "articleId": "0003773390",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5065,9 +5065,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "세계인 눈길 사로잡은 전통 ‘갓’ 국가유산 된다",
-   "url": "https://n.news.naver.com/article/020/0003773389",
-   "articleId": "0003773389",
+   "title": "왕실 우물, 제사에 쓰인 토기… 백제 한성 역사 한눈에",
+   "url": "https://n.news.naver.com/article/020/0003773388",
+   "articleId": "0003773388",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5081,9 +5081,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“인간의 모순-복잡함 드러나는 인물 찾아다녔죠”",
-   "url": "https://n.news.naver.com/article/020/0003773390",
-   "articleId": "0003773390",
+   "title": "세계인 눈길 사로잡은 전통 ‘갓’ 국가유산 된다",
+   "url": "https://n.news.naver.com/article/020/0003773389",
+   "articleId": "0003773389",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7812,7 +7812,8 @@
      "title": "트럼프 밀담까지? 입술 읽는다는 ‘AI 독순술’의 거짓말",
      "url": "https://n.news.naver.com/article/025/0003576108"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
