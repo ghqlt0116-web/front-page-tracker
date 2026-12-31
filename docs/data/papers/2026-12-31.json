@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "collectedAt": "2026-12-31T00:58:43",
+ "collectedAt": "2026-12-31T01:22:07",
  "articles": [
   {
    "press": "009",
@@ -6188,31 +6188,31 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018509.jpg?type=nf600_340",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018508.jpg?type=nf600_340",
    "column": null,
-   "title": "100개 대학서 ‘탄핵 규탄 학생총회’... 좌·우도 영·호남도 한목소리",
-   "url": "https://n.news.naver.com/article/023/0004018509",
-   "articleId": "0004018509",
+   "title": "‘핵보유국 인정’ 내걸고… 김정은, 트럼프에 대화 손짓",
+   "url": "https://n.news.naver.com/article/023/0004018508",
+   "articleId": "0004018508",
    "seriesKey": null,
    "seriesType": null,
    "related": [
     {
-     "articleId": "0004018491",
-     "page": "A10",
-     "title": "‘탄핵 규탄’ 뺀 제주대 학생회장 분노한 학생들에게 탄핵 당했다",
-     "url": "https://n.news.naver.com/article/023/0004018491"
+     "articleId": "0004018357",
+     "page": "A6",
+     "title": "트럼프, “미국 인내심도 한계가 있다...쿠바 자유롭게 할 것”",
+     "url": "https://n.news.naver.com/article/023/0004018357"
     },
     {
-     "articleId": "0004018435",
-     "page": "A31",
-     "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
-     "url": "https://n.news.naver.com/article/023/0004018435"
+     "articleId": "0004018494",
+     "page": "A8",
+     "title": "美민주 ‘쿠바 추가공격 금지’ 다음주 표결… MAGA도 “트럼프에 또 속아”",
+     "url": "https://n.news.naver.com/article/023/0004018494"
     },
     {
-     "articleId": "0004018503",
-     "page": "A4",
-     "title": "“탄핵 인용 자신없다” 밝힌 김의겸… 강경파 공격에 소추단 사임",
-     "url": "https://n.news.naver.com/article/023/0004018503"
+     "articleId": "0004018506",
+     "page": "A2",
+     "title": "김정은 “한국에 철저한 무시와 압도적 대응”… 李 페이스메이커 구상 난항",
+     "url": "https://n.news.naver.com/article/023/0004018506"
     }
    ],
    "searchDone": true
@@ -6264,17 +6264,29 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘李 공소취소’ 여지 남겼던 이정현, 검찰총장 후보에",
-   "url": "https://n.news.naver.com/article/023/0004018507",
-   "articleId": "0004018507",
+   "title": "100개 대학서 ‘탄핵 규탄 학생총회’... 좌·우도 영·호남도 한목소리",
+   "url": "https://n.news.naver.com/article/023/0004018509",
+   "articleId": "0004018509",
    "seriesKey": null,
    "seriesType": null,
    "related": [
     {
-     "articleId": "0004018492",
+     "articleId": "0004018491",
      "page": "A10",
-     "title": "이정현, 청문회때 “대북 송금 수사 방식 잘못, 속죄가 검사 도리”",
-     "url": "https://n.news.naver.com/article/023/0004018492"
+     "title": "‘탄핵 규탄’ 뺀 제주대 학생회장 분노한 학생들에게 탄핵 당했다",
+     "url": "https://n.news.naver.com/article/023/0004018491"
+    },
+    {
+     "articleId": "0004018435",
+     "page": "A31",
+     "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
+     "url": "https://n.news.naver.com/article/023/0004018435"
+    },
+    {
+     "articleId": "0004018503",
+     "page": "A4",
+     "title": "“탄핵 인용 자신없다” 밝힌 김의겸… 강경파 공격에 소추단 사임",
+     "url": "https://n.news.naver.com/article/023/0004018503"
     }
    ],
    "searchDone": true
@@ -6289,29 +6301,17 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘핵보유국 인정’ 내걸고… 김정은, 트럼프에 대화 손짓",
-   "url": "https://n.news.naver.com/article/023/0004018508",
-   "articleId": "0004018508",
+   "title": "‘李 공소취소’ 여지 남겼던 이정현, 검찰총장 후보에",
+   "url": "https://n.news.naver.com/article/023/0004018507",
+   "articleId": "0004018507",
    "seriesKey": null,
    "seriesType": null,
    "related": [
     {
-     "articleId": "0004018357",
-     "page": "A6",
-     "title": "트럼프, “미국 인내심도 한계가 있다...쿠바 자유롭게 할 것”",
-     "url": "https://n.news.naver.com/article/023/0004018357"
-    },
-    {
-     "articleId": "0004018494",
-     "page": "A8",
-     "title": "美민주 ‘쿠바 추가공격 금지’ 다음주 표결… MAGA도 “트럼프에 또 속아”",
-     "url": "https://n.news.naver.com/article/023/0004018494"
-    },
-    {
-     "articleId": "0004018506",
-     "page": "A2",
-     "title": "김정은 “한국에 철저한 무시와 압도적 대응”… 李 페이스메이커 구상 난항",
-     "url": "https://n.news.naver.com/article/023/0004018506"
+     "articleId": "0004018492",
+     "page": "A10",
+     "title": "이정현, 청문회때 “대북 송금 수사 방식 잘못, 속죄가 검사 도리”",
+     "url": "https://n.news.naver.com/article/023/0004018492"
     }
    ],
    "searchDone": true
@@ -6340,11 +6340,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018504.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018505.jpg?type=nf264_176",
    "column": null,
-   "title": "복지수당 밀리고 출생신고 막혔다, 지구촌 연말 ‘해킹 쇼크’",
-   "url": "https://n.news.naver.com/article/023/0004018504",
-   "articleId": "0004018504",
+   "title": "‘가중치’까지 유출됐다면… “AI 두뇌 통째 훔친 격”",
+   "url": "https://n.news.naver.com/article/023/0004018505",
+   "articleId": "0004018505",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6358,9 +6358,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "‘가중치’까지 유출됐다면… “AI 두뇌 통째 훔친 격”",
-   "url": "https://n.news.naver.com/article/023/0004018505",
-   "articleId": "0004018505",
+   "title": "복지수당 밀리고 출생신고 막혔다, 지구촌 연말 ‘해킹 쇼크’",
+   "url": "https://n.news.naver.com/article/023/0004018504",
+   "articleId": "0004018504",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6372,11 +6372,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018503.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018501.jpg?type=nf264_176",
    "column": null,
-   "title": "“탄핵 인용 자신없다” 밝힌 김의겸… 강경파 공격에 소추단 사임",
-   "url": "https://n.news.naver.com/article/023/0004018503",
-   "articleId": "0004018503",
+   "title": "김민석 “강릉 보궐선거로 재신임? 서울시장 얘기한 것”",
+   "url": "https://n.news.naver.com/article/023/0004018501",
+   "articleId": "0004018501",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6390,9 +6390,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "김민석 “강릉 보궐선거로 재신임? 서울시장 얘기한 것”",
-   "url": "https://n.news.naver.com/article/023/0004018501",
-   "articleId": "0004018501",
+   "title": "학생들 “탄핵은 비상벨, 아무 때나 누르는 초인종 아냐”",
+   "url": "https://n.news.naver.com/article/023/0004018502",
+   "articleId": "0004018502",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6406,9 +6406,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "학생들 “탄핵은 비상벨, 아무 때나 누르는 초인종 아냐”",
-   "url": "https://n.news.naver.com/article/023/0004018502",
-   "articleId": "0004018502",
+   "title": "“탄핵 인용 자신없다” 밝힌 김의겸… 강경파 공격에 소추단 사임",
+   "url": "https://n.news.naver.com/article/023/0004018503",
+   "articleId": "0004018503",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6500,11 +6500,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018495.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018494.jpg?type=nf264_176",
    "column": null,
-   "title": "67년 美제재 버텨낸 쿠바의 ‘3대 생존 공식’… 이번엔 쉽지 않다",
-   "url": "https://n.news.naver.com/article/023/0004018495",
-   "articleId": "0004018495",
+   "title": "美민주 ‘쿠바 추가공격 금지’ 다음주 표결… MAGA도 “트럼프에 또 속아”",
+   "url": "https://n.news.naver.com/article/023/0004018494",
+   "articleId": "0004018494",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6518,9 +6518,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "美민주 ‘쿠바 추가공격 금지’ 다음주 표결… MAGA도 “트럼프에 또 속아”",
-   "url": "https://n.news.naver.com/article/023/0004018494",
-   "articleId": "0004018494",
+   "title": "67년 美제재 버텨낸 쿠바의 ‘3대 생존 공식’… 이번엔 쉽지 않다",
+   "url": "https://n.news.naver.com/article/023/0004018495",
+   "articleId": "0004018495",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6532,7 +6532,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018517.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018492.jpg?type=nf264_176",
+   "column": null,
+   "title": "이정현, 청문회때 “대북 송금 수사 방식 잘못, 속죄가 검사 도리”",
+   "url": "https://n.news.naver.com/article/023/0004018492",
+   "articleId": "0004018492",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-31",
+   "page": "A10",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "[단독] 이화영의 가석방 총력전… 헌법소원 이어 판결 해석까지 신청",
    "url": "https://n.news.naver.com/article/023/0004018517",
@@ -6545,7 +6561,7 @@
    "pressName": "조선일보",
    "date": "2026-12-31",
    "page": "A10",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -6561,7 +6577,7 @@
    "pressName": "조선일보",
    "date": "2026-12-31",
    "page": "A10",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -6569,22 +6585,6 @@
    "title": "‘탄핵 규탄’ 뺀 제주대 학생회장 분노한 학생들에게 탄핵 당했다",
    "url": "https://n.news.naver.com/article/023/0004018491",
    "articleId": "0004018491",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-31",
-   "page": "A10",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "이정현, 청문회때 “대북 송금 수사 방식 잘못, 속죄가 검사 도리”",
-   "url": "https://n.news.naver.com/article/023/0004018492",
-   "articleId": "0004018492",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7396,7 +7396,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018447.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018518.jpg?type=nf264_176",
+   "column": null,
+   "title": "[단독] 모두의 AI ‘에이닷올’ 답변 출처 논란… 검색 순위 높은 문서 활용하도록 설계",
+   "url": "https://n.news.naver.com/article/023/0004018518",
+   "articleId": "0004018518",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-31",
+   "page": "B4",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "간·골수까지… 주사 한 방으로 유전병 고친다",
    "url": "https://n.news.naver.com/article/023/0004018447",
@@ -7409,7 +7425,7 @@
    "pressName": "조선일보",
    "date": "2026-12-31",
    "page": "B4",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7425,7 +7441,7 @@
    "pressName": "조선일보",
    "date": "2026-12-31",
    "page": "B4",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7441,7 +7457,7 @@
    "pressName": "조선일보",
    "date": "2026-12-31",
    "page": "B4",
-   "pageOrder": 4,
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -7449,22 +7465,6 @@
    "title": "‘소비자가 선택한 2027 최고의 브랜드’ 시상식",
    "url": "https://n.news.naver.com/article/023/0004018451",
    "articleId": "0004018451",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-31",
-   "page": "B4",
-   "pageOrder": 5,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "[단독] 모두의 AI ‘에이닷올’ 답변 출처 논란… 검색 순위 높은 문서 활용하도록 설계",
-   "url": "https://n.news.naver.com/article/023/0004018518",
-   "articleId": "0004018518",
    "seriesKey": null,
    "seriesType": null
   },
@@ -9005,7 +9005,8 @@
      "title": "루비오 “쿠바 지배 원치 않아…국민이 지도자 뽑아야”",
      "url": "https://n.news.naver.com/article/028/0002839304"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9271,7 +9272,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/30/2839167.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/028/2026/12/30/2839280.jpg?type=nf264_176",
+   "column": null,
+   "title": "억울한 사연 밝혀줄 댕냥이들의 ‘국과수’",
+   "url": "https://n.news.naver.com/article/028/0002839280",
+   "articleId": "0002839280",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "028",
+   "pressName": "한겨레",
+   "date": "2026-12-31",
+   "page": "12",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "기간제 폭행·성희롱…‘갑질 의혹’ 광주 사립고 특별감사",
    "url": "https://n.news.naver.com/article/028/0002839167",
@@ -9284,7 +9301,7 @@
    "pressName": "한겨레",
    "date": "2026-12-31",
    "page": "12",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -9300,7 +9317,7 @@
    "pressName": "한겨레",
    "date": "2026-12-31",
    "page": "12",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -9308,22 +9325,6 @@
    "title": "광주비엔날레 이사회, ‘대만관 논란’ 책임 물어 대표이사 해임",
    "url": "https://n.news.naver.com/article/028/0002839244",
    "articleId": "0002839244",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "028",
-   "pressName": "한겨레",
-   "date": "2026-12-31",
-   "page": "12",
-   "pageOrder": 4,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "주차장서 죽은 고양이들, 수의사가 부검…차에 치였나 학대당했나",
-   "url": "https://n.news.naver.com/article/028/0002839280",
-   "articleId": "0002839280",
    "seriesKey": null,
    "seriesType": null
   },
@@ -9835,7 +9836,8 @@
      "title": "[사설]김정은 ‘핵 집착과 한국 적대’, 새해에도 입구 찾기 힘든 한반도 평화",
      "url": "https://n.news.naver.com/article/032/0003492233"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9859,7 +9861,8 @@
      "title": "트럼프, 이스라엘의 “쿠바에 이란 드론” 첩보 믿고 공격 나섰나",
      "url": "https://n.news.naver.com/article/032/0003492317"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -9899,7 +9902,22 @@
    "url": "https://n.news.naver.com/article/032/0003492352",
    "articleId": "0003492352",
    "seriesKey": null,
-   "seriesType": null
+   "seriesType": null,
+   "searchDone": true,
+   "related": [
+    {
+     "articleId": "0003492228",
+     "page": "A27",
+     "title": "[사설]이정현 검찰총장 내정자, 민심의 정치 중립 우려 깊이 새기길",
+     "url": "https://n.news.naver.com/article/032/0003492228"
+    },
+    {
+     "articleId": "0003492332",
+     "page": "A10",
+     "title": "공소청 ‘조정 유예’ 종료…수사서 손 뗀 검사들",
+     "url": "https://n.news.naver.com/article/032/0003492332"
+    }
+   ]
   },
   {
    "press": "032",
