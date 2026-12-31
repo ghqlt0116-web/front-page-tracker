@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "collectedAt": "2026-12-31T01:54:45",
+ "collectedAt": "2026-12-31T02:46:34",
  "articles": [
   {
    "press": "009",
@@ -7012,11 +7012,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018465.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018425.jpg?type=nf264_176",
    "column": null,
-   "title": "[리빙포인트]  건조한 피부엔 미역 목욕",
-   "url": "https://n.news.naver.com/article/023/0004018465",
-   "articleId": "0004018465",
+   "title": "[박찬용의 물건만담] 꿈속 ‘짐꾼 로봇’, 이제 사무실에 하나 사다놓을까?",
+   "url": "https://n.news.naver.com/article/023/0004018425",
+   "articleId": "0004018425",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7030,9 +7030,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[박찬용의 물건만담] 꿈속 ‘짐꾼 로봇’, 이제 사무실에 하나 사다놓을까?",
-   "url": "https://n.news.naver.com/article/023/0004018425",
-   "articleId": "0004018425",
+   "title": "[윤희영의 News English] 작심삼일의 굴레를 끊어내려면",
+   "url": "https://n.news.naver.com/article/023/0004018426",
+   "articleId": "0004018426",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7046,9 +7046,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[윤희영의 News English] 작심삼일의 굴레를 끊어내려면",
-   "url": "https://n.news.naver.com/article/023/0004018426",
-   "articleId": "0004018426",
+   "title": "[리빙포인트]  건조한 피부엔 미역 목욕",
+   "url": "https://n.news.naver.com/article/023/0004018465",
+   "articleId": "0004018465",
    "seriesKey": null,
    "seriesType": null
   },
