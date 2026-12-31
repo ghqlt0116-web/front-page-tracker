@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "collectedAt": "2026-12-31T00:36:48",
+ "collectedAt": "2026-12-31T00:58:43",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005784932",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005784879",
@@ -25,7 +24,8 @@
      "title": "네이버·두나무 결합 불허, 독과점 막으려다 핀테크 혁신 막을라 [사설]",
      "url": "https://n.news.naver.com/article/009/0005784879"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -42,8 +42,8 @@
    "articleId": "0005784933",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -60,7 +60,6 @@
    "articleId": "0005784936",
    "seriesKey": "009:2027신년기획",
    "seriesType": "기획",
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005784951",
@@ -74,7 +73,8 @@
      "title": "[2027 신년기획] R&D 투자 늘려도 모자랄 판에 기업 65% \"예산 줄이거나 유지\"",
      "url": "https://n.news.naver.com/article/009/0005784949"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -91,7 +91,6 @@
    "articleId": "0005784934",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005784938",
@@ -111,7 +110,8 @@
      "title": "'버티기' 돌입한 쿠바 지도부 … 밖으론 항전, 안으론 주민 단속",
      "url": "https://n.news.naver.com/article/009/0005784856"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -128,8 +128,8 @@
    "articleId": "0005784935",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -146,7 +146,6 @@
    "articleId": "0005784931",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005784870",
@@ -154,7 +153,8 @@
      "title": "金, ICBM 과시하며 트럼프에 대화 손짓",
      "url": "https://n.news.naver.com/article/009/0005784870"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1899,8 +1899,8 @@
    "articleId": "0005371573",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1917,7 +1917,6 @@
    "articleId": "0005371575",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005371704",
@@ -1931,7 +1930,8 @@
      "title": "'압도적 1위간 결합'이 문제라는 공정위",
      "url": "https://n.news.naver.com/article/015/0005371558"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1948,7 +1948,6 @@
    "articleId": "0005371572",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005371507",
@@ -1968,7 +1967,8 @@
      "title": "서울 오는 RCO, 정명훈·정경화 한 무대에",
      "url": "https://n.news.naver.com/article/015/0005371598"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1985,8 +1985,8 @@
    "articleId": "0005371716",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -4099,7 +4099,6 @@
    "articleId": "0003773669",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003773685",
@@ -4119,7 +4118,8 @@
      "title": "“ICBM 올해 3곳 전개, 내달 이동식 추가”… 김정은, 美본토 겨냥 상시 실전능력 과시",
      "url": "https://n.news.naver.com/article/020/0003773713"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4136,8 +4136,8 @@
    "articleId": "0003773705",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4154,7 +4154,6 @@
    "articleId": "0003773651",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003773667",
@@ -4174,7 +4173,8 @@
      "title": "정부, 내년 4.6조 출자해 ‘프런티어 AI’ 개발 기업 출범",
      "url": "https://n.news.naver.com/article/020/0003773715"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4191,8 +4191,8 @@
    "articleId": "0003773704",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4209,8 +4209,8 @@
    "articleId": "0003773706",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -5550,7 +5550,7 @@
    "hasThumbnail": true,
    "thumb": "https://mimgnews.pstatic.net/image/origin/020/2026/12/30/3773597.jpg?type=nf264_176",
    "column": null,
-   "title": "“구찌 최상위 고객들은 미쳤다”[횡설수설/이정은]",
+   "title": "[횡설수설/이정은]“구찌 최상위 고객들은 미쳤다”",
    "url": "https://n.news.naver.com/article/020/0003773597",
    "articleId": "0003773597",
    "seriesKey": null,
@@ -6195,7 +6195,6 @@
    "articleId": "0004018509",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004018491",
@@ -6215,7 +6214,8 @@
      "title": "“탄핵 인용 자신없다” 밝힌 김의겸… 강경파 공격에 소추단 사임",
      "url": "https://n.news.naver.com/article/023/0004018503"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6232,7 +6232,6 @@
    "articleId": "0004018510",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004018505",
@@ -6252,7 +6251,8 @@
      "title": "[만물상] AI發 ‘최후의 날’과 벙커",
      "url": "https://n.news.naver.com/article/023/0004018418"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6269,7 +6269,6 @@
    "articleId": "0004018507",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004018492",
@@ -6277,7 +6276,8 @@
      "title": "이정현, 청문회때 “대북 송금 수사 방식 잘못, 속죄가 검사 도리”",
      "url": "https://n.news.naver.com/article/023/0004018492"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6294,7 +6294,6 @@
    "articleId": "0004018508",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004018357",
@@ -6314,7 +6313,8 @@
      "title": "김정은 “한국에 철저한 무시와 압도적 대응”… 李 페이스메이커 구상 난항",
      "url": "https://n.news.naver.com/article/023/0004018506"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -6724,11 +6724,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018416.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018474.jpg?type=nf264_176",
    "column": null,
-   "title": "이병철 삼성 종잣돈 지켰다... 김재명 동서 명예회장 별세",
-   "url": "https://n.news.naver.com/article/023/0004018416",
-   "articleId": "0004018416",
+   "title": "휠라 글로벌 본사까지 삼킨 ‘샐러리맨 신화’",
+   "url": "https://n.news.naver.com/article/023/0004018474",
+   "articleId": "0004018474",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6738,22 +6738,6 @@
    "date": "2026-12-31",
    "page": "A18",
    "pageOrder": 2,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "[부음] 방경자 별세 외",
-   "url": "https://n.news.naver.com/article/023/0004018471",
-   "articleId": "0004018471",
-   "seriesKey": null,
-   "seriesType": null
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2026-12-31",
-   "page": "A18",
-   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -6769,14 +6753,30 @@
    "pressName": "조선일보",
    "date": "2026-12-31",
    "page": "A18",
+   "pageOrder": 3,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "이병철 삼성 종잣돈 지켰다... 김재명 동서 명예회장 별세",
+   "url": "https://n.news.naver.com/article/023/0004018416",
+   "articleId": "0004018416",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2026-12-31",
+   "page": "A18",
    "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "프로골퍼 최혜진, 팬들과 1억 기부… 윤이나도 팬클럽과 2883만원 성금",
-   "url": "https://n.news.naver.com/article/023/0004018473",
-   "articleId": "0004018473",
+   "title": "[부음] 방경자 별세 외",
+   "url": "https://n.news.naver.com/article/023/0004018471",
+   "articleId": "0004018471",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6790,9 +6790,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "휠라 글로벌 본사까지 삼킨 ‘샐러리맨 신화’",
-   "url": "https://n.news.naver.com/article/023/0004018474",
-   "articleId": "0004018474",
+   "title": "프로골퍼 최혜진, 팬들과 1억 기부… 윤이나도 팬클럽과 2883만원 성금",
+   "url": "https://n.news.naver.com/article/023/0004018473",
+   "articleId": "0004018473",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6820,11 +6820,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018468.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018469.jpg?type=nf264_176",
    "column": null,
-   "title": "쿠바 출신 ‘특급 마무리’ 채프먼 “자유 만세”",
-   "url": "https://n.news.naver.com/article/023/0004018468",
-   "articleId": "0004018468",
+   "title": "“메이저 챔피언은 대접이 달라요… 새해 더 잘하려고 올해는 85점”",
+   "url": "https://n.news.naver.com/article/023/0004018469",
+   "articleId": "0004018469",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6838,9 +6838,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“메이저 챔피언은 대접이 달라요… 새해 더 잘하려고 올해는 85점”",
-   "url": "https://n.news.naver.com/article/023/0004018469",
-   "articleId": "0004018469",
+   "title": "쿠바 출신 ‘특급 마무리’ 채프먼 “자유 만세”",
+   "url": "https://n.news.naver.com/article/023/0004018468",
+   "articleId": "0004018468",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7092,11 +7092,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018418.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/30/4018429.jpg?type=nf264_176",
    "column": null,
-   "title": "[만물상] AI發 ‘최후의 날’과 벙커",
-   "url": "https://n.news.naver.com/article/023/0004018418",
-   "articleId": "0004018418",
+   "title": "[데스크에서] 70살까지 일하자는 덴마크",
+   "url": "https://n.news.naver.com/article/023/0004018429",
+   "articleId": "0004018429",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7110,9 +7110,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[데스크에서] 70살까지 일하자는 덴마크",
-   "url": "https://n.news.naver.com/article/023/0004018429",
-   "articleId": "0004018429",
+   "title": "[만물상] AI發 ‘최후의 날’과 벙커",
+   "url": "https://n.news.naver.com/article/023/0004018418",
+   "articleId": "0004018418",
    "seriesKey": null,
    "seriesType": null
   },
@@ -7627,7 +7627,6 @@
    "articleId": "0003576383",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003576373",
@@ -7635,7 +7634,8 @@
      "title": "YTN 또 안갯속…3200억 인수금액 감당할 투자자 없다",
      "url": "https://n.news.naver.com/article/025/0003576373"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7652,7 +7652,6 @@
    "articleId": "0003576392",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003576393",
@@ -7660,7 +7659,8 @@
      "title": "[사설] 친정권 검찰총장 후보자 발탁, 공소취소 라인업 완성인가",
      "url": "https://n.news.naver.com/article/025/0003576393"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7677,8 +7677,8 @@
    "articleId": "0003576390",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7818,7 +7818,7 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다, 왜",
+   "title": "“조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다",
    "url": "https://n.news.naver.com/article/025/0003576406",
    "articleId": "0003576406",
    "seriesKey": null,
@@ -8911,7 +8911,6 @@
    "articleId": "0002839255",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002839256",
@@ -8919,7 +8918,8 @@
      "title": "김정은, ICBM 배치 형태·시기 언급…‘핵보유국 굳히기’ 의도",
      "url": "https://n.news.naver.com/article/028/0002839256"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8936,7 +8936,6 @@
    "articleId": "0002839257",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002839306",
@@ -8944,7 +8943,8 @@
      "title": "‘대북송금 수사’ 사과 이정현 검찰총장 후보로…“막중한 책임감 느껴”",
      "url": "https://n.news.naver.com/article/028/0002839306"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -8961,7 +8961,6 @@
    "articleId": "0002839277",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0002839307",
@@ -8969,7 +8968,8 @@
      "title": "‘YTN 민영화’ 2년10개월 만에 뒤집혀…법정 공방 불씨 남아",
      "url": "https://n.news.naver.com/article/028/0002839307"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -9916,7 +9916,8 @@
    "articleId": "0003492356",
    "seriesKey": null,
    "seriesType": null,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -10213,6 +10214,22 @@
    "page": "A10",
    "pageOrder": 1,
    "isTop": true,
+   "hasThumbnail": true,
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/31/3492365.jpg?type=nf264_176",
+   "column": null,
+   "title": "[단독]“브로커 피하려 캄보디아 택했다”던 경주시···결국 브로커 낀 거래였나",
+   "url": "https://n.news.naver.com/article/032/0003492365",
+   "articleId": "0003492365",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-31",
+   "page": "A10",
+   "pageOrder": 2,
+   "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
@@ -10227,7 +10244,7 @@
    "pressName": "경향신문",
    "date": "2026-12-31",
    "page": "A10",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10243,7 +10260,7 @@
    "pressName": "경향신문",
    "date": "2026-12-31",
    "page": "A10",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10259,7 +10276,7 @@
    "pressName": "경향신문",
    "date": "2026-12-31",
    "page": "A10",
-   "pageOrder": 4,
+   "pageOrder": 5,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10275,7 +10292,7 @@
    "pressName": "경향신문",
    "date": "2026-12-31",
    "page": "A10",
-   "pageOrder": 5,
+   "pageOrder": 6,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -10914,6 +10931,38 @@
    "press": "032",
    "pressName": "경향신문",
    "date": "2026-12-31",
+   "page": "A23",
+   "pageOrder": 6,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "한국춤평론가상 작품상에 정형일 안무 ‘카르멘’",
+   "url": "https://n.news.naver.com/article/032/0003492131",
+   "articleId": "0003492131",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-31",
+   "page": "A23",
+   "pageOrder": 7,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "‘도쿄에 원전을!’ 히로세 다카시 별세",
+   "url": "https://n.news.naver.com/article/032/0003492072",
+   "articleId": "0003492072",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-31",
    "page": "A24",
    "pageOrder": 1,
    "isTop": true,
@@ -11014,7 +11063,23 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/30/3492285.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/032/2026/12/30/3492171.jpg?type=nf264_176",
+   "column": null,
+   "title": "[경향의 눈]헌정사 ‘별의 순간’이 스러지고 있다",
+   "url": "https://n.news.naver.com/article/032/0003492171",
+   "articleId": "0003492171",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2026-12-31",
+   "page": "A26",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
    "column": null,
    "title": "[겨를]따뜻한 식사 같은 새해를",
    "url": "https://n.news.naver.com/article/032/0003492285",
@@ -11027,7 +11092,7 @@
    "pressName": "경향신문",
    "date": "2026-12-31",
    "page": "A26",
-   "pageOrder": 2,
+   "pageOrder": 3,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
@@ -11043,7 +11108,7 @@
    "pressName": "경향신문",
    "date": "2026-12-31",
    "page": "A26",
-   "pageOrder": 3,
+   "pageOrder": 4,
    "isTop": false,
    "hasThumbnail": false,
    "thumb": null,
