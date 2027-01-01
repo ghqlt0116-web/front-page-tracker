@@ -1,6 +1,950 @@
 {
  "series": [
   {
+   "seriesKey": "025:중앙일보신년여론조사",
+   "press": "025",
+   "pressName": "중앙일보",
+   "name": "중앙일보 신년 여론조사",
+   "seriesType": "기획",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2026-01-01",
+     "page": "A1",
+     "column": null,
+     "title": "경기·부산 여당 압도…서울 초접전, 누구도 안심 못 한다 [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003493813",
+     "articleId": "0003493813"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2026-01-01",
+     "page": "A4",
+     "column": null,
+     "title": "오세훈 37% 정원오 34%… 대통령 칭찬이 서울 흔든다  [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003493809",
+     "articleId": "0003493809"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2026-01-01",
+     "page": "A4",
+     "column": null,
+     "title": "경기, 누가 나와도 與 강세…범여권 적합도 김동연 21 추미애 20 [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003493812",
+     "articleId": "0003493812"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2026-01-01",
+     "page": "A5",
+     "column": null,
+     "title": "전재수 39% 박형준 30%…부산, 통일교 논란에도 안 흔들렸다 [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003493810",
+     "articleId": "0003493810"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A1",
+     "column": null,
+     "title": "내년 총선 “여당 지지” 39% “야당” 50%…李 긍정 35% 부정 61% [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003576681",
+     "articleId": "0003576681"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A4",
+     "column": null,
+     "title": "대통령 지지율, 20대서 최저…가장 큰 이유는 대법원장 탄핵 [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003576682",
+     "articleId": "0003576682"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A5",
+     "column": null,
+     "title": "차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003576684",
+     "articleId": "0003576684"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A5",
+     "column": null,
+     "title": "여야 리더십 실종…“잘하고 있다” 김민석 22% 장동혁 24% [중앙일보 신년 여론조사]",
+     "url": "https://n.news.naver.com/article/025/0003576683",
+     "articleId": "0003576683"
+    }
+   ],
+   "firstDate": "2026-01-01",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "020:이준식의한시한수",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "이준식의 한시 한 수",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "349",
+     "ord": 349,
+     "isEnd": false,
+     "date": "2026-01-02",
+     "page": "A31",
+     "column": null,
+     "title": "아버지의 노파심[이준식의 한시 한 수]〈349〉",
+     "url": "https://n.news.naver.com/article/020/0003686206",
+     "articleId": "0003686206"
+    },
+    {
+     "label": "350",
+     "ord": 350,
+     "isEnd": false,
+     "date": "2026-01-09",
+     "page": "A31",
+     "column": null,
+     "title": "회한의 겨울[이준식의 한시 한 수]〈350〉",
+     "url": "https://n.news.naver.com/article/020/0003687978",
+     "articleId": "0003687978"
+    },
+    {
+     "label": "388",
+     "ord": 388,
+     "isEnd": false,
+     "date": "2026-10-09",
+     "page": "A27",
+     "column": null,
+     "title": "가난한 술꾼의 위안[이준식의 한시 한 수]〈388〉",
+     "url": "https://n.news.naver.com/article/020/0003753789",
+     "articleId": "0003753789"
+    },
+    {
+     "label": "389",
+     "ord": 389,
+     "isEnd": false,
+     "date": "2026-10-16",
+     "page": "A31",
+     "column": 1,
+     "title": "만나야 울린다[이준식의 한시 한 수]〈389〉",
+     "url": "https://n.news.naver.com/article/020/0003755309",
+     "articleId": "0003755309"
+    },
+    {
+     "label": "390",
+     "ord": 390,
+     "isEnd": false,
+     "date": "2026-10-23",
+     "page": "A31",
+     "column": null,
+     "title": "붓을 멈추게 한 여자[이준식의 한시 한 수]〈390〉",
+     "url": "https://n.news.naver.com/article/020/0003756994",
+     "articleId": "0003756994"
+    },
+    {
+     "label": "391",
+     "ord": 391,
+     "isEnd": false,
+     "date": "2026-10-30",
+     "page": "A31",
+     "column": null,
+     "title": "산 하나 사이[이준식의 한시 한 수]〈391〉",
+     "url": "https://n.news.naver.com/article/020/0003758769",
+     "articleId": "0003758769"
+    },
+    {
+     "label": "392",
+     "ord": 392,
+     "isEnd": false,
+     "date": "2026-11-06",
+     "page": "A31",
+     "column": null,
+     "title": "국화, 갑옷을 입다[이준식의 한시 한 수]〈392〉",
+     "url": "https://n.news.naver.com/article/020/0003760422",
+     "articleId": "0003760422"
+    },
+    {
+     "label": "393",
+     "ord": 393,
+     "isEnd": false,
+     "date": "2026-11-13",
+     "page": "A31",
+     "column": null,
+     "title": "흔들리지 않는 마음[이준식의 한시 한 수]〈393〉",
+     "url": "https://n.news.naver.com/article/020/0003762140",
+     "articleId": "0003762140"
+    },
+    {
+     "label": "394",
+     "ord": 394,
+     "isEnd": false,
+     "date": "2026-11-20",
+     "page": "A35",
+     "column": null,
+     "title": "새벽까지 한잔[이준식의 한시 한 수]〈394〉",
+     "url": "https://n.news.naver.com/article/020/0003763783",
+     "articleId": "0003763783"
+    },
+    {
+     "label": "395",
+     "ord": 395,
+     "isEnd": false,
+     "date": "2026-11-27",
+     "page": "A35",
+     "column": null,
+     "title": "벗의 거리[이준식의 한시 한 수]〈395〉",
+     "url": "https://n.news.naver.com/article/020/0003765519",
+     "articleId": "0003765519"
+    },
+    {
+     "label": "396",
+     "ord": 396,
+     "isEnd": false,
+     "date": "2026-12-04",
+     "page": "A31",
+     "column": null,
+     "title": "딸을 보내는 밤[이준식의 한시 한 수]〈396〉",
+     "url": "https://n.news.naver.com/article/020/0003767289",
+     "articleId": "0003767289"
+    },
+    {
+     "label": "397",
+     "ord": 397,
+     "isEnd": false,
+     "date": "2026-12-11",
+     "page": "A31",
+     "column": null,
+     "title": "칭찬의 우회로[이준식의 한시 한 수]〈397〉",
+     "url": "https://n.news.naver.com/article/020/0003768901",
+     "articleId": "0003768901"
+    },
+    {
+     "label": "398",
+     "ord": 398,
+     "isEnd": false,
+     "date": "2026-12-18",
+     "page": "A31",
+     "column": null,
+     "title": "망설여지는 이별[이준식의 한시 한 수]〈398〉",
+     "url": "https://n.news.naver.com/article/020/0003770631",
+     "articleId": "0003770631"
+    },
+    {
+     "label": "399",
+     "ord": 399,
+     "isEnd": false,
+     "date": "2026-12-25",
+     "page": "A27",
+     "column": null,
+     "title": "앞 물결의 자리[이준식의 한시 한 수]〈399〉",
+     "url": "https://n.news.naver.com/article/020/0003772411",
+     "articleId": "0003772411"
+    },
+    {
+     "label": "400",
+     "ord": 400,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A31",
+     "column": null,
+     "title": "지금을 아껴라[이준식의 한시 한 수]〈400〉",
+     "url": "https://n.news.naver.com/article/020/0003773859",
+     "articleId": "0003773859"
+    }
+   ],
+   "firstDate": "2026-01-02",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "023:팀알퍼의런던eye",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "팀 알퍼의 런던 Eye",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "17",
+     "ord": 17,
+     "isEnd": false,
+     "date": "2026-01-02",
+     "page": "A30",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [17] 판소리와 판토마임",
+     "url": "https://n.news.naver.com/article/023/0003950403",
+     "articleId": "0003950403"
+    },
+    {
+     "label": "18",
+     "ord": 18,
+     "isEnd": false,
+     "date": "2026-01-09",
+     "page": "A26",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [18] 한국 가위와 문화 쇼크",
+     "url": "https://n.news.naver.com/article/023/0003951837",
+     "articleId": "0003951837"
+    },
+    {
+     "label": "56",
+     "ord": 56,
+     "isEnd": false,
+     "date": "2026-10-09",
+     "page": "A26",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [56] 브렉시트가 남긴 메아리",
+     "url": "https://n.news.naver.com/article/023/0004002863",
+     "articleId": "0004002863"
+    },
+    {
+     "label": "57",
+     "ord": 57,
+     "isEnd": false,
+     "date": "2026-10-16",
+     "page": "A30",
+     "column": 1,
+     "title": "[팀 알퍼의 런던 Eye] [57] 영국의 산책로 ‘풋패스’",
+     "url": "https://n.news.naver.com/article/023/0004004081",
+     "articleId": "0004004081"
+    },
+    {
+     "label": "58",
+     "ord": 58,
+     "isEnd": false,
+     "date": "2026-10-23",
+     "page": "A30",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [58] 침착하되 비상용품 챙겨!",
+     "url": "https://n.news.naver.com/article/023/0004005423",
+     "articleId": "0004005423"
+    },
+    {
+     "label": "59",
+     "ord": 59,
+     "isEnd": false,
+     "date": "2026-10-30",
+     "page": "A30",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [59] 프랑스 시위의 아이러니",
+     "url": "https://n.news.naver.com/article/023/0004006739",
+     "articleId": "0004006739"
+    },
+    {
+     "label": "60",
+     "ord": 60,
+     "isEnd": false,
+     "date": "2026-11-06",
+     "page": "A30",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [60] 불꽃놀이 이면의 권력",
+     "url": "https://n.news.naver.com/article/023/0004008020",
+     "articleId": "0004008020"
+    },
+    {
+     "label": "61",
+     "ord": 61,
+     "isEnd": false,
+     "date": "2026-11-13",
+     "page": "A30",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [61] 세계대전이 남긴 상처",
+     "url": "https://n.news.naver.com/article/023/0004009320",
+     "articleId": "0004009320"
+    },
+    {
+     "label": "62",
+     "ord": 62,
+     "isEnd": false,
+     "date": "2026-11-20",
+     "page": "A34",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [62] 영국인의 취미 ‘건물 개조’",
+     "url": "https://n.news.naver.com/article/023/0004010639",
+     "articleId": "0004010639"
+    },
+    {
+     "label": "63",
+     "ord": 63,
+     "isEnd": false,
+     "date": "2026-11-27",
+     "page": "A34",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [63] 노년엔 한국으로 돌아갈까",
+     "url": "https://n.news.naver.com/article/023/0004011967",
+     "articleId": "0004011967"
+    },
+    {
+     "label": "64",
+     "ord": 64,
+     "isEnd": false,
+     "date": "2026-12-04",
+     "page": "A30",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [64] 영국 크리스마스의 K뷰티",
+     "url": "https://n.news.naver.com/article/023/0004013335",
+     "articleId": "0004013335"
+    },
+    {
+     "label": "65",
+     "ord": 65,
+     "isEnd": false,
+     "date": "2026-12-11",
+     "page": "A34",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [65] 영국 어학연수의 쇠퇴",
+     "url": "https://n.news.naver.com/article/023/0004014665",
+     "articleId": "0004014665"
+    },
+    {
+     "label": "66",
+     "ord": 66,
+     "isEnd": false,
+     "date": "2026-12-18",
+     "page": "A34",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [66] 영국의 ‘엉망진창’ 역사 교육",
+     "url": "https://n.news.naver.com/article/023/0004016030",
+     "articleId": "0004016030"
+    },
+    {
+     "label": "67",
+     "ord": 67,
+     "isEnd": false,
+     "date": "2026-12-25",
+     "page": "A26",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [67] 크리스마스 전통의 위기",
+     "url": "https://n.news.naver.com/article/023/0004017421",
+     "articleId": "0004017421"
+    },
+    {
+     "label": "68",
+     "ord": 68,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A22",
+     "column": null,
+     "title": "[팀 알퍼의 런던 Eye] [68] 1월의 금주 캠페인",
+     "url": "https://n.news.naver.com/article/023/0004018621",
+     "articleId": "0004018621"
+    }
+   ],
+   "firstDate": "2026-01-02",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "020:2027신춘문예",
+   "press": "020",
+   "pressName": "동아일보",
+   "name": "2027 신춘문예",
+   "seriesType": "기획",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A18",
+     "column": null,
+     "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+     "url": "https://n.news.naver.com/article/020/0003773954",
+     "articleId": "0003773954"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A19",
+     "column": null,
+     "title": "[2027 신춘문예]마주할 백지 앞에서 말보다 손이 나가는 시인될 것",
+     "url": "https://n.news.naver.com/article/020/0003773953",
+     "articleId": "0003773953"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A19",
+     "column": null,
+     "title": "[2027 신춘문예]더 잘 듣는 일, 비평이 시작되는 순간",
+     "url": "https://n.news.naver.com/article/020/0003773951",
+     "articleId": "0003773951"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A19",
+     "column": null,
+     "title": "[2027 신춘문예]몇번이고 되뇌니 하나둘 드러난 존재",
+     "url": "https://n.news.naver.com/article/020/0003773952",
+     "articleId": "0003773952"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A20",
+     "column": null,
+     "title": "[2027 신춘문예]마지막 계절까지 쓰는 사람으로 남고 싶다",
+     "url": "https://n.news.naver.com/article/020/0003773950",
+     "articleId": "0003773950"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A22",
+     "column": null,
+     "title": "[2027 신춘문예]멈추지 않고 세상의 허공을 달빛으로 채워갈 것",
+     "url": "https://n.news.naver.com/article/020/0003773955",
+     "articleId": "0003773955"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A22",
+     "column": null,
+     "title": "[2027 신춘문예]묵묵히 하루를 끓여내는 이들의 삶",
+     "url": "https://n.news.naver.com/article/020/0003773947",
+     "articleId": "0003773947"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A22",
+     "column": null,
+     "title": "[2027 신춘문예]우연 같던 일들도 결국엔 필연이었음을",
+     "url": "https://n.news.naver.com/article/020/0003773948",
+     "articleId": "0003773948"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A23",
+     "column": null,
+     "title": "[2027 신춘문예]이 땅의 모든 파로니카에게 평안이 깃들기를",
+     "url": "https://n.news.naver.com/article/020/0003773949",
+     "articleId": "0003773949"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A24",
+     "column": null,
+     "title": "[2027 신춘문예]거듭된 낙선에도 버틴 끝에 찾아온 기회",
+     "url": "https://n.news.naver.com/article/020/0003773946",
+     "articleId": "0003773946"
+    }
+   ],
+   "firstDate": "2027-01-01",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "023:유광종의한자로보는중국",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "유광종의 한자로 보는 중국",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "51",
+     "ord": 51,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A23",
+     "column": null,
+     "title": "[유광종의 한자로 보는 중국] [51] 병적인 ‘中央’ 집착",
+     "url": "https://n.news.naver.com/article/023/0004018623",
+     "articleId": "0004018623"
+    }
+   ],
+   "firstDate": "2027-01-01",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "023:2027신춘문예",
+   "press": "023",
+   "pressName": "조선일보",
+   "name": "2027 신춘문예",
+   "seriesType": "기획",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C1",
+     "column": null,
+     "title": "[2027 신춘문예] 미수에게",
+     "url": "https://n.news.naver.com/article/023/0004018646",
+     "articleId": "0004018646"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C1",
+     "column": null,
+     "title": "[2027 신춘문예] 詩는 막다른 골목에서 불렀던 노래… 이젠 세상 밖으로",
+     "url": "https://n.news.naver.com/article/023/0004018642",
+     "articleId": "0004018642"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C1",
+     "column": null,
+     "title": "[2027 신춘문예] 개성적인 화법으로 삶의 시간과 심상을 성찰",
+     "url": "https://n.news.naver.com/article/023/0004018650",
+     "articleId": "0004018650"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C4",
+     "column": null,
+     "title": "[2027 신춘문예] ‘상실’이 타인과 만나 ‘따듯한 애도’가 되었다",
+     "url": "https://n.news.naver.com/article/023/0004018631",
+     "articleId": "0004018631"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C4",
+     "column": null,
+     "title": "[2027 신춘문예] 기쁨도 슬픔도 끌어안고 진솔한 동화 계속 써갈 것",
+     "url": "https://n.news.naver.com/article/023/0004018643",
+     "articleId": "0004018643"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C4",
+     "column": null,
+     "title": "[2027 신춘문예] 소라 밖 바다",
+     "url": "https://n.news.naver.com/article/023/0004018645",
+     "articleId": "0004018645"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C5",
+     "column": null,
+     "title": "[2027 신춘문예] 이삿날",
+     "url": "https://n.news.naver.com/article/023/0004018647",
+     "articleId": "0004018647"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C6",
+     "column": null,
+     "title": "[2027 신춘문예] 집에 담긴 세월과 정체성… 그안에 깃든 마음 담았죠",
+     "url": "https://n.news.naver.com/article/023/0004018641",
+     "articleId": "0004018641"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C6",
+     "column": null,
+     "title": "[2027 신춘문예] 고령의 父와 자식의 비극… 잔잔하지만 힘 있게 그려내",
+     "url": "https://n.news.naver.com/article/023/0004018644",
+     "articleId": "0004018644"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 누에고치의 시간 지나 마침내 날개를 핀 것 같아",
+     "url": "https://n.news.naver.com/article/023/0004018630",
+     "articleId": "0004018630"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 꿈꾸는 달방",
+     "url": "https://n.news.naver.com/article/023/0004018632",
+     "articleId": "0004018632"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 동시란 아이들에게 내 안의 온기를 건네는 일",
+     "url": "https://n.news.naver.com/article/023/0004018633",
+     "articleId": "0004018633"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 한국 미술이 던진 질문, 세계와 나누고 싶어",
+     "url": "https://n.news.naver.com/article/023/0004018635",
+     "articleId": "0004018635"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 횡단적으로 실천하는 동시대 작가와 소통 훌륭",
+     "url": "https://n.news.naver.com/article/023/0004018636",
+     "articleId": "0004018636"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 경쟁 속 아이들에게 오리의 처방을 제시해 참신",
+     "url": "https://n.news.naver.com/article/023/0004018637",
+     "articleId": "0004018637"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 우리에게는 오리가 필요해",
+     "url": "https://n.news.naver.com/article/023/0004018639",
+     "articleId": "0004018639"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 젊은 시단의 새 경향 헤아린 혁신적 독법 돋보여",
+     "url": "https://n.news.naver.com/article/023/0004018649",
+     "articleId": "0004018649"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 교언영색 경계하고 진실 향해 걸어갈 것",
+     "url": "https://n.news.naver.com/article/023/0004018652",
+     "articleId": "0004018652"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "C7",
+     "column": null,
+     "title": "[2027 신춘문예] 이방인 노동자의 삶을 따스한 시선으로 담아",
+     "url": "https://n.news.naver.com/article/023/0004018653",
+     "articleId": "0004018653"
+    }
+   ],
+   "firstDate": "2027-01-01",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "025:곽민수의이집트문명",
+   "press": "025",
+   "pressName": "중앙일보",
+   "name": "곽민수의 이집트 문명",
+   "seriesType": "연재칼럼",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "①",
+     "ord": 1,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A24",
+     "column": null,
+     "title": "[곽민수의 이집트 문명] 화장하는 남자들의 문명①",
+     "url": "https://n.news.naver.com/article/025/0003576651",
+     "articleId": "0003576651"
+    }
+   ],
+   "firstDate": "2027-01-01",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "032:신년인터뷰",
+   "press": "032",
+   "pressName": "경향신문",
+   "name": "신년 인터뷰",
+   "seriesType": "기획",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A8",
+     "column": null,
+     "title": "‘AI 석학’ 스튜어트 러셀 교수, 대형언어모델 개발 경쟁은 “10조 달러짜리 실수”[신년 인터뷰]",
+     "url": "https://n.news.naver.com/article/032/0003492599",
+     "articleId": "0003492599"
+    }
+   ],
+   "firstDate": "2027-01-01",
+   "lastDate": "2027-01-01"
+  },
+  {
+   "seriesKey": "032:2027경향신춘문예",
+   "press": "032",
+   "pressName": "경향신문",
+   "name": "2027 경향 신춘문예",
+   "seriesType": "기획",
+   "status": "ongoing",
+   "episodes": [
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A14",
+     "column": null,
+     "title": "소설 부문 당선작(구본우) - 거위 농장[2027 경향 신춘문예]",
+     "url": "https://n.news.naver.com/article/032/0003492590",
+     "articleId": "0003492590"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A15",
+     "column": null,
+     "title": "소설 부문 당선 구본우 “언제나 그래왔고 부단히 쓰겠다”[2027 경향 신춘문예]",
+     "url": "https://n.news.naver.com/article/032/0003492594",
+     "articleId": "0003492594"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A15",
+     "column": null,
+     "title": "소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”[2027 경향 신춘문예]",
+     "url": "https://n.news.naver.com/article/032/0003492595",
+     "articleId": "0003492595"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A16",
+     "column": null,
+     "title": "시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”[2027 경향 신춘문예]",
+     "url": "https://n.news.naver.com/article/032/0003492589",
+     "articleId": "0003492589"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A16",
+     "column": null,
+     "title": "시 부문 당선작(주민규) - 청소차[2027 경향 신춘문예]",
+     "url": "https://n.news.naver.com/article/032/0003492591",
+     "articleId": "0003492591"
+    },
+    {
+     "label": "·",
+     "ord": 0,
+     "isEnd": false,
+     "date": "2027-01-01",
+     "page": "A16",
+     "column": null,
+     "title": "시 부문 당선 주민규 “일상어로 세상에 없는 문장을 만들고 싶었습니다”[2027 경향 신춘문예]",
+     "url": "https://n.news.naver.com/article/032/0003492592",
+     "articleId": "0003492592"
+    }
+   ],
+   "firstDate": "2027-01-01",
+   "lastDate": "2027-01-01"
+  },
+  {
    "seriesKey": "020:이은화의미술시간",
    "press": "020",
    "pressName": "동아일보",
@@ -3238,338 +4182,6 @@
    "lastDate": "2026-12-26"
   },
   {
-   "seriesKey": "020:이준식의한시한수",
-   "press": "020",
-   "pressName": "동아일보",
-   "name": "이준식의 한시 한 수",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "349",
-     "ord": 349,
-     "isEnd": false,
-     "date": "2026-01-02",
-     "page": "A31",
-     "column": null,
-     "title": "아버지의 노파심[이준식의 한시 한 수]〈349〉",
-     "url": "https://n.news.naver.com/article/020/0003686206",
-     "articleId": "0003686206"
-    },
-    {
-     "label": "350",
-     "ord": 350,
-     "isEnd": false,
-     "date": "2026-01-09",
-     "page": "A31",
-     "column": null,
-     "title": "회한의 겨울[이준식의 한시 한 수]〈350〉",
-     "url": "https://n.news.naver.com/article/020/0003687978",
-     "articleId": "0003687978"
-    },
-    {
-     "label": "388",
-     "ord": 388,
-     "isEnd": false,
-     "date": "2026-10-09",
-     "page": "A27",
-     "column": null,
-     "title": "가난한 술꾼의 위안[이준식의 한시 한 수]〈388〉",
-     "url": "https://n.news.naver.com/article/020/0003753789",
-     "articleId": "0003753789"
-    },
-    {
-     "label": "389",
-     "ord": 389,
-     "isEnd": false,
-     "date": "2026-10-16",
-     "page": "A31",
-     "column": 1,
-     "title": "만나야 울린다[이준식의 한시 한 수]〈389〉",
-     "url": "https://n.news.naver.com/article/020/0003755309",
-     "articleId": "0003755309"
-    },
-    {
-     "label": "390",
-     "ord": 390,
-     "isEnd": false,
-     "date": "2026-10-23",
-     "page": "A31",
-     "column": null,
-     "title": "붓을 멈추게 한 여자[이준식의 한시 한 수]〈390〉",
-     "url": "https://n.news.naver.com/article/020/0003756994",
-     "articleId": "0003756994"
-    },
-    {
-     "label": "391",
-     "ord": 391,
-     "isEnd": false,
-     "date": "2026-10-30",
-     "page": "A31",
-     "column": null,
-     "title": "산 하나 사이[이준식의 한시 한 수]〈391〉",
-     "url": "https://n.news.naver.com/article/020/0003758769",
-     "articleId": "0003758769"
-    },
-    {
-     "label": "392",
-     "ord": 392,
-     "isEnd": false,
-     "date": "2026-11-06",
-     "page": "A31",
-     "column": null,
-     "title": "국화, 갑옷을 입다[이준식의 한시 한 수]〈392〉",
-     "url": "https://n.news.naver.com/article/020/0003760422",
-     "articleId": "0003760422"
-    },
-    {
-     "label": "393",
-     "ord": 393,
-     "isEnd": false,
-     "date": "2026-11-13",
-     "page": "A31",
-     "column": null,
-     "title": "흔들리지 않는 마음[이준식의 한시 한 수]〈393〉",
-     "url": "https://n.news.naver.com/article/020/0003762140",
-     "articleId": "0003762140"
-    },
-    {
-     "label": "394",
-     "ord": 394,
-     "isEnd": false,
-     "date": "2026-11-20",
-     "page": "A35",
-     "column": null,
-     "title": "새벽까지 한잔[이준식의 한시 한 수]〈394〉",
-     "url": "https://n.news.naver.com/article/020/0003763783",
-     "articleId": "0003763783"
-    },
-    {
-     "label": "395",
-     "ord": 395,
-     "isEnd": false,
-     "date": "2026-11-27",
-     "page": "A35",
-     "column": null,
-     "title": "벗의 거리[이준식의 한시 한 수]〈395〉",
-     "url": "https://n.news.naver.com/article/020/0003765519",
-     "articleId": "0003765519"
-    },
-    {
-     "label": "396",
-     "ord": 396,
-     "isEnd": false,
-     "date": "2026-12-04",
-     "page": "A31",
-     "column": null,
-     "title": "딸을 보내는 밤[이준식의 한시 한 수]〈396〉",
-     "url": "https://n.news.naver.com/article/020/0003767289",
-     "articleId": "0003767289"
-    },
-    {
-     "label": "397",
-     "ord": 397,
-     "isEnd": false,
-     "date": "2026-12-11",
-     "page": "A31",
-     "column": null,
-     "title": "칭찬의 우회로[이준식의 한시 한 수]〈397〉",
-     "url": "https://n.news.naver.com/article/020/0003768901",
-     "articleId": "0003768901"
-    },
-    {
-     "label": "398",
-     "ord": 398,
-     "isEnd": false,
-     "date": "2026-12-18",
-     "page": "A31",
-     "column": null,
-     "title": "망설여지는 이별[이준식의 한시 한 수]〈398〉",
-     "url": "https://n.news.naver.com/article/020/0003770631",
-     "articleId": "0003770631"
-    },
-    {
-     "label": "399",
-     "ord": 399,
-     "isEnd": false,
-     "date": "2026-12-25",
-     "page": "A27",
-     "column": null,
-     "title": "앞 물결의 자리[이준식의 한시 한 수]〈399〉",
-     "url": "https://n.news.naver.com/article/020/0003772411",
-     "articleId": "0003772411"
-    }
-   ],
-   "firstDate": "2026-01-02",
-   "lastDate": "2026-12-25"
-  },
-  {
-   "seriesKey": "023:팀알퍼의런던eye",
-   "press": "023",
-   "pressName": "조선일보",
-   "name": "팀 알퍼의 런던 Eye",
-   "seriesType": "연재칼럼",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "17",
-     "ord": 17,
-     "isEnd": false,
-     "date": "2026-01-02",
-     "page": "A30",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [17] 판소리와 판토마임",
-     "url": "https://n.news.naver.com/article/023/0003950403",
-     "articleId": "0003950403"
-    },
-    {
-     "label": "18",
-     "ord": 18,
-     "isEnd": false,
-     "date": "2026-01-09",
-     "page": "A26",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [18] 한국 가위와 문화 쇼크",
-     "url": "https://n.news.naver.com/article/023/0003951837",
-     "articleId": "0003951837"
-    },
-    {
-     "label": "56",
-     "ord": 56,
-     "isEnd": false,
-     "date": "2026-10-09",
-     "page": "A26",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [56] 브렉시트가 남긴 메아리",
-     "url": "https://n.news.naver.com/article/023/0004002863",
-     "articleId": "0004002863"
-    },
-    {
-     "label": "57",
-     "ord": 57,
-     "isEnd": false,
-     "date": "2026-10-16",
-     "page": "A30",
-     "column": 1,
-     "title": "[팀 알퍼의 런던 Eye] [57] 영국의 산책로 ‘풋패스’",
-     "url": "https://n.news.naver.com/article/023/0004004081",
-     "articleId": "0004004081"
-    },
-    {
-     "label": "58",
-     "ord": 58,
-     "isEnd": false,
-     "date": "2026-10-23",
-     "page": "A30",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [58] 침착하되 비상용품 챙겨!",
-     "url": "https://n.news.naver.com/article/023/0004005423",
-     "articleId": "0004005423"
-    },
-    {
-     "label": "59",
-     "ord": 59,
-     "isEnd": false,
-     "date": "2026-10-30",
-     "page": "A30",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [59] 프랑스 시위의 아이러니",
-     "url": "https://n.news.naver.com/article/023/0004006739",
-     "articleId": "0004006739"
-    },
-    {
-     "label": "60",
-     "ord": 60,
-     "isEnd": false,
-     "date": "2026-11-06",
-     "page": "A30",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [60] 불꽃놀이 이면의 권력",
-     "url": "https://n.news.naver.com/article/023/0004008020",
-     "articleId": "0004008020"
-    },
-    {
-     "label": "61",
-     "ord": 61,
-     "isEnd": false,
-     "date": "2026-11-13",
-     "page": "A30",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [61] 세계대전이 남긴 상처",
-     "url": "https://n.news.naver.com/article/023/0004009320",
-     "articleId": "0004009320"
-    },
-    {
-     "label": "62",
-     "ord": 62,
-     "isEnd": false,
-     "date": "2026-11-20",
-     "page": "A34",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [62] 영국인의 취미 ‘건물 개조’",
-     "url": "https://n.news.naver.com/article/023/0004010639",
-     "articleId": "0004010639"
-    },
-    {
-     "label": "63",
-     "ord": 63,
-     "isEnd": false,
-     "date": "2026-11-27",
-     "page": "A34",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [63] 노년엔 한국으로 돌아갈까",
-     "url": "https://n.news.naver.com/article/023/0004011967",
-     "articleId": "0004011967"
-    },
-    {
-     "label": "64",
-     "ord": 64,
-     "isEnd": false,
-     "date": "2026-12-04",
-     "page": "A30",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [64] 영국 크리스마스의 K뷰티",
-     "url": "https://n.news.naver.com/article/023/0004013335",
-     "articleId": "0004013335"
-    },
-    {
-     "label": "65",
-     "ord": 65,
-     "isEnd": false,
-     "date": "2026-12-11",
-     "page": "A34",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [65] 영국 어학연수의 쇠퇴",
-     "url": "https://n.news.naver.com/article/023/0004014665",
-     "articleId": "0004014665"
-    },
-    {
-     "label": "66",
-     "ord": 66,
-     "isEnd": false,
-     "date": "2026-12-18",
-     "page": "A34",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [66] 영국의 ‘엉망진창’ 역사 교육",
-     "url": "https://n.news.naver.com/article/023/0004016030",
-     "articleId": "0004016030"
-    },
-    {
-     "label": "67",
-     "ord": 67,
-     "isEnd": false,
-     "date": "2026-12-25",
-     "page": "A26",
-     "column": null,
-     "title": "[팀 알퍼의 런던 Eye] [67] 크리스마스 전통의 위기",
-     "url": "https://n.news.naver.com/article/023/0004017421",
-     "articleId": "0004017421"
-    }
-   ],
-   "firstDate": "2026-01-02",
-   "lastDate": "2026-12-25"
-  },
-  {
    "seriesKey": "023:유광종의로보는중국",
    "press": "023",
    "pressName": "조선일보",
@@ -6482,62 +7094,6 @@
      "title": "[2026 신춘문예] 동시는 가르치는 게 아닌 함께 고개를 끄덕이는 것",
      "url": "https://n.news.naver.com/article/023/0003950224",
      "articleId": "0003950224"
-    }
-   ],
-   "firstDate": "2026-01-01",
-   "lastDate": "2026-01-01"
-  },
-  {
-   "seriesKey": "025:중앙일보신년여론조사",
-   "press": "025",
-   "pressName": "중앙일보",
-   "name": "중앙일보 신년 여론조사",
-   "seriesType": "기획",
-   "status": "ongoing",
-   "episodes": [
-    {
-     "label": "·",
-     "ord": 0,
-     "isEnd": false,
-     "date": "2026-01-01",
-     "page": "A1",
-     "column": null,
-     "title": "경기·부산 여당 압도…서울 초접전, 누구도 안심 못 한다 [중앙일보 신년 여론조사]",
-     "url": "https://n.news.naver.com/article/025/0003493813",
-     "articleId": "0003493813"
-    },
-    {
-     "label": "·",
-     "ord": 0,
-     "isEnd": false,
-     "date": "2026-01-01",
-     "page": "A4",
-     "column": null,
-     "title": "오세훈 37% 정원오 34%… 대통령 칭찬이 서울 흔든다  [중앙일보 신년 여론조사]",
-     "url": "https://n.news.naver.com/article/025/0003493809",
-     "articleId": "0003493809"
-    },
-    {
-     "label": "·",
-     "ord": 0,
-     "isEnd": false,
-     "date": "2026-01-01",
-     "page": "A4",
-     "column": null,
-     "title": "경기, 누가 나와도 與 강세…범여권 적합도 김동연 21 추미애 20 [중앙일보 신년 여론조사]",
-     "url": "https://n.news.naver.com/article/025/0003493812",
-     "articleId": "0003493812"
-    },
-    {
-     "label": "·",
-     "ord": 0,
-     "isEnd": false,
-     "date": "2026-01-01",
-     "page": "A5",
-     "column": null,
-     "title": "전재수 39% 박형준 30%…부산, 통일교 논란에도 안 흔들렸다 [중앙일보 신년 여론조사]",
-     "url": "https://n.news.naver.com/article/025/0003493810",
-     "articleId": "0003493810"
     }
    ],
    "firstDate": "2026-01-01",
