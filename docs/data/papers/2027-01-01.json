@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "collectedAt": "2027-01-01T00:53:52",
+ "collectedAt": "2027-01-01T01:20:19",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005785470",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005785458",
@@ -37,7 +36,8 @@
      "title": "[초기술강국 α 알파코리아] AI가 세포 관리, 로봇이 시료 운송 … 삼성바이오, 생산능력 28배 끌어올려",
      "url": "https://n.news.naver.com/article/009/0005785457"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -54,8 +54,8 @@
    "articleId": "0005785503",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -72,8 +72,8 @@
    "articleId": "0005785638",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "009",
@@ -1613,7 +1613,8 @@
      "title": "효성 조현준 \"AI 에이스 인재 길러야\"",
      "url": "https://n.news.naver.com/article/015/0005371987"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1630,7 +1631,6 @@
    "articleId": "0005371994",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005371968",
@@ -1644,7 +1644,8 @@
      "title": "정용진, 트럼프 주최 신년행사 참석",
      "url": "https://n.news.naver.com/article/015/0005371984"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1661,8 +1662,8 @@
    "articleId": "0005372021",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -1679,8 +1680,8 @@
    "articleId": "0005372114",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "015",
@@ -3457,8 +3458,8 @@
    "articleId": "0003773908",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3475,8 +3476,8 @@
    "articleId": "0003773907",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3493,8 +3494,8 @@
    "articleId": "0003773909",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -3511,7 +3512,6 @@
    "articleId": "0003773906",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003773886",
@@ -3531,7 +3531,8 @@
      "title": "GIST 김선동 교수, ‘에이전트 AI’ 아마존 연구상",
      "url": "https://n.news.naver.com/article/020/0003773898"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "020",
@@ -4583,9 +4584,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[광화문에서/김도형]車 운반선 호황의 역설… 한국 車에 드리운 그늘",
-   "url": "https://n.news.naver.com/article/020/0003773864",
-   "articleId": "0003773864",
+   "title": "87년 체제 40년, 헌정 위기를 넘어 새로운 공화국의 질서로[동아시론/조원빈]",
+   "url": "https://n.news.naver.com/article/020/0003773866",
+   "articleId": "0003773866",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4599,9 +4600,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[고양이 눈]생명의 힘",
-   "url": "https://n.news.naver.com/article/020/0003773863",
-   "articleId": "0003773863",
+   "title": "[광화문에서/김도형]車 운반선 호황의 역설… 한국 車에 드리운 그늘",
+   "url": "https://n.news.naver.com/article/020/0003773864",
+   "articleId": "0003773864",
    "seriesKey": null,
    "seriesType": null
   },
@@ -4615,9 +4616,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "[동아시론/조원빈]87년 체제 40년, 헌정 위기를 넘어 새로운 공화국의 질서로",
-   "url": "https://n.news.naver.com/article/020/0003773866",
-   "articleId": "0003773866",
+   "title": "[고양이 눈]생명의 힘",
+   "url": "https://n.news.naver.com/article/020/0003773863",
+   "articleId": "0003773863",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5045,32 +5046,13 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2027/01/01/4018704.jpg?type=nf600_340",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2027/01/01/4018705.jpg?type=nf600_340",
    "column": null,
-   "title": "대학생들 “탄핵 철회 안하면 8일 2차 총궐기”",
-   "url": "https://n.news.naver.com/article/023/0004018704",
-   "articleId": "0004018704",
-   "seriesKey": null,
-   "seriesType": null,
-   "searchDone": true,
-   "related": []
-  },
-  {
-   "press": "023",
-   "pressName": "조선일보",
-   "date": "2027-01-01",
-   "page": "A1",
-   "pageOrder": 2,
-   "isTop": false,
-   "hasThumbnail": false,
-   "thumb": null,
-   "column": null,
-   "title": "26세대, 새 민주주의의 시작… ’86세대 불통 정치’에 맞서다",
+   "title": "26세대, 새 민주주의의 시작… ‘86세대 불통 정치’에 맞서다",
    "url": "https://n.news.naver.com/article/023/0004018705",
    "articleId": "0004018705",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004018702",
@@ -5084,7 +5066,26 @@
      "title": "[朝鮮칼럼] 86세대 넘어선 26세대… 대한민국 희망을 보았다",
      "url": "https://n.news.naver.com/article/023/0004018625"
     }
-   ]
+   ],
+   "searchDone": true
+  },
+  {
+   "press": "023",
+   "pressName": "조선일보",
+   "date": "2027-01-01",
+   "page": "A1",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "대학생들 “탄핵 철회 안하면 8일 2차 총궐기”",
+   "url": "https://n.news.naver.com/article/023/0004018704",
+   "articleId": "0004018704",
+   "seriesKey": null,
+   "seriesType": null,
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5101,7 +5102,6 @@
    "articleId": "0004018703",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0004018657",
@@ -5121,7 +5121,8 @@
      "title": "‘팔방미인’ AI 비서 찾는다면 빅테크로… KTX 예매는 ‘모두의 AI’만",
      "url": "https://n.news.naver.com/article/023/0004018661"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "023",
@@ -5133,9 +5134,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "“개인으로 살다 민주주의 훼손 땐 뭉쳐… 새로운 집단지성의 출현”",
-   "url": "https://n.news.naver.com/article/023/0004018700",
-   "articleId": "0004018700",
+   "title": "운동권 선배가 후배 끌어줘… 선거 돕고나면 ‘금배지’",
+   "url": "https://n.news.naver.com/article/023/0004018701",
+   "articleId": "0004018701",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5149,9 +5150,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "운동권 선배가 후배 끌어줘… 선거 돕고나면 ‘금배지’",
-   "url": "https://n.news.naver.com/article/023/0004018701",
-   "articleId": "0004018701",
+   "title": "“개인으로 살다 민주주의 훼손 땐 뭉쳐… 새로운 집단지성의 출현”",
+   "url": "https://n.news.naver.com/article/023/0004018700",
+   "articleId": "0004018700",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5659,11 +5660,11 @@
    "pageOrder": 1,
    "isTop": true,
    "hasThumbnail": true,
-   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2026/12/31/4018576.jpg?type=nf264_176",
+   "thumb": "https://mimgnews.pstatic.net/image/origin/023/2027/01/01/4018667.jpg?type=nf264_176",
    "column": null,
-   "title": "올해 K리그 ‘연봉 킹’은 ‘대구 킹’ 세징야",
-   "url": "https://n.news.naver.com/article/023/0004018576",
-   "articleId": "0004018576",
+   "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
+   "url": "https://n.news.naver.com/article/023/0004018667",
+   "articleId": "0004018667",
    "seriesKey": null,
    "seriesType": null
   },
@@ -5677,9 +5678,9 @@
    "hasThumbnail": false,
    "thumb": null,
    "column": null,
-   "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
-   "url": "https://n.news.naver.com/article/023/0004018667",
-   "articleId": "0004018667",
+   "title": "올해 K리그 ‘연봉 킹’은 ‘대구 킹’ 세징야",
+   "url": "https://n.news.naver.com/article/023/0004018576",
+   "articleId": "0004018576",
    "seriesKey": null,
    "seriesType": null
   },
@@ -6354,7 +6355,6 @@
    "articleId": "0003576681",
    "seriesKey": "025:중앙일보신년여론조사",
    "seriesType": "기획",
-   "searchDone": true,
    "related": [
     {
      "articleId": "0003576683",
@@ -6374,7 +6374,8 @@
      "title": "차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]",
      "url": "https://n.news.naver.com/article/025/0003576684"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -6391,8 +6392,8 @@
    "articleId": "0003576657",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "025",
@@ -7241,8 +7242,8 @@
    "articleId": "0002839492",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "028",
@@ -7947,8 +7948,8 @@
    "articleId": "0003492601",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -7965,8 +7966,8 @@
    "articleId": "0003492577",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -7983,8 +7984,8 @@
    "articleId": "0003492575",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -8001,8 +8002,8 @@
    "articleId": "0003492578",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
-   "related": []
+   "related": [],
+   "searchDone": true
   },
   {
    "press": "032",
@@ -8705,6 +8706,22 @@
    "title": "계절 건너 완성된 극강의 구수함[절로미식회]",
    "url": "https://n.news.naver.com/article/032/0003492614",
    "articleId": "0003492614",
+   "seriesKey": null,
+   "seriesType": null
+  },
+  {
+   "press": "032",
+   "pressName": "경향신문",
+   "date": "2027-01-01",
+   "page": "A19",
+   "pageOrder": 2,
+   "isTop": false,
+   "hasThumbnail": false,
+   "thumb": null,
+   "column": null,
+   "title": "2027년 황금연휴 10번의 기회…미리미리 ‘찜’하자",
+   "url": "https://n.news.naver.com/article/032/0003492621",
+   "articleId": "0003492621",
    "seriesKey": null,
    "seriesType": null
   },
