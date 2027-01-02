@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "collectedAt": "2027-01-02T01:09:56",
+ "collectedAt": "2027-01-02T01:43:17",
  "articles": [
   {
    "press": "009",
@@ -17,7 +17,6 @@
    "articleId": "0005785836",
    "seriesKey": null,
    "seriesType": null,
-   "searchDone": true,
    "related": [
     {
      "articleId": "0005785838",
@@ -31,7 +30,8 @@
      "title": "메모리만 만들면 1위 못지켜 … '차세대 후공정'에 사활 걸어야 [초기술강국 α 알파코리아]",
      "url": "https://n.news.naver.com/article/009/0005785837"
     }
-   ]
+   ],
+   "searchDone": true
   },
   {
    "press": "009",
